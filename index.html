@@ -184,6 +184,36 @@ section{position:relative}
 .why b{font:italic 400 30px/1.1 var(--serif);color:var(--wine2)}
 .why span{font-size:15.5px}
 @media (max-width:1000px){.why div{grid-template-columns:1fr;gap:4px}}
+.ritimg{background:radial-gradient(60% 55% at 50% 52%,#EFE6DB 0%,rgba(239,230,219,0) 70%)!important;aspect-ratio:1/1;position:relative;container-type:inline-size}
+.sch{position:absolute;width:50cqw;aspect-ratio:1.46;background:linear-gradient(160deg,#FBF8F3,#F2ECE4);border-radius:1.2cqw;box-shadow:0 3cqw 5cqw -2.5cqw rgba(40,20,15,.35),0 .4cqw .8cqw rgba(40,20,15,.08);padding:4.6cqw 3.8cqw 3cqw;color:var(--fc);font-family:var(--sans);overflow:hidden}
+.sch .band{position:absolute;left:0;right:0;top:0;height:2.1cqw;background:var(--fc)}
+.sch p{margin:0;line-height:1}
+.sk{font-size:1.25cqw;letter-spacing:.3em;text-transform:uppercase;font-weight:600}
+.sb{font:400 5.2cqw/1 var(--serif)!important;margin-top:2.2cqw!important;color:var(--fc)}.sb em{font-style:normal;color:var(--brass)}
+.sn{font-size:1.5cqw;margin-top:1.6cqw!important;font-weight:500}
+.sd{position:absolute;right:3.8cqw;top:4.2cqw;text-align:right;font:300 9cqw/.9 var(--sans)!important;letter-spacing:-.04em}
+.sd small{display:block;font-size:1.1cqw;letter-spacing:.28em;font-weight:500;text-transform:uppercase}
+.sd small:last-child{margin-top:1.2cqw}
+.sf{position:absolute;left:3.8cqw;bottom:3cqw;display:flex;align-items:center;gap:1cqw;font-size:1.85cqw;font-weight:600;padding-top:3cqw}
+.sf span{width:1.7cqw;height:1.7cqw;border-radius:50%;background:var(--fc)}
+.st{position:absolute;right:3.8cqw;bottom:3.2cqw;font-size:1.3cqw;font-weight:500}
+.sch::after{content:"";position:absolute;left:3.8cqw;right:3.8cqw;bottom:7.6cqw;height:1px;background:currentColor;opacity:.22}
+.s1{left:2%;top:9%;transform:rotate(-7deg)}
+.s3{right:1%;top:23%;transform:rotate(6deg)}
+.s2{left:14%;top:56%;transform:rotate(-2deg)}
+.ritimg .cap{z-index:2;bottom:10px!important}
+.ofimg{background:none!important;aspect-ratio:1/1.05;position:sticky;top:100px;overflow:visible!important}
+.ofimg .anim{position:absolute;inset:0;background:none!important;overflow:visible}
+.ft{background:var(--paper)!important;color:var(--mute)!important;padding:110px 0 36px!important;border-top:1px solid var(--rule)}
+.ft .ftg{border-bottom:0!important;padding-bottom:40px!important}
+.ftl{font:400 clamp(26px,2.4vw,36px)/1.2 var(--serif);color:var(--ink);max-width:16ch}
+.ft h4{color:var(--mute)!important}
+.ft ul a{color:var(--ink2)}.ft ul a:hover{color:var(--wine2)!important}
+.ftw{font:400 clamp(100px,21vw,340px)/.86 var(--serif);letter-spacing:-.045em;color:var(--wine);margin:30px 0 0 -.04em;white-space:nowrap;user-select:none}
+.ftw i{font-style:normal;color:var(--brass)}
+.ft .ftb{border-top:1px solid var(--rule);margin-top:34px;padding-top:26px!important;color:var(--mute)}
+.ftc{white-space:nowrap}
+@media (max-width:1000px){.ftc{white-space:normal}}
 /* honest */
 .hon{background:var(--bone)}
 .honh{display:grid;grid-template-columns:5fr 7fr;gap:6vw;margin-bottom:70px;align-items:end}
@@ -296,6 +326,26 @@ section{position:relative}
  .caps{grid-template-columns:56px 1fr}.caps img{width:56px;height:56px}.caps a{grid-column:2;justify-self:start}
  .hh{font-size:clamp(50px,13.5vw,72px)}
 }
+/* box animation */
+.anim{position:absolute;inset:0;overflow:hidden;background:none}
+.ast{position:absolute;left:50%;top:66%;width:408px;height:136px;margin:-68px 0 0 -204px;perspective:2200px;transform:scale(var(--ak,1))}
+.acu{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(-27deg) rotateY(-33deg)}
+.a3{position:absolute;left:0;top:0;width:408px;height:136px;transform-style:preserve-3d}
+.af{position:absolute;background-size:100% 100%;backface-visibility:hidden}
+.ash{position:absolute;left:-30%;right:-30%;top:72%;height:90px;border-radius:50%;background:radial-gradient(ellipse,rgba(40,15,15,.28),rgba(60,35,25,0) 68%)}
+.adtop{background:#F1E4E0}.adtop i{position:absolute;border-radius:50%;background:radial-gradient(circle at 35% 30%,#C9757D 0,#7A1622 60%,#4E0C17 100%)}
+.asc{position:absolute;backface-visibility:hidden}.asc img{display:block;width:100%;height:100%;border-radius:3px;box-shadow:0 10px 20px -8px rgba(60,30,20,.4)}
+.alid{animation:alid 12s cubic-bezier(.6,0,.3,1) infinite}
+.adr{animation:adr 12s cubic-bezier(.6,0,.3,1) infinite}
+.asw .asc{animation:asc 12s cubic-bezier(.4,0,.2,1) infinite}
+.asw0 .asc{animation-delay:0s}.asw1 .asc{animation-delay:.45s}.asw2 .asc{animation-delay:.9s}
+.asc img{opacity:0;animation:asv 12s linear infinite}.asw1 img{animation-delay:.45s}.asw2 img{animation-delay:.9s}
+@keyframes alid{0%,10%{transform:none}17%{transform:translateY(-37px)}27%,80%{transform:translateY(-17px) rotateX(104deg)}88%{transform:translateY(-37px)}95%,100%{transform:none}}
+@keyframes adr{0%,44%{transform:none}52%,66%{transform:translateX(126px)}74%,100%{transform:none}}
+@keyframes asv{0%,27%{opacity:0}28%,70%{opacity:1}71%,100%{opacity:0}}
+@keyframes asc{0%,28%{transform:translateY(0)}37%{transform:translateY(-112px)}46%,60%{transform:translateX(var(--dx)) translateY(var(--up)) translateZ(var(--fz)) rotateZ(var(--rz)) rotateX(-6deg)}68%{transform:translateY(0)}100%{transform:translateY(0)}}
+@media (prefers-reduced-motion:reduce){.alid,.adr,.asc,.asc img{animation-play-state:paused}}
+.apause .alid,.apause .adr,.apause .asc,.apause .asc img{animation-play-state:paused}
 </style></head>
 <body>
 <header class="hd" id="hd"><div class="w">
@@ -345,7 +395,11 @@ section{position:relative}
 </div></section>
 
 <section class="ch rit" id="ritual"><div class="w">
-<div class="ritimg rv"><img loading="lazy" src="images/pk-sachets.webp" alt="Arter.IQ sachets in Chocolate, Orange and Unflavoured"><span class="cap">Sixty sachets, numbered by day.</span></div>
+<div class="ritimg rv" aria-label="Three Arter.IQ sachets: Chocolate day 01, Orange day 24, Unflavoured day 60">
+<div class="sch s1" style="--fc:#5B3424"><i class="band"></i><p class="sk">Protocol 60</p><p class="sb">Arter<em>.</em>IQ</p><p class="sn">Nattokinase 10,000 FU</p><p class="sd"><small>Day</small>01<small>of 60</small></p><p class="sf"><span></span>Chocolate</p><p class="st">Test it. Take it. Prove it.</p></div>
+<div class="sch s3" style="--fc:#9C8B7C"><i class="band"></i><p class="sk">Protocol 60</p><p class="sb">Arter<em>.</em>IQ</p><p class="sn">Nattokinase 10,000 FU</p><p class="sd"><small>Day</small>60<small>of 60</small></p><p class="sf"><span></span>Unflavoured</p><p class="st">Test it. Take it. Prove it.</p></div>
+<div class="sch s2" style="--fc:#B8692E"><i class="band"></i><p class="sk">Protocol 60</p><p class="sb">Arter<em>.</em>IQ</p><p class="sn">Nattokinase 10,000 FU</p><p class="sd"><small>Day</small>24<small>of 60</small></p><p class="sf"><span></span>Orange</p><p class="st">Test it. Take it. Prove it.</p></div>
+<span class="cap">Sixty sachets, numbered by day.</span></div>
 <div class="rv"><p class="chn">III.</p><p class="lab">The ritual</p>
 <h2 class="ser h2" style="margin:22px 0 28px">One sachet. <em>Every morning.</em></h2>
 <p class="lead">Stir it into water and drink. Thirty seconds, every day. A numbered sachet for each morning keeps you on track.</p>
@@ -374,7 +428,7 @@ section{position:relative}
 
 
 <section class="ch offer" id="begin"><div class="w">
-<div class="ofimg rv"><img loading="lazy" src="images/p60-drawer.webp" alt="The Protocol 60 box with its drawer open"></div>
+<div class="ofimg rv"><div class="anim" aria-label="Protocol 60 Box opening: sachets rise and the Travel and Sauna drawer slides out" role="img"><div class="ast"><div class="ash"></div><div class="acu"><div class="af" style="width:408.0px;height:136.0px;left:0.0px;top:0.0px;background-image:url(images/a-front.webp);transform:translateZ(153.0px)"></div><div class="af" style="width:306.0px;height:136.0px;left:51.0px;top:0.0px;background-image:url(images/a-sidea.webp);transform:rotateY(90deg) translateZ(204.0px)"></div><div class="af" style="width:306.0px;height:136.0px;left:51.0px;top:0.0px;background-image:url(images/a-sideb.webp);transform:rotateY(-90deg) translateZ(204.0px)"></div><div class="af" style="width:408.0px;height:136.0px;left:0.0px;top:0.0px;background-image:url(images/a-back.webp);transform:rotateY(180deg) translateZ(153.0px)"></div><div class="af" style="width:408.0px;height:306.0px;left:0.0px;top:-85.0px;background:#E9E3DD;transform:rotateX(-90deg) translateZ(68.0px)"></div><div class="af" style="width:397.8px;height:295.8px;left:5.1px;top:-79.9px;background-image:url(images/a-tray.webp);transform:rotateX(90deg) translateZ(56.1px)"></div><div class="af" style="width:397.8px;height:11.9px;left:5.1px;top:0.0px;background:#6A1320;transform:translateZ(147.9px) rotateY(180deg)"></div><div class="af" style="width:397.8px;height:11.9px;left:5.1px;top:0.0px;background:#7A1622;transform:rotateY(180deg) translateZ(147.9px) rotateY(180deg)"></div><div class="af" style="width:295.8px;height:11.9px;left:56.1px;top:0.0px;background:#5A0F1A;transform:rotateY(90deg) translateZ(198.9px) rotateY(180deg)"></div><div class="af" style="width:295.8px;height:11.9px;left:56.1px;top:0.0px;background:#6A1320;transform:rotateY(-90deg) translateZ(198.9px) rotateY(180deg)"></div><div class="af" style="width:408.0px;height:5.1px;left:0.0px;top:65.5px;background:#F1ECE6;transform:rotateX(90deg) translateZ(68.0px) translateY(150.4px)"></div><div class="af" style="width:408.0px;height:5.1px;left:0.0px;top:65.5px;background:#F1ECE6;transform:rotateX(90deg) translateZ(68.0px) translateY(-150.4px)"></div><div class="af" style="width:5.1px;height:306.0px;left:201.4px;top:-85.0px;background:#EDE7E1;transform:rotateX(90deg) translateZ(68.0px) translateX(201.4px)"></div><div class="af" style="width:5.1px;height:306.0px;left:201.4px;top:-85.0px;background:#EDE7E1;transform:rotateX(90deg) translateZ(68.0px) translateX(-201.4px)"></div><div class="a3 adr"><div class="af" style="width:54.4px;height:95.2px;left:275.4px;top:35.7px;background-image:url(images/a-dend.webp);transform:translateZ(49.3px) rotateY(90deg) translateZ(106.0px)"></div><div class="af" style="width:210.8px;height:95.2px;left:197.2px;top:35.7px;background-image:url(images/a-dwrap.webp);transform:translateZ(49.3px) translateZ(27.2px)"></div><div class="af" style="width:210.8px;height:95.2px;left:197.2px;top:35.7px;background-image:url(images/a-dwrap.webp);transform:translateZ(49.3px) rotateY(180deg) translateZ(27.2px)"></div><div class="af adtop" style="width:210.8px;height:54.4px;left:197.2px;top:56.1px;transform:translateZ(49.3px) rotateX(90deg) translateZ(39.1px)"><i style="left:8.5px;top:11.9px;width:28.9px;height:28.9px"></i><i style="left:41.6px;top:11.9px;width:28.9px;height:28.9px"></i><i style="left:74.8px;top:11.9px;width:28.9px;height:28.9px"></i><i style="left:108.0px;top:11.9px;width:28.9px;height:28.9px"></i><i style="left:141.1px;top:11.9px;width:28.9px;height:28.9px"></i><i style="left:174.2px;top:11.9px;width:28.9px;height:28.9px"></i></div></div><div class="a3 asw asw0" style="transform:translateZ(-6.8px);--dx:-68px;--rz:-6deg;--up:-133px;--fz:153px"><div class="asc" style="width:161.5px;height:110.5px;left:16.1px;top:11.9px"><img class="ansimg" alt="Day 01 sachet" decoding="async" src="images/s-orange-1.webp" data-schocolate="images/s-chocolate-1.webp" data-sorange="images/s-orange-1.webp" data-sunflavoured="images/s-unflavoured-1.webp"></div></div><div class="a3 asw asw1" style="transform:translateZ(-11.2px);--dx:51px;--rz:0deg;--up:-141px;--fz:110px"><div class="asc" style="width:161.5px;height:110.5px;left:16.1px;top:11.9px"><img class="ansimg" alt="Day 02 sachet" decoding="async" src="images/s-orange-2.webp" data-schocolate="images/s-chocolate-2.webp" data-sorange="images/s-orange-2.webp" data-sunflavoured="images/s-unflavoured-2.webp"></div></div><div class="a3 asw asw2" style="transform:translateZ(-15.6px);--dx:170px;--rz:6deg;--up:-150px;--fz:68px"><div class="asc" style="width:161.5px;height:110.5px;left:16.1px;top:11.9px"><img class="ansimg" alt="Day 03 sachet" decoding="async" src="images/s-orange-3.webp" data-schocolate="images/s-chocolate-3.webp" data-sorange="images/s-orange-3.webp" data-sunflavoured="images/s-unflavoured-3.webp"></div></div><div class="a3 alid" style="transform-origin:50% 0 -154.7px"><div class="af" style="width:411.4px;height:309.4px;left:-1.7px;top:-86.7px;background-image:url(images/a-lid-out.webp);transform:rotateX(90deg) translateZ(68.5px)"></div><div class="af" style="width:408.0px;height:306.0px;left:0.0px;top:-85.0px;background-image:url(images/a-lid-in.webp);transform:rotateX(-90deg) translateZ(-66.8px)"></div><div class="af" style="width:411.4px;height:25.5px;left:-1.7px;top:0.0px;background:linear-gradient(180deg,#F6F2EC,#EFE9E2);transform:translateZ(154.7px)"></div><div class="af" style="width:411.4px;height:25.5px;left:-1.7px;top:0.0px;background:linear-gradient(180deg,#F6F2EC,#EFE9E2);transform:rotateY(180deg) translateZ(154.7px)"></div><div class="af" style="width:309.4px;height:25.5px;left:49.3px;top:0.0px;background:linear-gradient(180deg,#F6F2EC,#EFE9E2);transform:rotateY(90deg) translateZ(205.7px)"></div><div class="af" style="width:309.4px;height:25.5px;left:49.3px;top:0.0px;background:linear-gradient(180deg,#F6F2EC,#EFE9E2);transform:rotateY(-90deg) translateZ(205.7px)"></div></div></div></div></div></div>
 <div class="of rv"><p class="chn">VI.</p><p class="lab">Begin</p>
 <h2 class="ser h2">Protocol <em>60.</em></h2>
 <p class="lead">Your first sixty days, measured from start to finish.</p>
@@ -402,11 +456,12 @@ section{position:relative}
 </main>
 
 <footer class="ft"><div class="w">
-<div class="ftg"><div><a class="logo" href="#top">Arter<i>.</i>IQ</a><p style="margin-top:18px;max-width:32ch">Japanese cardiovascular care, made for Indian hearts.</p></div>
+<div class="ftg"><div><p class="ftl">Japanese cardiovascular care, made for Indian hearts.</p><a class="tl" href="#begin" style="margin-top:26px;color:var(--ink)">Begin Protocol 60</a></div>
 <div><h4>Shop</h4><ul><li><a href="#begin">Protocol 60</a></li><li><a href="#begin">Capsules</a></li><li><a href="#">For clinicians</a></li></ul></div>
 <div><h4>Learn</h4><ul><li><a href="science.html">The science</a></li><li><a href="journey.html">Your 60 days</a></li><li><a href="#faq">Questions</a></li></ul></div>
 <div><h4>Talk to us</h4><ul><li><a href="#">WhatsApp</a></li><li><a href="#">Instagram</a></li><li><a href="#">Contact</a></li></ul></div></div>
-<div class="ftb"><p>Arter.IQ is a nutraceutical, not a medicine. It is not intended to diagnose, treat, cure or prevent any disease and does not replace prescribed treatment. Consult your doctor if you are pregnant, nursing, managing a medical condition, or taking blood thinners or blood pressure medicine. Marketing information, not medical advice.</p><p style="white-space:nowrap">© 2026 Arter.IQ · Made in India · FSSAI Lic. No. [—]</p></div>
+<p class="ftw" aria-hidden="true">Arter<i>.</i>IQ</p>
+<div class="ftb"><p>Arter.IQ is a nutraceutical, not a medicine. It is not intended to diagnose, treat, cure or prevent any disease and does not replace prescribed treatment. Consult your doctor if you are pregnant, nursing, managing a medical condition, or taking blood thinners or blood pressure medicine. Marketing information, not medical advice.</p><p class="ftc">© 2026 Arter.IQ · Made in India · FSSAI Lic. No. [—]</p></div>
 </div></footer>
 
 <script>
@@ -424,7 +479,8 @@ function f(){t=0;hd.classList.toggle('sc',scrollY>40);var y=40,on=false;dk.forEa
 addEventListener('scroll',function(){if(!t){t=1;requestAnimationFrame(f);}},{passive:true});f();
 var bt=document.getElementById('beats'),bd=document.querySelector('.bdot'),t0=performance.now();
 if(bt){setInterval(function(){bt.textContent=Math.max(1,Math.round((performance.now()-t0)/1000*1.2)).toLocaleString('en-IN');if(bd&&!rm){bd.classList.remove('on');void bd.offsetWidth;bd.classList.add('on');}},833);}
-document.querySelectorAll('.pk button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.pk button').forEach(function(x){x.classList.remove('on');});b.classList.add('on');document.getElementById('flv').textContent=b.dataset.f;});});
+[].slice.call(document.querySelectorAll('.anim')).forEach(function(a){var st=a.querySelector('.ast');var kw=+(a.getAttribute('data-kw')||1.7),kh=+(a.getAttribute('data-kh')||4.1);function fit(){var k=Math.min(a.clientWidth/(408*kw),a.clientHeight/(136*kh));st.style.setProperty('--ak',k.toFixed(3));}fit();window.addEventListener('resize',fit);if(a.classList.contains('animhero'))return;if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){a.classList.toggle('apause',!e.isIntersecting);});}).observe(a);}});
+document.querySelectorAll('.pk button').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.f.toLowerCase();document.querySelectorAll('.ansimg').forEach(function(im){im.src=im.getAttribute('data-s'+k);});document.querySelectorAll('.pk button').forEach(function(x){x.classList.remove('on');});b.classList.add('on');document.getElementById('flv').textContent=b.dataset.f;});});
 })();
 </script>
 </body></html>
