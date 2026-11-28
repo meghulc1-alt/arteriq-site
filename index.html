@@ -71,8 +71,8 @@ a{color:inherit;text-decoration:none}
 /* trust strip */
 .strip{border-bottom:1px solid var(--rule)}
 .strip .w{display:grid;grid-template-columns:repeat(4,1fr)}
-.strip div{padding:30px 0;border-left:1px solid var(--rule);padding-left:28px}
-.strip div:first-child{border-left:0;padding-left:0}
+.strip .w>div{padding:30px 0;border-left:1px solid var(--rule);padding-left:28px}
+.strip .w>div:first-child{border-left:0;padding-left:0}
 .strip b{display:block;font:400 30px/1 var(--serif);color:var(--ink)}
 .strip span{font-size:13px;color:var(--mute);letter-spacing:.02em}
 
@@ -186,17 +186,17 @@ section{position:relative}
 @media (max-width:1000px){.why div{grid-template-columns:1fr;gap:4px}}
 .ritimg{background:radial-gradient(60% 55% at 50% 52%,#EFE6DB 0%,rgba(239,230,219,0) 70%)!important;aspect-ratio:1/1;position:relative;container-type:inline-size}
 .sch{position:absolute;width:50cqw;aspect-ratio:1.46;background:linear-gradient(160deg,#FBF8F3,#F2ECE4);border-radius:1.2cqw;box-shadow:0 3cqw 5cqw -2.5cqw rgba(40,20,15,.35),0 .4cqw .8cqw rgba(40,20,15,.08);padding:4.6cqw 3.8cqw 3cqw;color:var(--fc);font-family:var(--sans);overflow:hidden}
-.sch .band{position:absolute;left:0;right:0;top:0;height:2.1cqw;background:var(--fc)}
+.sch .sc-band{position:absolute;left:0;right:0;top:0;height:2.1cqw;background:var(--fc)}
 .sch p{margin:0;line-height:1}
-.sk{font-size:1.25cqw;letter-spacing:.3em;text-transform:uppercase;font-weight:600}
-.sb{font:400 5.2cqw/1 var(--serif)!important;margin-top:2.2cqw!important;color:var(--fc)}.sb em{font-style:normal;color:var(--brass)}
-.sn{font-size:1.5cqw;margin-top:1.6cqw!important;font-weight:500}
-.sd{position:absolute;right:3.8cqw;top:4.2cqw;text-align:right;font:300 9cqw/.9 var(--sans)!important;letter-spacing:-.04em}
-.sd small{display:block;font-size:1.1cqw;letter-spacing:.28em;font-weight:500;text-transform:uppercase}
-.sd small:last-child{margin-top:1.2cqw}
-.sf{position:absolute;left:3.8cqw;bottom:3cqw;display:flex;align-items:center;gap:1cqw;font-size:1.85cqw;font-weight:600;padding-top:3cqw}
-.sf span{width:1.7cqw;height:1.7cqw;border-radius:50%;background:var(--fc)}
-.st{position:absolute;right:3.8cqw;bottom:3.2cqw;font-size:1.3cqw;font-weight:500}
+.sc-sk{font-size:1.25cqw;letter-spacing:.3em;text-transform:uppercase;font-weight:600}
+.sc-sb{font:400 5.2cqw/1 var(--serif)!important;margin-top:2.2cqw!important;color:var(--fc)}.sc-sb em{font-style:normal;color:var(--brass)}
+.sc-sn{font-size:1.5cqw;margin-top:1.6cqw!important;font-weight:500}
+.sc-sd{position:absolute;right:3.8cqw;top:4.2cqw;text-align:right;font:300 9cqw/.9 var(--sans)!important;letter-spacing:-.04em}
+.sc-sd small{display:block;font-size:1.1cqw;letter-spacing:.28em;font-weight:500;text-transform:uppercase}
+.sc-sd small:last-child{margin-top:1.2cqw}
+.sc-sf{position:absolute;left:3.8cqw;bottom:3cqw;display:flex;align-items:center;gap:1cqw;font-size:1.85cqw;font-weight:600;padding-top:3cqw}
+.sc-sf span{width:1.7cqw;height:1.7cqw;border-radius:50%;background:var(--fc)}
+.sc-st{position:absolute;right:3.8cqw;bottom:3.2cqw;font-size:1.3cqw;font-weight:500}
 .sch::after{content:"";position:absolute;left:3.8cqw;right:3.8cqw;bottom:7.6cqw;height:1px;background:currentColor;opacity:.22}
 .s1{left:2%;top:9%;transform:rotate(-7deg)}
 .s3{right:1%;top:23%;transform:rotate(6deg)}
@@ -304,7 +304,7 @@ section{position:relative}
  .hfoot{grid-template-columns:1fr;gap:28px}
  .hbtns .btn{flex:1;justify-content:center}
  .strip .w{grid-template-columns:1fr 1fr}
- .strip div{padding:22px 0 22px 20px}.strip div:nth-child(3){border-left:0;padding-left:0;border-top:1px solid var(--rule)}.strip div:nth-child(4){border-top:1px solid var(--rule)}
+ .strip .w>div{padding:22px 0 22px 20px}.strip .w>div:nth-child(3){border-left:0;padding-left:0;border-top:1px solid var(--rule)}.strip .w>div:nth-child(4){border-top:1px solid var(--rule)}
  .strip b{font-size:24px}
  .prob .w,.scih,.rit .w,.prh,.fnd .w,.honh,.safe,.offer .w,.faq .w{grid-template-columns:1fr;gap:40px}
  .steps,.tline,.nots{grid-template-columns:1fr}
@@ -315,7 +315,7 @@ section{position:relative}
  .lrbar{grid-column:1/-1}
  .lrv{font-size:24px}
  .repf{flex-direction:column}
- .glb{margin:0 -10vw}
+ .glb{margin:0 auto;max-width:560px;width:110%}
  .ofimg{position:relative;top:0}
  .ftg{grid-template-columns:1fr 1fr}.ftg>div:first-child{grid-column:1/-1}
  .ftb{flex-direction:column}
@@ -396,9 +396,9 @@ section{position:relative}
 
 <section class="ch rit" id="ritual"><div class="w">
 <div class="ritimg rv" aria-label="Three Arter.IQ sachets: Chocolate day 01, Orange day 24, Unflavoured day 60">
-<div class="sch s1" style="--fc:#5B3424"><i class="band"></i><p class="sk">Protocol 60</p><p class="sb">Arter<em>.</em>IQ</p><p class="sn">Nattokinase 10,000 FU</p><p class="sd"><small>Day</small>01<small>of 60</small></p><p class="sf"><span></span>Chocolate</p><p class="st">Test it. Take it. Prove it.</p></div>
-<div class="sch s3" style="--fc:#9C8B7C"><i class="band"></i><p class="sk">Protocol 60</p><p class="sb">Arter<em>.</em>IQ</p><p class="sn">Nattokinase 10,000 FU</p><p class="sd"><small>Day</small>60<small>of 60</small></p><p class="sf"><span></span>Unflavoured</p><p class="st">Test it. Take it. Prove it.</p></div>
-<div class="sch s2" style="--fc:#B8692E"><i class="band"></i><p class="sk">Protocol 60</p><p class="sb">Arter<em>.</em>IQ</p><p class="sn">Nattokinase 10,000 FU</p><p class="sd"><small>Day</small>24<small>of 60</small></p><p class="sf"><span></span>Orange</p><p class="st">Test it. Take it. Prove it.</p></div>
+<div class="sch s1" style="--fc:#5B3424"><i class="sc-band"></i><p class="sc-sk">Protocol 60</p><p class="sc-sb">Arter<em>.</em>IQ</p><p class="sc-sn">Nattokinase 10,000 FU</p><p class="sc-sd"><small>Day</small>01<small>of 60</small></p><p class="sc-sf"><span></span>Chocolate</p><p class="sc-st">Test it. Take it. Prove it.</p></div>
+<div class="sch s3" style="--fc:#9C8B7C"><i class="sc-band"></i><p class="sc-sk">Protocol 60</p><p class="sc-sb">Arter<em>.</em>IQ</p><p class="sc-sn">Nattokinase 10,000 FU</p><p class="sc-sd"><small>Day</small>60<small>of 60</small></p><p class="sc-sf"><span></span>Unflavoured</p><p class="sc-st">Test it. Take it. Prove it.</p></div>
+<div class="sch s2" style="--fc:#B8692E"><i class="sc-band"></i><p class="sc-sk">Protocol 60</p><p class="sc-sb">Arter<em>.</em>IQ</p><p class="sc-sn">Nattokinase 10,000 FU</p><p class="sc-sd"><small>Day</small>24<small>of 60</small></p><p class="sc-sf"><span></span>Orange</p><p class="sc-st">Test it. Take it. Prove it.</p></div>
 <span class="cap">Sixty sachets, numbered by day.</span></div>
 <div class="rv"><p class="chn">III.</p><p class="lab">The ritual</p>
 <h2 class="ser h2" style="margin:22px 0 28px">One sachet. <em>Every morning.</em></h2>
