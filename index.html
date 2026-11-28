@@ -315,7 +315,7 @@ section{position:relative}
  .lrbar{grid-column:1/-1}
  .lrv{font-size:24px}
  .repf{flex-direction:column}
- .glb{margin:0 auto;max-width:560px;width:110%}
+ .glb{margin:0 auto;max-width:560px;width:100%}
  .ofimg{position:relative;top:0}
  .ftg{grid-template-columns:1fr 1fr}.ftg>div:first-child{grid-column:1/-1}
  .ftb{flex-direction:column}
@@ -325,6 +325,66 @@ section{position:relative}
  .reph{flex-direction:column;align-items:flex-start;gap:10px}
  .caps{grid-template-columns:56px 1fr}.caps img{width:56px;height:56px}.caps a{grid-column:2;justify-self:start}
  .hh{font-size:clamp(50px,13.5vw,72px)}
+}
+/* ===== phone-first refinements ===== */
+.burg,.mnav,.sbar,.swh,.repmore{display:none}
+@media (max-width:1000px){
+ :root{--mute:#6E615D}
+ html,body,main>section,.offer{overflow-x:clip}
+ .hcta{display:none!important}
+ .burg{display:flex;flex-direction:column;justify-content:center;gap:7px;width:44px;height:44px;margin-right:-10px;padding:0 10px;background:none;border:0;color:inherit;cursor:pointer}
+ .burg i{display:block;height:1.5px;background:currentColor;transition:transform .5s var(--ease),width .5s var(--ease)}
+ .burg i:last-child{width:62%;margin-left:auto}
+ body.mo .burg i:first-child{transform:translateY(4.25px) rotate(45deg)}
+ body.mo .burg i:last-child{width:100%;transform:translateY(-4.25px) rotate(-45deg)}
+ body.mo .hd{color:var(--ink)!important;background:var(--paper)!important;border-bottom-color:var(--rule)!important;-webkit-backdrop-filter:none;backdrop-filter:none}
+ body.mo{overflow:hidden}
+ .mnav{display:flex;flex-direction:column;position:fixed;inset:0;z-index:49;background:var(--paper);padding:96px var(--pad) max(28px,env(safe-area-inset-bottom));opacity:0;visibility:hidden;transition:opacity .5s var(--ease),visibility .5s}
+ body.mo .mnav{opacity:1;visibility:visible}
+ .mnav .ml{display:flex;justify-content:space-between;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--rule);font:400 36px/1.1 var(--serif);color:var(--ink);opacity:0;transform:translateY(14px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+ .mnav .ml:first-child{border-top:1px solid var(--ink)}
+ .mnav .ml span{font:italic 400 17px var(--serif);color:var(--brass)}
+ body.mo .mnav .ml{opacity:1;transform:none}
+ body.mo .mnav .ml:nth-child(2){transition-delay:.05s}body.mo .mnav .ml:nth-child(3){transition-delay:.1s}body.mo .mnav .ml:nth-child(4){transition-delay:.15s}body.mo .mnav .ml:nth-child(5){transition-delay:.2s}
+ .mfoot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:24px}
+ .mfoot p{font:400 32px/1 var(--serif);color:var(--ink)}
+ .mfoot small{font-size:12px;color:var(--mute)}
+ .mfoot .btn{height:52px;padding:0 30px}
+ .sbar{display:flex;position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:40;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 22px;border-radius:999px;background:rgba(26,18,20,.92);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);color:var(--paper);box-shadow:0 18px 40px -14px rgba(0,0,0,.5);transform:translateY(150%);transition:transform .6s var(--ease)}
+ .sbar.on{transform:none}
+ body.mo .sbar{transform:translateY(150%)}
+ .sbar b{display:block;font:400 19px/1.1 var(--serif);font-weight:400}
+ .sbar small{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(245,240,232,.6)}
+ .sbar a{display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 22px;border-radius:999px;background:var(--paper);color:var(--ink);font:500 14px/1 var(--sans)}
+ .ft{padding-bottom:120px!important}
+ .hin .lab{font-size:10px;letter-spacing:.15em;white-space:nowrap}.hin .lab::before{display:none}
+ .hbtns{flex-direction:row!important;align-items:center;gap:28px}
+ .hbtns .btn.b-light{flex:none!important;width:auto!important;padding:0 26px}
+ .hbtns .btn.b-line{flex:none!important;width:auto!important;height:auto;padding:0 0 5px;border:0;border-bottom:1px solid currentColor;border-radius:0}
+ .ch{padding:84px 0}
+ .swh{display:flex;align-items:center;gap:10px;font:500 11px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--mute);margin:0 0 18px}
+ .swh span{animation:swn 1.8s var(--ease) infinite}
+ @keyframes swn{0%,100%{transform:none}50%{transform:translateX(6px)}}
+ .steps,.tline{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin-left:calc(var(--pad)*-1);margin-right:calc(var(--pad)*-1);padding:0 var(--pad) 4px;scroll-padding:0 var(--pad);gap:12px;border-top:0!important}
+ .steps::-webkit-scrollbar,.tline::-webkit-scrollbar{display:none}
+ .st,.st+.st{flex:0 0 84%;scroll-snap-align:start;border:1px solid var(--rule)!important;padding:22px 22px 26px!important;background:var(--paper)}
+ .st .sv{margin:12px 0 20px}
+ .st h3{font-size:28px}
+ .tline div,.tline div+div{flex:0 0 80%;scroll-snap-align:start;border:1px solid var(--rulew)!important;padding:24px!important}
+ .tline{margin-bottom:56px}
+ .spec{display:grid;grid-template-columns:1fr 1fr}
+ .spec div{grid-template-columns:1fr!important;gap:6px;padding:16px 0}
+ .spec div:nth-child(even){padding-left:16px;border-left:1px solid var(--rule)}
+ .rep .lx{display:none}.rep.all .lx{display:grid}
+ .repmore{display:block;width:100%;margin:20px 0 4px;height:50px;border:1px solid var(--ink);border-radius:999px;background:none;font:500 14px var(--sans);color:var(--ink);cursor:pointer}
+ .rep.all .repmore{display:none}
+ .lrv{font-size:32px!important}
+ .pk{flex-wrap:nowrap!important;gap:6px}
+ .pk button{flex:1 1 auto;justify-content:center;padding:0 8px;gap:7px;font-size:12.5px;height:46px}
+ .pk button i{width:9px;height:9px}
+ .ofimg{aspect-ratio:1/.95;margin:0 -8px}
+ .src,.repf,.ofnote,.caps span,.strip span,.lrn span,.lrc span,.spec dt{font-size:13.5px!important}
+ .fq p,.letter p,.st p{font-size:16px}
 }
 /* box animation */
 .anim{position:absolute;inset:0;overflow:hidden;background:none}
@@ -352,7 +412,9 @@ section{position:relative}
 <a class="logo" href="#top">Arter<i>.</i>IQ</a>
 <nav class="nav"><a href="science.html">The science</a><a href="#ritual">The ritual</a><a href="#proof">The proof</a><a href="#faq">Questions</a></nav>
 <a class="hcta" href="#begin">Begin <b>Protocol 60</b></a>
+<button class="burg" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><i></i><i></i></button>
 </div></header>
+<nav class="mnav" id="mnav" aria-label="Menu"><a class="ml" href="science.html">The science <span>i.</span></a><a class="ml" href="#ritual">The ritual <span>ii.</span></a><a class="ml" href="#proof">The proof <span>iii.</span></a><a class="ml" href="journey.html">Your 60 days <span>iv.</span></a><a class="ml" href="#faq">Questions <span>v.</span></a><div class="mfoot"><div><p>₹9,999</p><small>Protocol 60 · everything included</small></div><a class="btn b-ink" href="#begin">Begin</a></div></nav>
 
 <main>
 <section class="hero dark" id="top">
@@ -386,7 +448,7 @@ section{position:relative}
 
 <section class="ch sci" id="science"><div class="w">
 <div class="scih"><div class="rv"><p class="chn">II.</p><p class="lab">The science</p></div><h2 class="ser h2 rv">One enzyme from Japan, <em>for the way blood flows.</em></h2></div>
-<div class="steps">
+<p class="swh">Swipe <span>→</span></p><div class="steps">
 <div class="st rv"><span class="stn">i.</span><svg class="sv" viewBox="10 22 260 146" role="img" aria-label="Blood cells flowing freely on one side and sticking together on the other" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="gC0" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#D8737C"/><stop offset=".55" stop-color="#B4434E"/><stop offset="1" stop-color="#7A1622"/></radialGradient><linearGradient id="gW0" x1="0" x2="1"><stop offset="0" stop-color="#7A1622" stop-opacity=".25"/><stop offset=".5" stop-color="#7A1622"/><stop offset="1" stop-color="#7A1622" stop-opacity=".25"/></linearGradient><linearGradient id="gL0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4E4E0"/><stop offset="1" stop-color="#FBF5F2"/></linearGradient></defs><path d="M14 52 C90 40 190 40 266 52" fill="none" stroke="url(#gW0)" stroke-width="1.4"/><path d="M14 118 C90 130 190 130 266 118" fill="none" stroke="url(#gW0)" stroke-width="1.4"/><path d="M14 58 C90 47 190 47 266 58 L266 112 C190 123 90 123 14 112Z" fill="url(#gL0)" opacity=".7"/><g class="drift"><g class="" transform="translate(40 72) rotate(-20) scale(0.9)"><ellipse rx="12.5" ry="10" fill="url(#gC0)" stroke="#7A1622" stroke-width=".9"/><ellipse rx="5.8" ry="4.2" fill="#B4434E" opacity=".35"/></g><g class="" transform="translate(70 98) rotate(15) scale(0.8)"><ellipse rx="12.5" ry="10" fill="url(#gC0)" stroke="#7A1622" stroke-width=".9"/><ellipse rx="5.8" ry="4.2" fill="#B4434E" opacity=".35"/></g><g class="" transform="translate(98 78) rotate(5) scale(0.85)"><ellipse rx="12.5" ry="10" fill="url(#gC0)" stroke="#7A1622" stroke-width=".9"/><ellipse rx="5.8" ry="4.2" fill="#B4434E" opacity=".35"/></g></g><g stroke="#7A1622" stroke-width=".7" opacity=".55" fill="none" class="mesh"><path d="M150 66 L238 104 M158 104 L232 68 M172 60 L210 112 M196 62 L178 110 M150 84 L246 86"/></g><g class="" transform="translate(176 76) rotate(-10) scale(0.95)"><ellipse rx="12.5" ry="10" fill="url(#gC0)" stroke="#7A1622" stroke-width=".9"/><ellipse rx="5.8" ry="4.2" fill="#B4434E" opacity=".35"/></g><g class="" transform="translate(200 92) rotate(20) scale(0.95)"><ellipse rx="12.5" ry="10" fill="url(#gC0)" stroke="#7A1622" stroke-width=".9"/><ellipse rx="5.8" ry="4.2" fill="#B4434E" opacity=".35"/></g><g class="" transform="translate(222 74) rotate(-5) scale(0.9)"><ellipse rx="12.5" ry="10" fill="url(#gC0)" stroke="#7A1622" stroke-width=".9"/><ellipse rx="5.8" ry="4.2" fill="#B4434E" opacity=".35"/></g><g class="" transform="translate(190 104) rotate(10) scale(0.85)"><ellipse rx="12.5" ry="10" fill="url(#gC0)" stroke="#7A1622" stroke-width=".9"/><ellipse rx="5.8" ry="4.2" fill="#B4434E" opacity=".35"/></g><g class="" transform="translate(214 106) rotate(-15) scale(0.8)"><ellipse rx="12.5" ry="10" fill="url(#gC0)" stroke="#7A1622" stroke-width=".9"/><ellipse rx="5.8" ry="4.2" fill="#B4434E" opacity=".35"/></g><g class="" transform="translate(166 96) rotate(25) scale(0.85)"><ellipse rx="12.5" ry="10" fill="url(#gC0)" stroke="#7A1622" stroke-width=".9"/><ellipse rx="5.8" ry="4.2" fill="#B4434E" opacity=".35"/></g><text x="40" y="150" font-size="9" letter-spacing="1.6" fill="#7A1622" opacity=".55" font-family="DM Sans,system-ui">FLOWING</text><text x="170" y="150" font-size="9" letter-spacing="1.6" fill="#7A1622" opacity=".55" font-family="DM Sans,system-ui">STICKY</text></svg><h3>Blood can <em>thicken.</em></h3><p>Age, stress and diet make blood stickier over time, so it moves less freely through your arteries.</p></div>
 <div class="st rv"><span class="stn">ii.</span><svg class="sv" viewBox="10 22 260 146" role="img" aria-label="Soybeans in a pod with a nattokinase enzyme" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="gC2" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#D8737C"/><stop offset=".55" stop-color="#B4434E"/><stop offset="1" stop-color="#7A1622"/></radialGradient><linearGradient id="gW2" x1="0" x2="1"><stop offset="0" stop-color="#7A1622" stop-opacity=".25"/><stop offset=".5" stop-color="#7A1622"/><stop offset="1" stop-color="#7A1622" stop-opacity=".25"/></linearGradient><linearGradient id="gL2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4E4E0"/><stop offset="1" stop-color="#FBF5F2"/></linearGradient></defs><path class="enso" d="M140 22 A60 60 0 1 1 86 52" fill="none" stroke="#7A1622" stroke-width="2.2" stroke-linecap="round" opacity=".28"/><g transform="translate(140 84) rotate(-24)"><path d="M-46 0 C-40 -22 40 -22 46 0 C40 22 -40 22 -46 0Z" fill="url(#gL2)" stroke="#7A1622" stroke-width="1.2"/><g fill="#F7EDE9" stroke="#7A1622" stroke-width="1"><ellipse cx="-24" cy="0" rx="11" ry="9"/><ellipse cx="0" cy="0" rx="11" ry="9"/><ellipse cx="24" cy="0" rx="11" ry="9"/></g><path d="M46 0 q10 -2 16 -10" fill="none" stroke="#7A1622" stroke-width="1.1" stroke-linecap="round"/></g><g class="enz" fill="none" stroke="#B4434E" stroke-width="1.1"><circle cx="214" cy="40" r="5" fill="#B4434E" fill-opacity=".25"/><circle cx="230" cy="52" r="4"/><circle cx="222" cy="68" r="5" fill="#B4434E" fill-opacity=".25"/><circle cx="238" cy="78" r="3.5"/><path d="M218 43 L227 49 M228 56 L224 63 M226 72 L235 76"/></g><text x="140" y="158" text-anchor="middle" font-size="9" letter-spacing="1.8" fill="#7A1622" opacity=".55" font-family="DM Sans,system-ui">NATTO · JAPAN</text></svg><h3>Meet <em>nattokinase.</em></h3><p>A natural enzyme from natto, the fermented soybean food Japan has eaten for over a thousand years.</p></div>
 <div class="st rv"><span class="stn">iii.</span><svg class="sv" viewBox="10 22 260 146" role="img" aria-label="Fibrin strands breaking apart as blood cells flow freely" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="gC3" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#D8737C"/><stop offset=".55" stop-color="#B4434E"/><stop offset="1" stop-color="#7A1622"/></radialGradient><linearGradient id="gW3" x1="0" x2="1"><stop offset="0" stop-color="#7A1622" stop-opacity=".25"/><stop offset=".5" stop-color="#7A1622"/><stop offset="1" stop-color="#7A1622" stop-opacity=".25"/></linearGradient><linearGradient id="gL3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4E4E0"/><stop offset="1" stop-color="#FBF5F2"/></linearGradient></defs><path d="M14 52 C90 40 190 40 266 52" fill="none" stroke="url(#gW3)" stroke-width="1.4"/><path d="M14 118 C90 130 190 130 266 118" fill="none" stroke="url(#gW3)" stroke-width="1.4"/><path d="M14 58 C90 47 190 47 266 58 L266 112 C190 123 90 123 14 112Z" fill="url(#gL3)" opacity=".7"/><g stroke="#7A1622" stroke-width=".8" fill="none" stroke-linecap="round" class="snap"><path d="M40 66 L62 78 M70 82 L92 96"/><path d="M44 104 L60 94 M72 88 L88 72"/><path d="M36 84 L54 85 M66 86 L90 87"/></g><g class="drift2"><g class="" transform="translate(130 80) rotate(-10) scale(0.85)"><ellipse rx="12.5" ry="10" fill="url(#gC3)" stroke="#7A1622" stroke-width=".9"/><ellipse rx="5.8" ry="4.2" fill="#B4434E" opacity=".35"/></g><g class="" transform="translate(160 96) rotate(15) scale(0.85)"><ellipse rx="12.5" ry="10" fill="url(#gC3)" stroke="#7A1622" stroke-width=".9"/><ellipse rx="5.8" ry="4.2" fill="#B4434E" opacity=".35"/></g><g class="" transform="translate(190 76) rotate(0) scale(0.85)"><ellipse rx="12.5" ry="10" fill="url(#gC3)" stroke="#7A1622" stroke-width=".9"/><ellipse rx="5.8" ry="4.2" fill="#B4434E" opacity=".35"/></g><g class="" transform="translate(222 94) rotate(-20) scale(0.85)"><ellipse rx="12.5" ry="10" fill="url(#gC3)" stroke="#7A1622" stroke-width=".9"/><ellipse rx="5.8" ry="4.2" fill="#B4434E" opacity=".35"/></g></g><path d="M120 140 H236" stroke="#B4434E" stroke-width="1.3" stroke-linecap="round"/><path d="M228 134 L238 140 L228 146" fill="none" stroke="#B4434E" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><text x="40" y="150" font-size="9" letter-spacing="1.6" fill="#7A1622" opacity=".55" font-family="DM Sans,system-ui">FIBRIN</text></svg><h3>Smoother <em>flow.</em></h3><p>It helps break down fibrin, the protein that forms clots. In trials it also gave a small drop in blood pressure.</p></div>
@@ -410,9 +472,9 @@ section{position:relative}
 <section class="ch proof dark" id="proof"><div class="w">
 <div class="prh"><div class="rv"><p class="chn" style="color:var(--brass)">IV.</p><p class="lab">The proof</p><h2 class="ser h2" style="margin-top:22px">Don’t take our word. <em>Take your blood test.</em></h2></div>
 <p class="lead rv">Most supplements ask you to trust them. We ask you to test us: the same home test, at the same lab, before your first sachet and at day sixty.</p></div>
-<div class="tline rv"><div><b>Day 0</b><span>A home blood test and a blood pressure reading, before you begin.</span></div><div><b>Day 60</b><span>The same test again, at the same lab, so the numbers are fair to compare.</span></div><div><b>Your answer</b><span>A specialist goes through both reports with you, in plain words.</span></div></div>
+<p class="swh" style="color:rgba(245,240,232,.55)">Swipe <span>→</span></p><div class="tline rv"><div><b>Day 0</b><span>A home blood test and a blood pressure reading, before you begin.</span></div><div><b>Day 60</b><span>The same test again, at the same lab, so the numbers are fair to compare.</span></div><div><b>Your answer</b><span>A specialist goes through both reports with you, in plain words.</span></div></div>
 <div class="rep rv"><div class="reph"><h3 class="ser">Your Day 0 and Day 60 report</h3><small>Illustrative example</small></div>
-<div class="lr rv"><div class="lrn"><b>Fibrinogen</b><span>The protein that helps blood clot</span></div><div class="lrv"><span class="d0">420</span><span class="ar">→</span><span class="d60">372</span><small>mg/dL</small></div><div class="lrbar"><i style="left:70%" class="p0"></i><i style="left:52%" class="p1"></i></div><div class="lrc"><b>−11%</b><span>Back in the healthy range</span></div></div><div class="lr rv"><div class="lrn"><b>Blood pressure</b><span>Top / bottom number</span></div><div class="lrv"><span class="d0">138/88</span><span class="ar">→</span><span class="d60">133/85</span><small>mmHg</small></div><div class="lrbar"><i style="left:66%" class="p0"></i><i style="left:58%" class="p1"></i></div><div class="lrc"><b>−5 / −3</b><span>Closer to target</span></div></div><div class="lr rv"><div class="lrn"><b>Clotting time (PT)</b><span>How long blood takes to clot</span></div><div class="lrv"><span class="d0">12.1</span><span class="ar">→</span><span class="d60">12.4</span><small>sec</small></div><div class="lrbar"><i style="left:48%" class="p0"></i><i style="left:51%" class="p1"></i></div><div class="lrc"><b>Normal</b><span>Safe to continue</span></div></div><div class="lr rv"><div class="lrn"><b>LDL cholesterol</b><span>The “bad” cholesterol</span></div><div class="lrv"><span class="d0">138</span><span class="ar">→</span><span class="d60">136</span><small>mg/dL</small></div><div class="lrbar"><i style="left:62%" class="p0"></i><i style="left:61%" class="p1"></i></div><div class="lrc"><b>Same</b><span>Keep your prescribed medicine</span></div></div>
+<div class="lr rv"><div class="lrn"><b>Fibrinogen</b><span>The protein that helps blood clot</span></div><div class="lrv"><span class="d0">420</span><span class="ar">→</span><span class="d60">372</span><small>mg/dL</small></div><div class="lrbar"><i style="left:70%" class="p0"></i><i style="left:52%" class="p1"></i></div><div class="lrc"><b>−11%</b><span>Back in the healthy range</span></div></div><div class="lr rv"><div class="lrn"><b>Blood pressure</b><span>Top / bottom number</span></div><div class="lrv"><span class="d0">138/88</span><span class="ar">→</span><span class="d60">133/85</span><small>mmHg</small></div><div class="lrbar"><i style="left:66%" class="p0"></i><i style="left:58%" class="p1"></i></div><div class="lrc"><b>−5 / −3</b><span>Closer to target</span></div></div><div class="lr rv lx"><div class="lrn"><b>Clotting time (PT)</b><span>How long blood takes to clot</span></div><div class="lrv"><span class="d0">12.1</span><span class="ar">→</span><span class="d60">12.4</span><small>sec</small></div><div class="lrbar"><i style="left:48%" class="p0"></i><i style="left:51%" class="p1"></i></div><div class="lrc"><b>Normal</b><span>Safe to continue</span></div></div><div class="lr rv lx"><div class="lrn"><b>LDL cholesterol</b><span>The “bad” cholesterol</span></div><div class="lrv"><span class="d0">138</span><span class="ar">→</span><span class="d60">136</span><small>mg/dL</small></div><div class="lrbar"><i style="left:62%" class="p0"></i><i style="left:61%" class="p1"></i></div><div class="lrc"><b>Same</b><span>Keep your prescribed medicine</span></div></div><button class="repmore" type="button">Show all four results</button>
 <div class="repf"><p>Illustrative example only, not real patient data. Changes in studies were modest and results vary; some people see no change, and your report will show exactly that. A change can’t prove nattokinase alone caused it. Never stop prescribed medicine without your doctor.</p><span class="sig">Reviewed with your specialist</span></div>
 </div>
 </div></section>
@@ -464,6 +526,7 @@ section{position:relative}
 <div class="ftb"><p>Arter.IQ is a nutraceutical, not a medicine. It is not intended to diagnose, treat, cure or prevent any disease and does not replace prescribed treatment. Consult your doctor if you are pregnant, nursing, managing a medical condition, or taking blood thinners or blood pressure medicine. Marketing information, not medical advice.</p><p class="ftc">© 2026 Arter.IQ · Made in India · FSSAI Lic. No. [—]</p></div>
 </div></footer>
 
+<div class="sbar" id="sbar" aria-label="Buy Protocol 60"><div><b>Protocol 60 · ₹9,999</b><small>Everything included</small></div><a href="#begin">Begin <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
 <script>
 (function(){
 var m=innerWidth<=1000;
@@ -479,6 +542,13 @@ function f(){t=0;hd.classList.toggle('sc',scrollY>40);var y=40,on=false;dk.forEa
 addEventListener('scroll',function(){if(!t){t=1;requestAnimationFrame(f);}},{passive:true});f();
 var bt=document.getElementById('beats'),bd=document.querySelector('.bdot'),t0=performance.now();
 if(bt){setInterval(function(){bt.textContent=Math.max(1,Math.round((performance.now()-t0)/1000*1.2)).toLocaleString('en-IN');if(bd&&!rm){bd.classList.remove('on');void bd.offsetWidth;bd.classList.add('on');}},833);}
+var bg=document.querySelector('.burg');if(bg){bg.addEventListener('click',function(){var o=document.body.classList.toggle('mo');bg.setAttribute('aria-expanded',o);});document.querySelectorAll('.mnav a').forEach(function(a){a.addEventListener('click',function(){document.body.classList.remove('mo');bg.setAttribute('aria-expanded',false);});});}
+document.querySelectorAll('.repmore').forEach(function(b){b.addEventListener('click',function(){b.closest('.rep').classList.add('all');});});
+var sb=document.getElementById('sbar'),ofs=document.getElementById('begin'),ofv=false;
+function sbu(){if(sb)sb.classList.toggle('on',scrollY>innerHeight*.85&&!ofv);}
+if(sb&&ofs&&'IntersectionObserver' in window){new IntersectionObserver(function(es){ofv=es[0].isIntersecting;sbu();}).observe(ofs);}
+addEventListener('scroll',sbu,{passive:true});sbu();
+if(innerWidth<=1000)document.querySelectorAll('.ofimg .anim').forEach(function(a){a.setAttribute('data-kw','1.25');a.setAttribute('data-kh','3.4');});
 [].slice.call(document.querySelectorAll('.anim')).forEach(function(a){var st=a.querySelector('.ast');var kw=+(a.getAttribute('data-kw')||1.7),kh=+(a.getAttribute('data-kh')||4.1);function fit(){var k=Math.min(a.clientWidth/(408*kw),a.clientHeight/(136*kh));st.style.setProperty('--ak',k.toFixed(3));}fit();window.addEventListener('resize',fit);if(a.classList.contains('animhero'))return;if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){a.classList.toggle('apause',!e.isIntersecting);});}).observe(a);}});
 document.querySelectorAll('.pk button').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.f.toLowerCase();document.querySelectorAll('.ansimg').forEach(function(im){im.src=im.getAttribute('data-s'+k);});document.querySelectorAll('.pk button').forEach(function(x){x.classList.remove('on');});b.classList.add('on');document.getElementById('flv').textContent=b.dataset.f;});});
 })();
