@@ -57,9 +57,14 @@ a{color:inherit;text-decoration:none}
 .hero{position:relative;height:100svh;min-height:680px;color:var(--paper);overflow:hidden;background:#1A0306}
 .hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04)}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,3,6,.55) 0%,rgba(18,3,6,.15) 30%,rgba(18,3,6,.25) 55%,rgba(18,3,6,.88) 100%),linear-gradient(90deg,rgba(18,3,6,.55),rgba(18,3,6,0) 60%)}
+.hdr{position:absolute;z-index:1;right:5vw;top:10vh;width:min(30vw,480px);aspect-ratio:563/750;margin:0}
+.hdr img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.9) brightness(.92);-webkit-mask-image:linear-gradient(to right,transparent,#000 24%,#000 78%,transparent),linear-gradient(to bottom,transparent,#000 14%,#000 52%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 24%,#000 78%,transparent),linear-gradient(to bottom,transparent,#000 14%,#000 52%,transparent);mask-composite:intersect}
+.hdr figcaption{position:absolute;left:18%;right:14%;bottom:20%;display:flex;justify-content:space-between;font:400 22px/1 var(--serif);color:var(--paper)}
+.hdr figcaption i{font-size:13px;color:#E2C9A6;margin-right:7px;font-style:normal}
+@media (max-width:1000px){.hdr{right:-8vw;top:6svh;width:min(64vw,340px)}.hdr img{opacity:.92}.hdr figcaption{font-size:17px;left:16%;right:16%;bottom:16%}.hdr figcaption i{font-size:11px}}
 .hin{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(48px,8vh,96px)}
 .hin .lab{color:rgba(245,240,232,.75)}
-.hh{font:400 clamp(56px,9.4vw,168px)/.94 var(--serif);letter-spacing:-.025em;margin:28px 0 0;color:var(--paper)}
+.hh{font:400 clamp(56px,7.8vw,140px)/.94 var(--serif);letter-spacing:-.025em;margin:28px 0 0;color:var(--paper)}
 .hh em{font-style:italic;color:#F1D9D6}
 .hfoot{display:grid;grid-template-columns:1fr auto;align-items:end;gap:40px;margin-top:clamp(36px,5vh,56px);padding-top:28px;border-top:1px solid var(--rulew)}
 .hfoot p{max-width:44ch;color:rgba(245,240,232,.78);font-size:16px}
@@ -454,11 +459,12 @@ section{position:relative}
 <main>
 <section class="hero dark" id="top">
 <video id="hv" autoplay muted loop playsinline preload="auto" poster="images/flow-poster.webp" data-d="images/flow.mp4" data-m="images/flow-m.mp4" data-pm="images/flow-poster-m.webp"></video>
+<figure class="hdr"><img src="images/drink-mugs.webp" alt="Two mugs of the chocolate Arter.IQ drink on a wooden table" width="563" height="750" fetchpriority="high"></figure>
 <div class="w hin">
-<p class="lab rv">Protocol 60 &nbsp;·&nbsp; Japanese cardiovascular care</p>
+<p class="lab rv">Your daily heart drink &nbsp;·&nbsp; 10,000 FU nattokinase</p>
 <h1 class="hh rv">Backed by research.<br><em>Proven by your blood.</em></h1>
 <div class="hfoot rv">
-<p>One <b>10,000 FU nattokinase</b> sachet a day, with a home blood test before you begin and again at day sixty, reviewed with a specialist.</p>
+<p><b>One sachet, stirred into water, every morning.</b> With a home blood test before you begin and again at day sixty, reviewed with a specialist.</p>
 <div class="hbtns"><a class="btn b-light" href="#begin">Begin Protocol 60 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn b-line" href="science.html">The science</a></div>
 </div></div>
 <span class="scue" aria-hidden="true"></span>
@@ -470,16 +476,6 @@ section{position:relative}
 <div class="rv"><b>1 specialist</b><span>Your results, explained</span></div>
 <div class="rv"><b>Made in India</b><span>For Indian hearts</span></div>
 </div></div>
-
-<section class="drk dark" id="drink"><div class="w">
-<div class="rv"><p class="lab">The daily ritual</p>
-<h2 class="ser h2" style="margin:22px 0 26px">Your heart&#8217;s <em>morning drink.</em></h2>
-<p class="lead">One sachet of 10,000 FU nattokinase, stirred into water. Thirty seconds, every morning, for sixty days.</p>
-<div class="dsteps"><div><b>i.</b><span>Tear.</span><small>One sachet, one day.</small></div><div><b>ii.</b><span>Stir.</span><small>Into warm or cool water.</small></div><div><b>iii.</b><span>Drink.</span><small>Every morning.</small></div></div>
-<div class="dfl"><span><i style="background:#8A5A3C"></i>Chocolate</span><span><i style="background:#B8692E"></i>Orange</span><span><i style="background:#9C8B7C"></i>Unflavoured</span></div>
-</div>
-<figure class="dimg rv" style="margin:0"><img src="images/drink-mugs.webp" alt="Two mugs of chocolate Arter.IQ drink on a wooden table" width="563" height="750" loading="lazy"><figcaption class="cap">Chocolate, every morning.</figcaption></figure>
-</div></section>
 
 <section class="ch prob" id="why"><div class="w">
 <div class="rv"><p class="chn">I.</p><p class="big">10<sup>years</sup></p></div>
