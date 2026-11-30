@@ -75,6 +75,22 @@ a{color:inherit;text-decoration:none}
 .strip .w>div:first-child{border-left:0;padding-left:0}
 .strip b{display:block;font:400 30px/1 var(--serif);color:var(--ink)}
 .strip span{font-size:13px;color:var(--mute);letter-spacing:.02em}
+.drk{background:#211613;color:var(--paper);padding:clamp(90px,11vw,170px) 0;overflow:hidden}
+.drk .w{display:grid;grid-template-columns:5fr 6fr;gap:6vw;align-items:center}
+.drk .lab{color:#CDB490}
+.drk .ser{color:var(--paper)}
+.drk .lead{color:rgba(245,240,232,.82)}
+.dimg{justify-self:end;width:min(580px,100%);aspect-ratio:563/750;position:relative}
+.dimg img{display:block;width:100%;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(to right,transparent,#000 22%,#000 80%,transparent),linear-gradient(to bottom,transparent,#000 16%,#000 76%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 22%,#000 80%,transparent),linear-gradient(to bottom,transparent,#000 16%,#000 76%,transparent);mask-composite:intersect}
+.dimg .cap{position:absolute;right:14%;bottom:7%;font:italic 400 17px/1 var(--serif);color:rgba(245,240,232,.7)}
+.dsteps{display:grid;grid-template-columns:repeat(3,1fr);margin-top:40px;border-top:1px solid var(--rulew)}
+.dsteps div{padding:22px 18px 0 0}
+.dsteps b{display:block;font:400 15px/1 var(--serif);color:#CDB490;margin-bottom:10px}
+.dsteps span{display:block;font:400 30px/1 var(--serif);color:var(--paper)}
+.dsteps small{display:block;margin-top:8px;font-size:13px;line-height:1.45;color:rgba(245,240,232,.66)}
+.dfl{display:flex;flex-wrap:wrap;gap:22px;margin-top:30px;font-size:13px;letter-spacing:.04em;color:rgba(245,240,232,.78)}
+.dfl i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:9px;vertical-align:1px}
+@media (max-width:1000px){.drk .w{grid-template-columns:1fr;gap:44px}.dimg{justify-self:center;width:min(420px,92%)}.dsteps span{font-size:26px}}
 
 section{position:relative}
 .ch{padding:clamp(110px,14vw,200px) 0}
@@ -454,6 +470,16 @@ section{position:relative}
 <div class="rv"><b>1 specialist</b><span>Your results, explained</span></div>
 <div class="rv"><b>Made in India</b><span>For Indian hearts</span></div>
 </div></div>
+
+<section class="drk dark" id="drink"><div class="w">
+<div class="rv"><p class="lab">The daily ritual</p>
+<h2 class="ser h2" style="margin:22px 0 26px">Your heart&#8217;s <em>morning drink.</em></h2>
+<p class="lead">One sachet of 10,000 FU nattokinase, stirred into water. Thirty seconds, every morning, for sixty days.</p>
+<div class="dsteps"><div><b>i.</b><span>Tear.</span><small>One sachet, one day.</small></div><div><b>ii.</b><span>Stir.</span><small>Into warm or cool water.</small></div><div><b>iii.</b><span>Drink.</span><small>Every morning.</small></div></div>
+<div class="dfl"><span><i style="background:#8A5A3C"></i>Chocolate</span><span><i style="background:#B8692E"></i>Orange</span><span><i style="background:#9C8B7C"></i>Unflavoured</span></div>
+</div>
+<figure class="dimg rv" style="margin:0"><img src="images/drink-mugs.webp" alt="Two mugs of chocolate Arter.IQ drink on a wooden table" width="563" height="750" loading="lazy"><figcaption class="cap">Chocolate, every morning.</figcaption></figure>
+</div></section>
 
 <section class="ch prob" id="why"><div class="w">
 <div class="rv"><p class="chn">I.</p><p class="big">10<sup>years</sup></p></div>
