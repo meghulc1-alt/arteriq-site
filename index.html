@@ -90,11 +90,27 @@ body.mo .mnav{transform:none}
 .sbtx{flex:1;line-height:1.2}.sbtx b{font:600 15px var(--brico);display:block}.sbtx small{font-size:12px;opacity:.65}
 .sbar>a:last-child{height:46px;padding:0 20px;border-radius:999px;background:var(--red);color:#fff;font:600 15px var(--sans);display:flex;align-items:center;gap:8px}.sbar svg{width:16px}}
 
-.hbg{position:relative;aspect-ratio:3038/1500;min-height:600px;display:flex;align-items:center;overflow:hidden;padding:90px 0 40px}
+.fu{display:flex;align-items:center;gap:16px;margin:22px 0 28px;padding:14px 18px;border-radius:18px;background:rgba(255,255,255,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);width:max-content;max-width:100%;box-shadow:0 1px 0 var(--line)}
+.fu b{font:400 46px/1 var(--serif);color:var(--red);letter-spacing:-.02em;white-space:nowrap}.fu b small{font:500 15px var(--mono);color:var(--ink);letter-spacing:.06em}
+.fu span{font-size:14px;line-height:1.4;color:var(--ink)}
+.beatcue{position:relative;margin-top:34px;width:max-content;z-index:3;display:flex;flex-direction:row;align-items:center;gap:10px;color:var(--ink);font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase}
+.beatcue svg:first-child{width:120px;height:26px;color:var(--red)}
+.beatcue .ecg{stroke-dasharray:300;stroke-dashoffset:300;animation:ecgrun 1.6s linear infinite}
+@keyframes ecgrun{0%{stroke-dashoffset:300}70%{stroke-dashoffset:0}100%{stroke-dashoffset:-300}}
+.beatcue .cueh{width:22px;height:20px;animation:hb 1.2s infinite;transform-origin:50% 55%}
+.ecgdiv{position:absolute;left:0;right:0;top:-60px;height:120px;pointer-events:none}.ecgdiv svg{width:100%;height:100%;display:block}
+.rit{position:relative}
+.rv.on .h2{animation:lubdub .9s var(--ease) .15s both}
+@keyframes lubdub{0%{transform:scale(.96)}18%{transform:scale(1.035)}32%{transform:scale(.995)}46%{transform:scale(1.02)}100%{transform:scale(1)}}
+@keyframes hb{0%{transform:scale(1)}12%{transform:scale(1.15)}22%{transform:scale(.97)}34%{transform:scale(1.1)}50%,100%{transform:scale(1)}}
+@media (max-width:760px){.beatcue{display:none}.fu b{font-size:38px}}
+@media (prefers-reduced-motion:reduce){.beatcue .ecg{animation:none;stroke-dashoffset:0}.rv.on .h2{animation:none}}
+
+.hbg{position:relative;min-height:max(780px,49.4vw);display:flex;align-items:center;overflow:hidden;padding:90px 0 40px}
 .hbg picture,.hbg>picture img{position:absolute;inset:0;width:100%;height:100%}
 .hbg picture img{object-fit:cover;object-position:100% 50%}
 .hbg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(240,242,244,.9) 0%,rgba(240,242,244,.7) 28%,rgba(240,242,244,0) 46%);pointer-events:none}
-.hbg .w{position:relative;z-index:2;width:100%}
+.hbg .w{position:relative;z-index:2;width:100%;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box}
 .hbg .h2t{max-width:560px}
 .hbg .h1{font-size:clamp(54px,6.6vw,104px)!important;margin:6px 0 24px}
 .hbg .hsub{max-width:30ch;color:var(--ink)}
@@ -383,11 +399,14 @@ body.mo .mnav{transform:none}
 <p class="hpre">Most heart care starts in a hospital.</p>
 <h1 class="h1">Ours starts <em>every morning.</em></h1>
 <p class="hsub">A daily heart supplement you drink, with a home blood test on Day 0 and Day 90 to prove it’s working.</p>
+<div class="fu"><b>10,000 <small>FU</small></b><span>nattokinase in every sachet.<br>The dose we put on every pack.</span></div>
 <div class="hbtn"><a class="btn b-red" href="#packs">Start the 90-Day Proof <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn b-line" href="#benefits">See the research</a></div>
-<p class="hnote2"><span class="doc"><i>V</i></span>Every report reviewed by Dr Varsha, Pharmacologist</p>
-</div></div></section>
+<a class="beatcue" href="#how" aria-label="Scroll to the Morning Ritual"><svg viewBox="0 0 240 40" aria-hidden="true"><path class="ecg" d="M0 22 H70 L82 22 L90 6 L100 36 L110 14 L118 22 H150 L158 22 L164 12 L172 30 L178 22 H240" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="hrt cueh" viewBox="0 0 100 92" aria-hidden="true"><path d="M50 90 C30 74 4 58 4 32 C4 16 16 4 30 4 C40 4 46 10 50 17 C54 10 60 4 70 4 C84 4 96 16 96 32 C96 58 70 74 50 90Z" fill="#E0262F"/></svg><span>Scroll</span></a>
+</div></div>
 
-<section class="sec rit" id="how"><div class="w">
+</section>
+
+<section class="sec rit" id="how"><div class="ecgdiv" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path id="ecgline" d="M0 60 H420 L450 60 L470 20 L494 104 L520 8 L542 60 H600 L620 60 L634 40 L650 84 L664 60 H900 L930 60 L950 20 L974 104 L1000 8 L1022 60 H1080 L1100 60 L1114 40 L1130 84 L1144 60 H1440" fill="none" stroke="#E0262F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg></div><div class="w">
 <div class="rith rv"><p class="lab">The Morning Ritual</p><h2 class="h2">Thirty seconds. <em>Every morning.</em></h2></div>
 <ol class="rits"><li class="rv"><span class="n">01</span><svg class="ic" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="10" width="28" height="38" rx="2"/><path d="M14 18 l5 -3 5 3 5 -3 5 3 5 -3 3 2"/></svg><b>Tear</b><span>One sachet a day.</span></li><li class="rv"><span class="n">02</span><svg class="ic" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 16 h26 l-3 32 h-20 z"/><path d="M33 6 l-6 30"/><path d="M19 30 q9 4 18 0"/></svg><b>Stir</b><span>Into a glass of water.</span></li><li class="rv"><span class="n">03</span><svg class="ic" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="28" cy="32" r="9"/><path d="M28 12 v5 M14 18 l4 4 M42 18 l-4 4 M8 32 h5 M43 32 h5 M10 46 h36"/></svg><b>Drink</b><span>Every morning. 30 seconds.</span></li></ol>
 <p class="ritf rv">10,000 FU nattokinase · Orange or Chocolate · Made in India</p>
@@ -481,6 +500,7 @@ var bt=document.getElementById('beats'),t0=performance.now(),hb=document.querySe
 if(bt){setInterval(function(){bt.textContent=Math.max(1,Math.round((performance.now()-t0)/1000*1.2)).toLocaleString('en-IN');if(!rm)hb.forEach(function(h){h.classList.remove('go');void h.offsetWidth;h.classList.add('go');});},833);}
 document.querySelectorAll('[data-tab]').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.tab;document.querySelectorAll('[data-tab]').forEach(function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b);});document.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=p.dataset.panel!==k;});});});
 document.querySelectorAll('.flv button').forEach(function(b){b.addEventListener('click',function(){var g=b.closest('.flv');g.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b);});var f=b.dataset.f;document.querySelectorAll('[data-pack]').forEach(function(a){a.href='https://wa.me/919597934581?text='+encodeURIComponent('Hi BEAT, I would like to order '+a.dataset.pack+' ('+f+').');});});});
+var ecg=document.getElementById('ecgline');if(ecg&&ecg.getTotalLength){var EL=ecg.getTotalLength();ecg.style.strokeDasharray=EL;ecg.style.strokeDashoffset=EL;var ed=function(){var r=ecg.ownerSVGElement.getBoundingClientRect();var p=Math.min(1,Math.max(0,(innerHeight-r.top)/(innerHeight*.75)));ecg.style.strokeDashoffset=EL*(1-p);};addEventListener('scroll',ed,{passive:true});ed();}
 document.querySelectorAll('.rep .more').forEach(function(b){b.addEventListener('click',function(){b.closest('.rep').classList.add('all');});});
 })();
 </script></body></html>
