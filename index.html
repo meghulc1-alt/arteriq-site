@@ -90,6 +90,12 @@ body.mo .mnav{transform:none}
 .sbtx{flex:1;line-height:1.2}.sbtx b{font:600 15px var(--brico);display:block}.sbtx small{font-size:12px;opacity:.65}
 .sbar>a:last-child{height:46px;padding:0 20px;border-radius:999px;background:var(--red);color:#fff;font:600 15px var(--sans);display:flex;align-items:center;gap:8px}.sbar svg{width:16px}}
 
+.hill{background:var(--rice)!important;min-height:auto!important;padding:120px 0 90px!important}
+.hill::after{display:none!important}
+.hill .w{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.3fr);gap:20px;align-items:center}.hill .h1{font-size:clamp(44px,4.6vw,70px)!important}
+.hill .hillo .illo{width:100%;height:auto;display:block;overflow:visible}
+@media (max-width:1000px){.hill .w{grid-template-columns:minmax(0,1fr)}.hill .hillo{order:-1;margin:0 -10px 10px}.hill{padding-top:90px!important}}
+
 .illow{max-width:900px;margin:34px auto 0}.illow .illo{width:100%;height:auto;display:block;overflow:visible}
 
 .fu{display:flex;align-items:center;gap:16px;margin:22px 0 28px;padding:14px 18px;border-radius:18px;background:rgba(255,255,255,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);width:max-content;max-width:100%;box-shadow:0 1px 0 var(--line)}
@@ -395,7 +401,7 @@ body.mo .mnav{transform:none}
 </div></header>
 <nav class="mnav" id="mnav" aria-label="Menu"><a class="ml" href="#how">How it works <span>01</span></a><a class="ml" href="#proof">Proof Day <span>02</span></a><a class="ml" href="science.html">Science <span>03</span></a><a class="ml" href="#packs">Packs <span>04</span></a><a class="ml" href="#faq">Questions <span>05</span></a><a class="btn b-red" href="#packs">Try Beatwise <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></nav>
 <main>
-<section class="hbg" id="top"><picture><source media="(max-width:760px)" srcset="images/hero-bg-m.webp"><img src="images/hero-bg.webp" alt="A morning coffee beside Beatwise Orange and Chocolate sachets and a Proof 90 box"></picture><div class="w">
+<section class="hbg hill" id="top"><div class="w">
 <div class="h2t rv">
 <p class="lab"><span class="dt"><i></i><i></i></span>Heart care, but make it fun</p>
 <p class="hpre">Your heart beats 100,000 times a day.</p>
@@ -404,13 +410,8 @@ body.mo .mnav{transform:none}
 <div class="fu"><b>10,000 <small>FU</small></b><span>of nattokinase in every sachet.<br>Big number, tiny sachet.</span></div>
 <div class="hbtn"><a class="btn b-red" href="#packs">Start the 90-Day Proof <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn b-line" href="#benefits">See the research</a></div>
 <a class="beatcue" href="#how" aria-label="Scroll to the Morning Ritual"><svg viewBox="0 0 240 40" aria-hidden="true"><path class="ecg" d="M0 22 H70 L82 22 L90 6 L100 36 L110 14 L118 22 H150 L158 22 L164 12 L172 30 L178 22 H240" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="hrt cueh" viewBox="0 0 100 92" aria-hidden="true"><path d="M50 90 C30 74 4 58 4 32 C4 16 16 4 30 4 C40 4 46 10 50 17 C54 10 60 4 70 4 C84 4 96 16 96 32 C96 58 70 74 50 90Z" fill="#E2343F"/></svg><span>Scroll</span></a>
-</div></div>
-
-</section>
-
-<section class="sec rit" id="how"><div class="ecgdiv" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path id="ecgline" d="M0 60 H420 L450 60 L470 20 L494 104 L520 8 L542 60 H600 L620 60 L634 40 L650 84 L664 60 H900 L930 60 L950 20 L974 104 L1000 8 L1022 60 H1080 L1100 60 L1114 40 L1130 84 L1144 60 H1440" fill="none" stroke="#E0262F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg></div><div class="w">
-<div class="rith rv"><p class="lab">The Morning Ritual</p><h2 class="h2">Tear. Stir. Sip. <em>Done.</em></h2></div>
-<div class="illow rv"><svg class="illo" viewBox="0 0 900 430" role="img" aria-label="Illustration: tear a Beatwise sachet, pour the powder into a glass of water, stir and sip">
+</div>
+<div class="hillo rv"><svg class="illo" viewBox="0 0 900 430" role="img" aria-label="Illustration: tear a Beatwise sachet, pour the powder into a glass of water, stir and sip">
 <style>
 .illo text.hand{font-family:Caveat,cursive;font-weight:600}
 .illo .strip{animation:sa 5s linear infinite}@keyframes sa{0%,9%{opacity:1}10%,96%{opacity:0}100%{opacity:1}}
@@ -464,7 +465,13 @@ body.mo .mnav{transform:none}
 <text class="hand" x="700" y="250" font-size="34" fill="#E2343F">3. stir</text>
 <text class="hand" x="712" y="292" font-size="34" fill="#E2343F">&amp; sip!</text>
 <path d="M698 236 C688 228 682 224 676 222" fill="none" stroke="#E2343F" stroke-width="3" stroke-linecap="round"/>
-</svg></div>
+</svg></div></div>
+
+</section>
+
+<section class="sec rit" id="how"><div class="ecgdiv" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path id="ecgline" d="M0 60 H420 L450 60 L470 20 L494 104 L520 8 L542 60 H600 L620 60 L634 40 L650 84 L664 60 H900 L930 60 L950 20 L974 104 L1000 8 L1022 60 H1080 L1100 60 L1114 40 L1130 84 L1144 60 H1440" fill="none" stroke="#E0262F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg></div><div class="w">
+<div class="rith rv"><p class="lab">The Morning Ritual</p><h2 class="h2">Tear. Stir. Sip. <em>Done.</em></h2></div>
+
 <ol class="rits"><li class="rv"><span class="n">01</span><svg class="ic" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="10" width="28" height="38" rx="2"/><path d="M14 18 l5 -3 5 3 5 -3 5 3 5 -3 3 2"/></svg><b>Tear</b><span>One sachet a day.</span></li><li class="rv"><span class="n">02</span><svg class="ic" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 16 h26 l-3 32 h-20 z"/><path d="M33 6 l-6 30"/><path d="M19 30 q9 4 18 0"/></svg><b>Stir</b><span>Into a glass of water.</span></li><li class="rv"><span class="n">03</span><svg class="ic" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="28" cy="32" r="9"/><path d="M28 12 v5 M14 18 l4 4 M42 18 l-4 4 M8 32 h5 M43 32 h5 M10 46 h36"/></svg><b>Drink</b><span>Every morning. 30 seconds.</span></li></ol>
 <p class="ritf rv">10,000 FU nattokinase · Orange or Chocolate · Made in India</p>
 </div></section>
