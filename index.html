@@ -15,13 +15,15 @@ img{max-width:100%;height:auto;display:block}a{color:inherit}button{font:inherit
 .btn{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:99px;font:600 16px/1 var(--sans);text-decoration:none;transition:transform .3s var(--ease),background .3s,color .3s;border:1.5px solid transparent;cursor:pointer}
 .btn:hover .ar{transform:translateX(4px)}.btn:active{transform:scale(.98)}
 .b-flow{background:var(--flow);color:#fff}.b-flow:hover{background:#cf2c20}
+.b-ink{background:var(--ox);color:var(--bone)}.b-ink:hover{background:var(--ink)}
+.hero3 .b-ink{padding:18px 28px;font-size:15px}
 .b-line{border-color:currentColor;background:transparent}.b-line:hover{background:var(--ink);color:var(--bone);border-color:var(--ink)}
 .dk .b-line:hover{background:var(--bone);color:var(--ox);border-color:var(--bone)}
 .b-gold{background:var(--gold);color:var(--ink)}.b-gold:hover{background:#d8b47e}
 :focus-visible{outline:2px solid var(--flow);outline-offset:3px}
 /* header */
 .xh{position:fixed;inset:0 0 auto;z-index:50;transition:background .35s,box-shadow .35s,color .35s;color:var(--ink)}
-.xh .w{display:flex;align-items:center;gap:32px;height:76px}
+.xh .w{display:flex;align-items:center;gap:32px;height:76px;max-width:none;padding:0 clamp(24px,4.2vw,64px)}
 .xh .logo{font-size:30px;text-decoration:none;display:flex}
 .xh nav{display:flex;gap:28px;margin-left:auto}.xh nav a{font:500 15px var(--sans);text-decoration:none;opacity:.8}.xh nav a:hover{opacity:1}
 .xh .btn{padding:12px 20px;font-size:14px}
@@ -89,18 +91,24 @@ section{position:relative}
 .chips2 b{display:block;font:500 20px var(--mono);letter-spacing:-.02em;color:var(--ink);margin-bottom:4px;text-transform:none}
 @media(max-width:900px){.hero2 .top{grid-template-columns:1fr;gap:20px}.hero2 .hp img{height:auto;aspect-ratio:16/10}}
 
-.hero3{min-height:100svh;padding:120px 0 60px;display:flex;align-items:center;position:relative;overflow:hidden}
-.hero3 .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;width:100%;position:relative;z-index:1}
-.hero3 .h1{font-size:clamp(52px,6.6vw,108px);margin:20px 0 0}
-.hero3 .lead{margin:26px 0 30px}
-.hero3 .ctas{display:flex;gap:12px;flex-wrap:wrap}
-.hero3 .chips2{padding:36px 0 0}
+.hero3{min-height:100svh;position:relative;overflow:hidden;display:flex;align-items:center}
+.hero3 .tx{position:relative;z-index:1;padding:120px 0 80px clamp(24px,4.2vw,64px);max-width:min(620px,48vw)}
+.eyebrow{display:flex;align-items:center;gap:14px;margin:0 0 34px;font:500 11px/1 var(--mono);letter-spacing:.24em;text-transform:uppercase;color:var(--ox)}
+.eyebrow span{width:36px;height:1px;background:var(--gold)}
+.hero3 .h1{font-size:clamp(50px,6vw,96px);line-height:.94;letter-spacing:-.05em;margin:0}
+.hero3 .h1 em{display:block;margin-top:.04em}
+.hero3 .lead{margin:34px 0 44px;max-width:400px;font-size:clamp(16px,1.25vw,19px);line-height:1.65;color:#6b5f57}
+.hero3 .ctas{display:flex;align-items:center;gap:30px;flex-wrap:wrap}
+
+.tlink{font:500 15px var(--sans);text-decoration:none;color:var(--ink);padding-bottom:4px;border-bottom:1px solid var(--gold)}.tlink:hover{color:var(--ox)}
+.facts{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:64px;padding-top:22px;border-top:1px solid rgba(23,18,15,.12);font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#7d7068}
+.facts i{width:4px;height:4px;border-radius:50%;background:var(--gold)}
 .hero3 .hp{position:absolute;top:110px;right:0;bottom:70px;width:60%;z-index:0}
 .hero3 .hp img{width:100%;height:100%;object-fit:cover;object-position:31% 50%;
 -webkit-mask-image:linear-gradient(to right,transparent 0,rgba(0,0,0,.5) 8%,#000 17%),linear-gradient(to bottom,transparent 0,#000 12%,#000 84%,transparent 100%);-webkit-mask-composite:source-in;
 mask-image:linear-gradient(to right,transparent 0,rgba(0,0,0,.5) 8%,#000 17%),linear-gradient(to bottom,transparent 0,#000 12%,#000 84%,transparent 100%);mask-composite:intersect}
-@media(max-width:900px){.hero3{display:block;padding:76px 0 50px;min-height:0}.hero3 .w{grid-template-columns:1fr}.hero3 .hp{position:relative;width:100%;height:auto}.hero3 .hp img{height:auto;aspect-ratio:4/3;object-position:50% 60%;
--webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 12%,#000 78%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 12%,#000 78%,transparent 100%)}}
+@media(max-width:900px){.hero3{display:block;min-height:0;padding-top:76px}.hero3 .tx{max-width:none;padding:10px var(--pad) 60px}.hero3 .hp{position:relative;inset:auto;width:100%}.hero3 .hp img{height:auto;aspect-ratio:4/3;object-position:50% 60%;
+-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 12%,#000 78%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 12%,#000 78%,transparent 100%)}.facts{margin-top:44px}}
 /* manifesto */
 .mani{padding:clamp(110px,14vw,200px) 0}
 .mani #mani{font:500 clamp(34px,4.6vw,72px)/1.06 var(--jost);letter-spacing:-.03em;margin:0;max-width:1180px}
@@ -222,15 +230,15 @@ mask-image:linear-gradient(to right,transparent 0,rgba(0,0,0,.5) 8%,#000 17%),li
 @media(prefers-reduced-motion:reduce){.hsym path,.close .sym path,.ldial .sym path{animation:none;stroke-dashoffset:0;transition:none}}
 </style></head><body><header class="xh" id="xh"><div class="w"><a class="logo" href="index.html" aria-label="Arter.IQ home"><span style="font-family:Jost;font-weight:500;font-size:1em;letter-spacing:-.015em;line-height:1;color:currentColor;display:inline-flex;align-items:baseline;white-space:nowrap">Arter<span style="display:inline-block;width:.15em;height:.15em;border-radius:50%;background:var(--flow);margin:0 .035em 0 .045em"></span><svg viewBox="0 0 34 70" style="height:.7em;width:.34em;margin:0 .015em 0 .03em;overflow:visible" aria-hidden="true"><rect x="12" y="0" width="10" height="70" fill="currentColor"/><rect x="2" y="0" width="30" height="9" rx="1" fill="currentColor"/><rect x="2" y="61" width="30" height="9" rx="1" fill="currentColor"/></svg><span style="display:inline-block;width:.9em;height:.9em;margin-left:.02em;position:relative;top:.06em"><svg viewBox="0 0 100 100" style="width:100%;height:100%;display:inline-block;overflow:visible;" aria-hidden="true"><path d="M56.60 87.42 A38 38 0 1 1 87.91 47.35" fill="none" stroke="currentColor" stroke-width="9.6" stroke-linecap="round"/><path d="M58 66 L72 80 L97 55" fill="none" stroke="var(--flow)" stroke-width="9.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></a>
 <nav aria-label="Main"><a href="#loop">The Loop</a><a href="#inside">Inside</a><a href="#research">Research</a><a href="science.html">Science</a><a href="#packs">Packs</a></nav>
-<a class="btn b-flow" href="#packs">Start your Loop 90 <svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<a class="btn b-ink" href="#packs">Begin your Loop 90 <svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 <button class="mbt" id="mbt" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><i></i><i></i></button></div></header>
 <nav class="mnav" id="mnav" aria-label="Menu"><a class="ml" href="#loop">The Loop</a><a class="ml" href="#inside">Inside every sachet</a><a class="ml" href="#research">Research</a><a class="ml" href="science.html">Science</a><a class="ml" href="#packs">Packs</a><a class="btn b-gold" href="#packs">Start your Loop 90 <svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></nav><main>
-<section class="hero3"><picture class="hp"><source media="(max-width:700px)" srcset="images/hero-photo-m.webp"><img src="images/hero-photo.webp" alt="Arter.IQ Real Cocoa and Natural Orange sachets in front of a glass of each drink" width="2400" height="1350" fetchpriority="high"></picture><div class="w">
-<div class="tx"><p class="lab">The 90-day heart ritual</p><h1 class="h1">Know your <em>flow.</em></h1>
-<p class="lead">One sachet every morning in 250 ml of water. A blood test on Day 0 and on Day 90. The heart supplement that proves itself in your own blood.</p>
-<div class="ctas"><a class="btn b-flow" href="#packs">Start your Loop 90 <svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn b-line" href="#loop">How the Loop works</a></div>
-<div class="chips2"><div><b>10,000 FU</b>nattokinase</div><div><b>+ oat fibre</b>beta glucan</div><div><b>Day 0 → 90</b>2 blood tests</div></div></div>
-</div></section>
+<section class="hero3"><picture class="hp"><source media="(max-width:700px)" srcset="images/hero-photo-m.webp"><img src="images/hero-photo.webp" alt="Arter.IQ Real Cocoa and Natural Orange sachets in front of a glass of each drink" width="2400" height="1350" fetchpriority="high"></picture><div class="tx">
+<p class="eyebrow"><span></span>The 90-day heart ritual</p>
+<h1 class="h1">Know your <em>flow.</em></h1>
+<p class="lead">One sachet each morning. A blood test on Day 0 and Day 90. The heart ritual that proves itself in your own blood.</p>
+<div class="ctas"><a class="btn b-ink" href="#packs">Begin your Loop 90 <svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="tlink" href="#loop">How it works</a></div>
+<div class="facts"><span>Nattokinase 10,000 FU</span><i></i><span>Oat beta glucan</span><i></i><span>Tested Day 0 &amp; Day 90</span></div></div></section>
 
 
 <section class="mani dk" id="why"><div class="w"><span class="lab" style="display:block;margin-bottom:40px">Why Arter.IQ</span><p id="mani"><span>Every</span> <span>heart</span> <span>supplement</span> <span>asks</span> <span>you</span> <span>for</span> <span>faith.</span> <span>We</span> <span>ask</span> <span>for</span> <span>ninety</span> <span>mornings.</span> <span>Then</span> <span>we</span> <span>test</span> <span>your</span> <span>blood</span> <span>and</span> <span>show</span> <span>you</span> <span>what</span> <span>changed.</span> <em><span>Proof,</span> <span>not</span> <span>promises.</span></em> </p>
