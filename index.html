@@ -1,570 +1,307 @@
-<!DOCTYPE html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Beatwise · Proof you can feel</title>
-<meta name="description" content="The morning drink for every heart, 18 to 100: 10,000 FU nattokinase in Orange or Chocolate, with home blood tests on Day 0 and Day 60 to prove it.">
-<meta property="og:title" content="Beatwise · Proof you can feel"><meta property="og:description" content="The morning drink for every heart, 18 to 100: 10,000 FU nattokinase in Orange or Chocolate, with home blood tests on Day 0 and Day 60 to prove it."><meta property="og:image" content="images/hero-pack.webp">
-<meta name="theme-color" content="#FBF5EA">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 29 C10 24 2 19 2 11 C2 6 6 2 10 2 C13 2 15 4 16 6 C17 4 19 2 22 2 C26 2 30 6 30 11 C30 19 22 24 16 29Z' fill='%23E0262F'/%3E%3C/svg%3E">
-<link rel="preload" href="fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<style>@font-face{font-family:'Bricolage Grotesque';font-weight:600;font-display:swap;src:url(fonts/bricolage-grotesque-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Bricolage Grotesque';font-weight:700;font-display:swap;src:url(fonts/bricolage-grotesque-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'Bricolage Grotesque';font-weight:800;font-display:swap;src:url(fonts/bricolage-grotesque-latin-800-normal.woff2) format('woff2')}@font-face{font-family:'Caveat';font-weight:600;font-display:swap;src:url(fonts/caveat-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Jost';font-weight:500;font-display:swap;src:url(fonts/jost-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Jost';font-weight:600;font-display:swap;src:url(fonts/jost-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'InstrumentSerif';font-weight:400;font-display:swap;src:url(fonts/instrument-serif-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'SerifI';font-weight:400;font-display:swap;src:url(fonts/instrument-serif-latin-400-italic.woff2) format('woff2')}@font-face{font-family:'IBM Plex Mono';font-weight:500;font-display:swap;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Inter';font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Inter';font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Inter';font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Inter';font-weight:400;font-display:swap;src:url(fonts/inter-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+20A0-20C0}@font-face{font-family:'Inter';font-weight:600;font-display:swap;src:url(fonts/inter-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+20A0-20C0}
-:root{--ink:#1C1B2E;--blue:#3A66DB;--red:#E2343F;--blush:#F7C6C1;--zest:#FFC23D;--rice:#FBF5EA;--orange:#FF8A3D;--cocoa:#6B3E2E;
---ink2:#4A4960;--mute:#7A7889;--line:rgba(28,27,46,.12);--card:#fff;
---brico:"Bricolage Grotesque",system-ui,sans-serif;--serif:"Bricolage Grotesque",system-ui,sans-serif;--sans:Inter,system-ui,-apple-system,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace;--hand:Caveat,cursive;
---pad:clamp(20px,5vw,72px);--max:1280px;--r:22px;--ease:cubic-bezier(.2,.7,.1,1)}
-[hidden]{display:none!important}
-*{box-sizing:border-box;margin:0;padding:0}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{background:var(--rice);color:var(--ink2);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
-img,svg,video{display:block;max-width:100%}
-a{color:inherit;text-decoration:none}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-.w{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
-.wm{font-family:var(--brico);font-weight:600;letter-spacing:-.035em;line-height:1;display:inline-flex;align-items:baseline;white-space:nowrap;color:var(--ink)}
-.wm .bd{height:1em;width:1.14em;margin:0 .015em;transform:translateY(.2em)}
-.lab{font:500 12px/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mute);display:inline-flex;align-items:center;gap:10px}
-.lab .dt{display:inline-flex;gap:4px;align-items:center}.lab .dt i{width:8px;height:8px;border-radius:50%;background:var(--red)}.lab .dt i+i{width:5px;height:5px}
-.h1,.h2,.h3{font-family:var(--brico);font-weight:600;color:var(--ink);letter-spacing:-.035em;line-height:.98}
-.h1{font-size:clamp(54px,9vw,138px)}
-.h2{font-size:clamp(40px,5.6vw,80px)}
-.h3{font-size:clamp(24px,2.2vw,32px);letter-spacing:-.02em;line-height:1.08}
-.h1 em,.h2 em,.h3 em{font-style:normal;color:var(--red)}
-.hand{font-family:var(--hand);font-weight:600;line-height:1.05;color:var(--red)}
-.lead{font-size:clamp(18px,1.4vw,21px);line-height:1.55;max-width:46ch}
-.btn{display:inline-flex;align-items:center;gap:12px;height:56px;padding:0 28px;border-radius:999px;font:600 16px/1 var(--sans);transition:transform .3s var(--ease),background .3s,gap .3s var(--ease);white-space:nowrap}
-.btn svg{width:18px;height:18px}.btn:hover{gap:18px}.btn:active{transform:scale(.97)}
-.b-red{background:var(--red);color:#fff}.b-red:hover{background:#C92833}
-.b-ink{background:var(--ink);color:var(--rice)}.b-ink:hover{background:#000}
-.b-zest{background:var(--zest);color:var(--ink)}
-.b-line{box-shadow:inset 0 0 0 2px var(--ink);color:var(--ink)}.b-line:hover{background:var(--ink);color:var(--rice)}
-.dark{background:var(--ink);color:rgba(251,245,234,.78)}
-.dark .h1,.dark .h2,.dark .h3,.dark .wm{color:var(--rice)}.dark .lab{color:rgba(251,245,234,.6)}
-.dark .h2 em,.dark .h3 em{color:var(--zest)}
-.sec{padding:clamp(80px,10vw,150px) 0}
-.rv{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}.rv.on{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}*{animation:none!important}}
-/* Beatwise premium overrides */
-.wm{font-family:var(--brico)!important;font-weight:800!important;letter-spacing:-.03em!important;align-items:baseline!important}
-.wm .ww{height:.52em;width:.9em;margin:0 .01em;overflow:visible;flex:none}.wm .wi{position:relative;display:inline-block}.wm .wi svg{position:absolute;left:50%;top:.06em;width:.27em;height:.25em;transform:translateX(-50%)}
-.h1,.h2,.h3{font-family:var(--brico)!important;font-weight:800!important;letter-spacing:-.035em!important;line-height:1!important}
-.h1 em,.h2 em,.h3 em{font-style:normal}
-.hand{font-family:Caveat,cursive!important;font-weight:600!important}
-.btn{font-family:var(--sans);font-weight:500;letter-spacing:.01em}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arter.IQ · Know your flow</title><meta name="description" content="The 90-day heart ritual that proves itself in your blood: nattokinase 10,000 FU + oat fibre every morning, with a home blood test on Day 0 and Day 90."><meta name="theme-color" content="#5C0A16">
+<meta property="og:title" content="Arter.IQ · Know your flow"><meta property="og:description" content="The 90-day heart ritual that proves itself in your blood: nattokinase 10,000 FU + oat fibre every morning, with a home blood test on Day 0 and Day 90."><meta property="og:image" content="/images/og.jpg">
+<link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/jost-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Jost';font-weight:500;font-style:normal;font-display:swap;src:url(/fonts/jost-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Jost';font-weight:600;font-style:normal;font-display:swap;src:url(/fonts/jost-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Instrument Serif';font-weight:400;font-style:normal;font-display:swap;src:url(/fonts/instrument-serif-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Instrument Serif';font-weight:400;font-style:italic;font-display:swap;src:url(/fonts/instrument-serif-latin-400-italic.woff2) format('woff2')}@font-face{font-family:'Plex Mono';font-weight:500;font-style:normal;font-display:swap;src:url(/fonts/ibm-plex-mono-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Inter';font-weight:400;font-style:normal;font-display:swap;src:url(/fonts/inter-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Inter';font-weight:500;font-style:normal;font-display:swap;src:url(/fonts/inter-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Inter';font-weight:600;font-style:normal;font-display:swap;src:url(/fonts/inter-latin-600-normal.woff2) format('woff2')}
+:root{--ox:#5C0A16;--ox2:#470711;--flow:#E8392C;--bone:#F4EEE4;--stone:#E6DDD0;--ink:#17120F;--gold:#C6A06A;--cocoa:#4A2A1E;--orange:#F08A2A;--blush:#F3D3CB;--mute:#6E625B;--line:rgba(23,18,15,.14);--linew:rgba(244,238,228,.18);
+--jost:Jost,system-ui,sans-serif;--ser:"Instrument Serif",Georgia,serif;--mono:"Plex Mono",ui-monospace,monospace;--sans:Inter,system-ui,-apple-system,sans-serif;--ease:cubic-bezier(.2,.7,.1,1);--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;background:var(--bone);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}a{color:inherit}button{font:inherit}
+.w{max-width:1320px;margin:0 auto;padding:0 var(--pad)}
+.lab{font:500 12px/1.3 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--flow);margin:0}
+.dk .lab{color:var(--gold)}
+.ar{width:1.05em;height:1.05em;flex:none;transition:transform .3s var(--ease)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:99px;font:600 16px/1 var(--sans);text-decoration:none;transition:transform .3s var(--ease),background .3s,color .3s;border:1.5px solid transparent;cursor:pointer}
+.btn:hover .ar{transform:translateX(4px)}.btn:active{transform:scale(.98)}
+.b-flow{background:var(--flow);color:#fff}.b-flow:hover{background:#cf2c20}
+.b-line{border-color:currentColor;background:transparent}.b-line:hover{background:var(--ink);color:var(--bone);border-color:var(--ink)}
+.dk .b-line:hover{background:var(--bone);color:var(--ox);border-color:var(--bone)}
+.b-gold{background:var(--gold);color:var(--ink)}.b-gold:hover{background:#d8b47e}
+:focus-visible{outline:2px solid var(--flow);outline-offset:3px}
 /* header */
-.hd{position:fixed;inset:0 0 auto;z-index:50;transition:background .4s,box-shadow .4s,transform .4s}
-.hd .w{display:flex;align-items:center;gap:28px;height:76px}
-.hd .wm{font-size:30px}
-.hd.sc{background:rgba(251,245,234,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
-.nav{display:flex;gap:26px;margin-left:auto;font:500 15px/1 var(--sans);color:var(--ink)}
-.nav a{position:relative;padding:6px 0}.nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}.nav a:hover::after{transform:none}
-.hcta{height:46px;padding:0 22px;font-size:15px}
-.burg{display:none;width:46px;height:46px;border-radius:50%;background:var(--ink);position:relative;margin-left:auto}
-.burg i{position:absolute;left:14px;right:14px;height:2px;background:var(--rice);transition:transform .3s}.burg i:first-child{top:19px}.burg i:last-child{top:25px}
-body.mo .burg i:first-child{transform:translateY(3px) rotate(45deg)}body.mo .burg i:last-child{transform:translateY(-3px) rotate(-45deg)}
-.mnav{position:fixed;inset:0;z-index:40;background:var(--rice);padding:110px var(--pad) 40px;display:flex;flex-direction:column;gap:6px;transform:translateY(-100%);transition:transform .5s var(--ease)}
-body.mo .mnav{transform:none}
-.mnav a.ml{font:600 40px/1.15 var(--brico);letter-spacing:-.03em;color:var(--ink);display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding:10px 0}
-.mnav a.ml span{font:500 12px var(--mono);color:var(--red)}
-.mnav .btn{margin-top:auto;justify-content:center}
-@media (max-width:1000px){.nav,.hcta{display:none}.burg{display:block}.hd .wm{font-size:26px}.hd .w{height:66px}}
+.xh{position:fixed;inset:0 0 auto;z-index:50;transition:background .35s,box-shadow .35s,color .35s;color:var(--ink)}
+.xh .w{display:flex;align-items:center;gap:32px;height:76px}
+.xh .logo{font-size:30px;text-decoration:none;display:flex}
+.xh nav{display:flex;gap:28px;margin-left:auto}.xh nav a{font:500 15px var(--sans);text-decoration:none;opacity:.8}.xh nav a:hover{opacity:1}
+.xh .btn{padding:12px 20px;font-size:14px}
+.xh.fix{background:rgba(244,238,228,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.mbt{display:none;margin-left:auto;background:none;border:0;width:44px;height:44px;padding:10px;cursor:pointer;color:inherit}.mbt i{display:block;height:2px;background:currentColor;margin:6px 0;transition:transform .3s}
+.mnav{position:fixed;inset:0;z-index:49;background:var(--ox);color:var(--bone);padding:110px var(--pad) 40px;display:flex;flex-direction:column;gap:8px;transform:translateY(-100%);transition:transform .5s var(--ease)}
+.mnav a.ml{font:500 34px/1.2 var(--jost);text-decoration:none;padding:10px 0;border-bottom:1px solid var(--linew)}
+.mnav .btn{margin-top:28px;align-self:flex-start}
+body.mo .mnav{transform:none}body.mo .xh{color:var(--bone);background:transparent;box-shadow:none}body.mo .mbt i:first-child{transform:translateY(4px) rotate(45deg)}body.mo .mbt i:last-child{transform:translateY(-4px) rotate(-45deg)}
+@media(max-width:900px){.xh nav,.xh .btn{display:none}.mbt{display:block}}
 /* footer */
-.ft{background:var(--ink);color:rgba(251,245,234,.7);padding:90px 0 40px;font-size:15px}
-.ftg{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px}
-.ft h4{font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--zest);margin-bottom:16px}
-.ft ul{list-style:none;display:grid;gap:10px}.ft a:hover{color:var(--rice)}
-.ftl{font:600 clamp(24px,2.4vw,32px)/1.15 var(--brico);color:var(--rice);letter-spacing:-.02em;max-width:18ch}
-.ftl em{font-style:normal;color:var(--zest)}
-.ftw{font-size:clamp(90px,21vw,320px);color:var(--rice);margin:70px 0 30px;display:block;letter-spacing:-.05em}
-.ftw .wm{color:var(--rice)}
-.ftlegal{display:flex;flex-wrap:wrap;gap:8px 22px;padding:22px 0;border-top:1px solid rgba(251,245,234,.14);border-bottom:1px solid rgba(251,245,234,.14)}
-.ftb{display:grid;grid-template-columns:2fr 1fr;gap:40px;padding-top:22px;font-size:13px;line-height:1.6;color:rgba(251,245,234,.5)}
-.ftc{text-align:right}
-@media (max-width:1000px){.ftg{grid-template-columns:1fr 1fr}.ftg>div:first-child{grid-column:1/-1}.ftb{grid-template-columns:1fr}.ftc{text-align:left}}
-/* whatsapp + sticky bar */
-.wai{width:22px;height:22px}
-.wfab{position:fixed;right:22px;bottom:22px;z-index:45;display:flex;align-items:center;gap:10px;height:56px;padding:0 22px 0 18px;border-radius:999px;background:#25D366;color:#fff;font:600 15px var(--sans);box-shadow:0 12px 30px rgba(0,0,0,.18);transform:translateY(120px);transition:transform .5s var(--ease)}
-.wfab.on{transform:none}
-.sbar{display:none}
-@media (max-width:1000px){.wfab{display:none}.sbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:45;display:flex;align-items:center;gap:10px;padding:8px;border-radius:999px;background:var(--ink);color:var(--rice);box-shadow:0 14px 30px rgba(0,0,0,.25);transform:translateY(120px);transition:transform .5s var(--ease)}
-.sbar.on{transform:none}.sbwa{width:46px;height:46px;border-radius:50%;background:#25D366;display:grid;place-items:center;color:#fff;flex:none}
-.sbtx{flex:1;line-height:1.2}.sbtx b{font:600 15px var(--brico);display:block}.sbtx small{font-size:12px;opacity:.65}
-.sbar>a:last-child{height:46px;padding:0 20px;border-radius:999px;background:var(--red);color:#fff;font:600 15px var(--sans);display:flex;align-items:center;gap:8px}.sbar svg{width:16px}}
+.xf{background:var(--ink);color:var(--bone);padding:80px 0 36px}
+.xf .top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+.xf .logo{font-size:40px}.xf p{color:#b9aea5;font-size:15px;max-width:340px}
+.xf h4{font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:8px 0 16px}
+.xf ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}.xf ul a{text-decoration:none;color:#ddd3ca;font-size:15px}.xf ul a:hover{color:#fff}
+.xf .bot{margin-top:64px;padding-top:24px;border-top:1px solid var(--linew);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px;color:#9a8f87}
+@media(max-width:800px){.xf .top{grid-template-columns:1fr 1fr}.xf .top>div:first-child{grid-column:1/-1}}
+.wfab{position:fixed;right:20px;bottom:20px;z-index:40;width:56px;height:56px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.2);transition:transform .3s var(--ease)}.wfab:hover{transform:scale(1.07)}
+.sym{overflow:visible}.sym path{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:9.6}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 
-.hill{background:var(--rice)!important;min-height:auto!important;padding:120px 0 90px!important}
-.hill::after{display:none!important}
-.hill .w{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.3fr);gap:20px;align-items:center}.hill .h1{font-size:clamp(44px,4.6vw,70px)!important}
-.hill .hillo .illo{width:100%;height:auto;display:block;overflow:visible}
-@media (max-width:1000px){.hill .w{grid-template-columns:minmax(0,1fr)}.hill .hillo{order:-1;margin:0 -10px 10px}.hill{padding-top:90px!important}}
-
-.illow{max-width:900px;margin:34px auto 0}.illow .illo{width:100%;height:auto;display:block;overflow:visible}
-
-.fu{display:flex;align-items:center;gap:16px;margin:22px 0 28px;padding:14px 18px;border-radius:18px;background:rgba(255,255,255,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);width:max-content;max-width:100%;box-shadow:0 1px 0 var(--line)}
-.fu b{font:800 46px/1 var(--brico);color:var(--red);letter-spacing:-.02em;white-space:nowrap}.fu b small{font:500 15px var(--mono);color:var(--ink);letter-spacing:.06em}
-.fu span{font-size:14px;line-height:1.4;color:var(--ink)}
-.beatcue{position:relative;margin-top:34px;width:max-content;z-index:3;display:flex;flex-direction:row;align-items:center;gap:10px;color:var(--ink);font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase}
-.beatcue svg:first-child{width:120px;height:26px;color:var(--red)}
-.beatcue .ecg{stroke-dasharray:300;stroke-dashoffset:300;animation:ecgrun 1.6s linear infinite}
-@keyframes ecgrun{0%{stroke-dashoffset:300}70%{stroke-dashoffset:0}100%{stroke-dashoffset:-300}}
-.beatcue .cueh{width:22px;height:20px;animation:hb 1.2s infinite;transform-origin:50% 55%}
-.ecgdiv{position:absolute;left:0;right:0;top:-60px;height:120px;pointer-events:none}.ecgdiv svg{width:100%;height:100%;display:block}
-.rit{position:relative}
-.rv.on .h2{animation:lubdub .9s var(--ease) .15s both}
-@keyframes lubdub{0%{transform:scale(.96)}18%{transform:scale(1.035)}32%{transform:scale(.995)}46%{transform:scale(1.02)}100%{transform:scale(1)}}
-@keyframes hb{0%{transform:scale(1)}12%{transform:scale(1.15)}22%{transform:scale(.97)}34%{transform:scale(1.1)}50%,100%{transform:scale(1)}}
-@media (max-width:760px){.beatcue{display:none}.fu b{font-size:38px}}
-@media (prefers-reduced-motion:reduce){.beatcue .ecg{animation:none;stroke-dashoffset:0}.rv.on .h2{animation:none}}
-
-.hbg{position:relative;min-height:max(780px,49.4vw);display:flex;align-items:center;overflow:hidden;padding:90px 0 40px}
-.hbg picture,.hbg>picture img{position:absolute;inset:0;width:100%;height:100%}
-.hbg picture img{object-fit:cover;object-position:100% 50%}
-.hbg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(240,242,244,.9) 0%,rgba(240,242,244,.7) 28%,rgba(240,242,244,0) 46%);pointer-events:none}
-.hbg .w{position:relative;z-index:2;width:100%;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box}
-.hbg .h2t{max-width:560px}
-.hbg .h1{font-size:clamp(46px,5.2vw,80px)!important;margin:6px 0 22px}
-.hbg .hsub{max-width:30ch;color:var(--ink)}
-.ben{padding-top:20px!important}.ben .benh{text-align:center;max-width:820px;margin:0 auto 50px}
-.bgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.bc{background:#fff;border-radius:20px;padding:26px 24px;display:flex;flex-direction:column;gap:6px;box-shadow:0 1px 0 var(--line)}
-.bc b{font:800 clamp(40px,3.6vw,54px)/1 var(--brico);color:var(--red);letter-spacing:-.02em}.bc b small{font:500 14px var(--mono);color:var(--mute)}
-.bc h3{font:600 17px/1.25 var(--sans);color:var(--ink);margin-top:12px}.bc p{font-size:14px;line-height:1.5}.bc span{margin-top:auto;padding-top:10px;font:500 11px var(--mono);letter-spacing:.06em;color:var(--mute);text-transform:uppercase}
-.bc-red{background:var(--red);color:#fff}.bc-red b,.bc-red h3,.bc-red span{color:#fff}
-.most{margin-top:40px;background:var(--ink);color:var(--rice);border-radius:24px;padding:30px 34px}.most .lab{color:rgba(246,241,232,.6)}
-.mgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:16px}.mgrid b{font:800 52px/1 var(--brico);color:var(--rice);display:block}.mgrid span{font-size:14px;opacity:.75}
-.bnote{margin-top:22px;font-size:12.5px;line-height:1.6;color:var(--mute);max-width:110ch}.bnote a{color:var(--ink);border-bottom:1px solid var(--red)}
-@media (max-width:1000px){.bgrid,.mgrid{grid-template-columns:1fr 1fr}}
-@media (max-width:760px){.hbg{aspect-ratio:auto;min-height:auto;align-items:flex-start;padding:96px 0 0;flex-direction:column}.hbg picture{position:relative;inset:auto;height:auto;order:2;margin-top:24px}.hbg picture img{position:relative;height:auto;aspect-ratio:4/3;object-position:78% 50%}.hbg::after{display:none}.hbg .w{order:1}.bc b{font-size:38px}.mgrid b{font-size:40px}}
-
-.h2o{padding:clamp(100px,11vw,130px) 0 clamp(40px,6vw,80px)}
-.h2o .w{display:grid;grid-template-columns:1fr .82fr;gap:clamp(30px,6vw,90px);align-items:center;min-height:min(820px,calc(100vh - 120px))}
-.h2o .h1{font-size:clamp(54px,7.4vw,116px)!important;margin:6px 0 24px}
-.h2o .hsub{max-width:30ch}
-.hnote2{display:flex;align-items:center;gap:12px;margin-top:34px;font-size:14px;color:var(--mute)}
-.hnote2 .doc i{width:34px;height:34px;font-size:14px}
-.h2p{margin:0;border-radius:28px;overflow:hidden;aspect-ratio:2/3;max-height:calc(100vh - 150px);justify-self:end;box-shadow:0 30px 60px rgba(21,21,31,.12)}
-.h2p img{width:100%;height:100%;object-fit:cover;object-position:50% 78%}
-.rit .w{text-align:center}
-.rith .h2{margin-top:18px}
-.rits{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:56px auto 0;max-width:980px;border-top:1px solid var(--line)}
-.rits li{padding:38px 20px;display:flex;flex-direction:column;align-items:center;gap:10px;border-right:1px solid var(--line)}.rits li:last-child{border-right:0}
-.rits .n{font:500 12px var(--mono);color:var(--red);letter-spacing:.1em}
-.rits .ic{width:54px;height:54px;color:var(--ink)}
-.rits b{font:800 34px/1 var(--brico);color:var(--ink)}.rits li>span:last-child{font-size:15px;color:var(--mute)}
-.ritf{margin-top:30px;font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
-.pgrid2{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
-.pst{list-style:none;display:grid;gap:0;border-top:1px solid rgba(246,241,232,.16)}
-.pst li{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid rgba(246,241,232,.16)}
-.pst b{font:800 24px/1.1 var(--brico);color:var(--zest)}.pst span{font-size:15px}
-.proof .rr{grid-template-columns:1.3fr .7fr .9fr 1.1fr}
-.h2t,.h2p{min-width:0}
-@media (max-width:1000px){.h2o .w{grid-template-columns:minmax(0,1fr);min-height:0}.h2p{justify-self:stretch;width:100%;max-height:none;aspect-ratio:4/5}.rits{grid-template-columns:1fr}.rits li{border-right:0;border-bottom:1px solid var(--line)}.pgrid2{grid-template-columns:1fr;gap:40px}}
-
-.hero-t .w{grid-template-columns:1.25fr .75fr!important}
-.hero-t .h1{font-size:clamp(56px,8.4vw,132px)!important}
-.bigheart{display:grid;place-items:center;position:relative}
-.bigheart .hrt{width:min(100%,380px);height:auto;filter:drop-shadow(0 30px 40px rgba(224,38,47,.25))}
-.beating{animation:hb 1.2s infinite;transform-origin:50% 55%}
-@keyframes hb{0%{transform:scale(1)}12%{transform:scale(1.08)}22%{transform:scale(.98)}34%{transform:scale(1.05)}50%,100%{transform:scale(1)}}
-.bhc{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);text-align:center;color:#F6F1E8;pointer-events:none}
-.bhc b{display:block;font:800 clamp(44px,5vw,72px)/1 var(--brico)}.bhc span{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;opacity:.85;display:block;max-width:15ch;margin:6px auto 0}
-.bhc b span{font:inherit!important;opacity:1!important;margin:0!important;display:inline!important;text-transform:none!important;letter-spacing:0!important}
-@media (max-width:1000px){.hero-t .w{grid-template-columns:1fr!important}.bigheart .hrt{width:240px}}
-@media (prefers-reduced-motion:reduce){.beating{animation:none}}
-
-.trust-s{padding:0 0 80px;margin-top:-70px;border-bottom:1px solid var(--line)}
-.tg{display:grid;grid-template-columns:repeat(4,1fr);gap:34px}
-.tg b{font:500 12px var(--mono);color:var(--red);letter-spacing:.1em}
-.tg h3{font:800 24px/1.15 var(--brico);color:var(--ink);margin:10px 0 8px;letter-spacing:-.01em}
-.tg p{font-size:15px}
-.marks{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:40px}
-.marks>div{border:1px solid rgba(246,241,232,.16);border-radius:18px;padding:22px}
-.marks b{font:800 26px/1.1 var(--brico);color:var(--rice);display:block}
-.marks .mk{display:inline-block;margin:10px 0 10px;font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink);background:var(--zest);padding:4px 9px;border-radius:99px}
-.marks p{font-size:14px}
-@media (max-width:1000px){.tg{grid-template-columns:1fr 1fr;gap:26px}.marks{grid-template-columns:1fr 1fr}}
-@media (max-width:600px){.tg,.marks{grid-template-columns:1fr}}
-
-.ages-s .hdr,.club .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end}
-.ages-s .hdr{margin-bottom:46px}
-.ages{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.age{border-radius:var(--r);padding:28px 24px;min-height:300px;display:flex;flex-direction:column}
-.age b{font:600 clamp(44px,4.4vw,64px)/1 var(--brico);letter-spacing:-.04em}
-.age h3{font:600 22px var(--brico);margin:auto 0 8px;letter-spacing:-.02em;color:inherit}
-.age p{font-size:15px;opacity:.88}
-.notfor{margin-top:22px;padding:18px 22px;border-radius:16px;background:#fff;font-size:15px;box-shadow:0 1px 0 var(--line)}.notfor b{color:var(--ink)}
-.club{background:var(--blush)}.club .h2 em{color:var(--red)}.club .lab{color:var(--ink)}.club .lead{color:var(--ink)}
-.club .w{align-items:center}
-.streak{background:var(--ink);border-radius:28px;padding:30px;color:var(--rice);display:grid;gap:20px}
-.sk{display:grid;grid-template-columns:repeat(10,1fr);gap:8px}.sk i{aspect-ratio:1;border-radius:50%;background:rgba(251,245,234,.12)}.sk i.on{background:var(--red)}
-.skt b{font:600 30px var(--brico);display:block}.skt span{opacity:.7;font-size:15px}
-.msg{background:#DCF8C6;color:#1C1B2E;border-radius:16px 16px 16px 4px;padding:14px 16px;font-size:15px;max-width:90%}.msg .mt{font:500 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#128C7E;display:block;margin-bottom:4px}
-.doors{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:10px}
-.door{border-radius:28px;overflow:hidden;display:flex;flex-direction:column;position:relative}
-.door-pulse{background:#fff;box-shadow:0 1px 0 var(--line)}.door-proof{background:var(--ink);color:rgba(251,245,234,.8)}
-.door .flag{left:22px;right:auto}
-.dimg{background:var(--blush);display:grid;place-items:center;padding:56px 30px 24px;aspect-ratio:1.5}.door-proof .dimg{background:#2A2942}
-.dimg img{max-height:100%;width:auto;filter:drop-shadow(0 20px 26px rgba(28,27,46,.25))}
-.db{padding:30px;display:flex;flex-direction:column;gap:12px;flex:1}
-.door-proof .lab,.door-proof .pday{color:var(--zest)}.door-proof .h3,.door-proof .pr b{color:var(--rice)}.door-proof .inc li::before{background:var(--zest)}
-.door-proof .flv button{box-shadow:inset 0 0 0 1.5px rgba(251,245,234,.2)}.door-proof .flv button.on{box-shadow:inset 0 0 0 2px var(--zest)}
-.door .flv{margin-top:auto}
-@media (max-width:1000px){.ages-s .hdr,.club .w{grid-template-columns:1fr}.ages{grid-template-columns:1fr 1fr}.age{min-height:230px}.doors{grid-template-columns:1fr}}
-
-.hpre{font:600 clamp(20px,1.8vw,26px)/1.2 var(--brico);color:var(--mute);margin-top:22px;letter-spacing:-.01em}
-.hero .h1{margin:8px 0 26px;font-size:clamp(52px,7.6vw,118px)}
-.trust{display:flex;align-items:center;gap:18px;margin-top:34px;flex-wrap:wrap}
-.trust .doc{display:flex;align-items:center;gap:12px;color:var(--ink)}.trust .doc>span{display:flex;flex-direction:column;line-height:1.3}.trust .doc b{font-weight:600;font-size:15px}.trust .doc small{font-size:13px;color:var(--mute)}
-.tdiv{width:1px;height:36px;background:var(--line)}@media (max-width:600px){.tdiv{display:none}}.tsm{font-size:13px;line-height:1.4;color:var(--mute)}
-.hcap{font-size:30px;text-align:right;margin-top:-10px;transform:rotate(-3deg)}
-.vs .hdr{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:46px}
-.vs .src{display:block;font-size:12px;color:var(--mute);margin-top:10px}
-.vt{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:0 1px 0 var(--line)}
-.vh,.vr{display:grid;grid-template-columns:1fr 1.2fr 1.5fr;gap:0}
-.vh>span,.vr>span{padding:20px 26px;border-top:1px solid var(--line)}
-.vh>span{border-top:0;font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);display:flex;align-items:center}
-.vh>span:last-child{background:var(--ink);font-size:26px}.vh .wm{color:var(--rice);text-transform:none;letter-spacing:-.035em;font-family:var(--brico)}
-.vr>span:first-child{font:600 17px var(--brico);color:var(--ink)}
-.vr>span:nth-child(2){color:var(--mute);text-decoration:line-through;text-decoration-color:rgba(226,52,63,.5)}
-.vr>span:last-child{background:var(--ink);color:rgba(251,245,234,.8)}.vr>span:last-child b{color:var(--zest);font-weight:600}
-@media (max-width:1000px){.vs .hdr{grid-template-columns:1fr}.vh,.vr{grid-template-columns:1fr 1fr}.vh>span:first-child{display:none}.vr>span:first-child{grid-column:1/-1;padding-bottom:4px;border-top:1px solid var(--line)}.vr>span:nth-child(2),.vr>span:last-child{border-top:0;padding:10px 16px 18px;font-size:15px}.vh>span{padding:14px 16px}.vr>span:first-child{padding:16px 16px 4px}}
-.hero-offer{display:grid;grid-template-columns:1.1fr 1fr;background:var(--ink);border-radius:28px;overflow:hidden;color:rgba(251,245,234,.8);margin-top:10px}
-.hoi{background:#2A2942;display:grid;place-items:center;padding:50px 40px;position:relative}.hoi img{width:100%;max-width:560px;height:auto;filter:drop-shadow(0 24px 30px rgba(0,0,0,.35))}
-.hoi .flag{left:22px;right:auto;top:22px;background:var(--zest);color:var(--ink)}
-.hob{padding:clamp(28px,4vw,54px);display:flex;flex-direction:column;gap:14px}
-.hob .lab{color:var(--zest);font-size:14px}
-.hob .pr b{color:var(--rice);font-size:62px}.hob .lp{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;background:var(--red);color:#fff;padding:5px 10px;border-radius:99px;align-self:center}
-.hob .pday{color:var(--zest)}.hob .inc li::before{background:var(--zest)}
-.hob .flv{margin-top:6px}.hob .flv button{box-shadow:inset 0 0 0 1.5px rgba(251,245,234,.2)}.hob .flv button.on{box-shadow:inset 0 0 0 2px var(--zest)}
-.obuy{justify-content:center;margin-top:8px;height:60px}.obuy .wai{width:20px}
-.osafe{font-size:13px;color:rgba(251,245,234,.55)}
-.others{margin-top:40px;max-width:980px;margin-left:auto;margin-right:auto}
-.orow{display:grid;grid-template-columns:110px 1fr auto auto;gap:22px;align-items:center;padding:14px 18px;background:#fff;border-radius:18px;margin-bottom:10px;box-shadow:0 1px 0 var(--line)}
-.orow img{width:110px;height:auto}.ont b{display:block;font:600 22px var(--brico);color:var(--ink);letter-spacing:-.02em}.ont span{font-size:14px;color:var(--mute)}
-.opr{text-align:right;display:flex;flex-direction:column;align-items:flex-end}.opr b{font:600 24px var(--brico);color:var(--ink)}.opr s{font:500 13px var(--mono);color:var(--mute)}.opr small{font:500 12px var(--mono);color:var(--red)}
-.osm{height:44px;padding:0 20px;font-size:14px}
-@media (max-width:1000px){.hero-offer{grid-template-columns:1fr}.hoi{padding:40px 20px 20px}.hob .pr b{font-size:48px}.orow{grid-template-columns:72px 1fr auto;gap:12px;padding:12px}.orow img{width:72px}.osm{grid-column:1/-1;justify-content:center}.ont b{font-size:18px}}
-
+.dk{background:var(--ox);color:var(--bone)}
+.h1{font:500 clamp(54px,8.2vw,132px)/.92 var(--jost);letter-spacing:-.045em;margin:0}
+.h2{font:500 clamp(40px,5.6vw,88px)/.95 var(--jost);letter-spacing:-.035em;margin:0}
+.h1 em,.h2 em,.h3 em{font:italic 400 1.04em/1 var(--ser);letter-spacing:-.02em;color:var(--ox)}
+.dk .h1 em,.dk .h2 em{color:var(--gold)}
+.lead{font-size:clamp(18px,1.6vw,22px);line-height:1.5;color:var(--mute);max-width:560px}
+.dk .lead{color:#dccfc4}
+section{position:relative}
+.sec{padding:clamp(90px,12vw,170px) 0}
 /* hero */
-.hero{padding:clamp(120px,13vw,170px) 0 40px;position:relative;overflow:hidden}
-.hero .w{display:grid;grid-template-columns:1fr 1.05fr;gap:30px;align-items:center}
-.hero .h1{margin:22px 0 26px}
-.hero .h1 .bd{height:.78em;width:.89em;display:inline-block;vertical-align:-.02em}
-.hsub{font-size:clamp(18px,1.45vw,21px);line-height:1.55;max-width:34ch;color:var(--ink2)}
-.hsub b{color:var(--ink);font-weight:600}
-.hbtn{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
-.hnote{margin-top:34px;display:flex;align-items:center;gap:14px}
-.hnote .hand{font-size:26px;max-width:16ch;transform:rotate(-3deg)}
-.beatc{font:500 13px/1.4 var(--mono);color:var(--mute);letter-spacing:.04em}
-.beatc b{display:block;font:600 30px/1 var(--brico);color:var(--ink);letter-spacing:-.02em}
-.beat{display:inline-block}.beat.go{animation:beat .5s var(--ease)}
-@keyframes beat{0%{transform:scale(1)}20%{transform:scale(1.22)}40%{transform:scale(.96)}60%{transform:scale(1.12)}100%{transform:scale(1)}}
-.himg{position:relative}
-.himg img{width:100%;height:auto;filter:drop-shadow(0 30px 40px rgba(28,27,46,.12))}
-.sticker{position:absolute;left:2%;top:4%;width:132px;height:132px;border-radius:50%;background:var(--zest);color:var(--ink);display:grid;place-items:center;text-align:center;font:600 17px/1.05 var(--brico);letter-spacing:-.01em;transform:rotate(-12deg);box-shadow:0 10px 24px rgba(28,27,46,.12)}
-.sticker small{display:block;font:500 10px var(--mono);letter-spacing:.1em;margin-top:4px}
-@media (max-width:1000px){.hero .w{grid-template-columns:1fr}.himg{margin-top:10px}.sticker{width:104px;height:104px;font-size:14px}}
-/* ticker */
-.tick{background:var(--ink);color:var(--rice);overflow:hidden;padding:18px 0;border-block:0}
-.tick .tr{display:flex;gap:46px;width:max-content;animation:tk 36s linear infinite;font:600 22px/1 var(--brico);letter-spacing:-.01em;white-space:nowrap}
-.tick .tr span{display:inline-flex;align-items:center;gap:46px}.tick .tr span::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--red)}
-@keyframes tk{to{transform:translateX(-50%)}}
-/* 3 Fs */
-.why .hdr{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap;margin-bottom:56px}
-.fff{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.f3{border-radius:var(--r);padding:34px 30px 30px;min-height:360px;display:flex;flex-direction:column;position:relative;overflow:hidden}
-.f3 .lab{color:inherit;opacity:.75}
-.f3 .big{font:600 clamp(56px,5.6vw,84px)/.95 var(--brico);letter-spacing:-.04em;margin:auto 0 12px}
-.f3 p{font-size:16px;max-width:30ch}
-.f3.fa{background:var(--blue);color:#fff}.f3.fb{background:var(--blush);color:var(--ink)}.f3.fc{background:var(--zest);color:var(--ink)}
-.f3 .src{font-size:12px;opacity:.7;margin-top:12px}
-@media (max-width:1000px){.fff{grid-template-columns:1fr}.f3{min-height:280px}}
-/* how */
-.how{background:#211A1C;color:#fff}
-.how .h2,.how .lab{color:#fff}.how .h2 em{color:var(--zest)}
-.how .w{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
-.steps3{display:grid;gap:14px;margin-top:40px}
-.s3{display:grid;grid-template-columns:72px 1fr;gap:20px;align-items:center;background:rgba(255,255,255,.1);border-radius:18px;padding:18px 22px}
-.s3 .ic{width:56px;height:56px;color:#fff}
-.s3 b{font:600 26px/1.05 var(--brico);letter-spacing:-.02em;display:block;color:#fff}
-.s3 span{font-size:15px;opacity:.85}
-.howimg img{width:100%;height:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.25))}
-.howimg .hand{color:#fff;font-size:28px;text-align:center;margin-top:10px;transform:rotate(-2deg)}
-@media (max-width:1000px){.how .w{grid-template-columns:1fr}}
-/* science */
-.sci .hdr{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:56px}
-.sc3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.scc{background:#fff;border-radius:var(--r);padding:26px;box-shadow:0 1px 0 var(--line)}
-.scc svg{width:100%;height:auto;margin-bottom:18px}
-.scc .n{font:500 12px var(--mono);color:var(--red);letter-spacing:.1em}
-.scc h3{margin:8px 0 8px}
-.scc p{font-size:16px}
-.tlnk{display:inline-flex;align-items:center;gap:10px;margin-top:40px;font:600 16px var(--sans);color:var(--ink);border-bottom:2px solid var(--red);padding-bottom:4px}
-.tlnk svg{width:18px}
-@media (max-width:1000px){.sci .hdr{grid-template-columns:1fr}.sc3{grid-template-columns:1fr}}
-/* proof */
-.proof .hdr{display:grid;grid-template-columns:1.1fr 1fr;gap:50px;align-items:end;margin-bottom:56px}
-.tl3{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:48px}
-.tl3>div{border-top:3px solid var(--zest);padding-top:18px}
-.tl3 b{font:600 24px var(--brico);color:var(--rice);display:block;letter-spacing:-.02em}
-.tl3 span{font-size:15px}
-.rep{background:var(--rice);color:var(--ink2);border-radius:var(--r);padding:clamp(20px,3vw,36px)}
-.reph{display:flex;justify-content:space-between;align-items:baseline;gap:20px;flex-wrap:wrap;margin-bottom:16px}
-.reph h3{font:600 26px var(--brico);color:var(--ink);letter-spacing:-.02em}
-.reph small{font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;background:var(--zest);color:var(--ink);padding:5px 10px;border-radius:99px}
-.rr{display:grid;grid-template-columns:1.4fr .7fr .9fr 1.3fr;gap:16px;align-items:center;padding:16px 0;border-top:1px solid var(--line)}
-.rr b{color:var(--ink);font-weight:600;display:block}.rr span{font-size:14px;color:var(--mute)}
-.rr small{display:block;font:500 10px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
-.rv0,.rv6{font:500 20px var(--mono);color:var(--ink)}.rv6 em{font-style:normal;font-size:12px;color:var(--mute)}
-.rch b{font:600 20px var(--brico)}.rch.up b{color:#1E9E5A}.rch.ok b{color:var(--blue)}.rch.flat b{color:var(--mute)}
-.rep .more{display:none}
-.repf{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end;margin-top:18px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
-.doc{display:flex;align-items:center;gap:12px;color:var(--ink)}.doc i{width:44px;height:44px;border-radius:50%;background:var(--blush);display:grid;place-items:center;font:600 16px var(--brico);font-style:normal;color:var(--red)}
-.doc b{display:block;font-weight:600}.doc span{font-size:13px;color:var(--mute)}
-@media (max-width:1000px){.proof .hdr{grid-template-columns:1fr}.tl3{grid-template-columns:1fr 1fr}.rr{grid-template-columns:1fr 1fr;gap:8px 16px}.rr>div:first-child,.rch{grid-column:1/-1}
-.rep:not(.all) .rx{display:none}.rep:not(.all) .more{display:block;width:100%;margin-top:12px;height:48px;border-radius:99px;box-shadow:inset 0 0 0 2px var(--ink);font-weight:600;color:var(--ink)}.repf{grid-template-columns:1fr}}
+.hero{min-height:100svh;padding:130px 0 60px;display:flex;align-items:center;overflow:hidden}
+.hero .w{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;width:100%}
+.hero .lab{margin-bottom:28px}
+.hero .h1 em{display:block}
+.hero .lead{margin:30px 0 36px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero .chips{display:flex;gap:26px;margin-top:44px;flex-wrap:wrap;font:500 13px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.hero .chips b{display:block;font:500 26px var(--mono);letter-spacing:-.02em;color:var(--ink);margin-bottom:4px}
+.stage{position:relative;aspect-ratio:1;display:grid;place-items:center}
+.stage .dial{position:absolute;inset:0;width:100%;height:100%}
+.dial .tk{stroke:var(--ink);stroke-opacity:.18;stroke-width:.9;stroke-linecap:round;transition:stroke .4s,stroke-opacity .4s}
+.dial .tk.on{stroke:var(--flow);stroke-opacity:1}.dial .d0{fill:var(--flow)}
+.stage img{position:relative;width:108%;max-width:none;margin-left:-4%;filter:drop-shadow(0 40px 50px rgba(60,20,20,.18))}
+@media(max-width:900px){.hero .w{grid-template-columns:1fr}.stage{max-width:560px;margin:0 auto;width:100%}}
+/* manifesto */
+.mani{padding:clamp(110px,14vw,200px) 0}
+.mani #mani{font:500 clamp(34px,4.6vw,72px)/1.06 var(--jost);letter-spacing:-.03em;margin:0;max-width:1180px}
+.mani #mani span{opacity:.16;transition:opacity .25s}.mani #mani span.on{opacity:1}
+.mani #mani em{font:italic 400 1.05em var(--ser);color:var(--gold)}
+.mani .sig{display:flex;align-items:center;gap:18px;margin-top:56px}.mani .sig .sym{width:64px;height:64px}
+.mani .sym .ring{stroke:var(--bone)}.mani .sym .tick{stroke:var(--flow)}
+/* the loop */
+.loop{height:420vh}
+.loop .pin{position:sticky;top:0;height:100svh;display:flex;align-items:center;overflow:hidden}
+.loop .w{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;width:100%}
+.lstages{position:relative;min-height:340px}
+.ls{position:absolute;inset:0;opacity:0;transform:translateY(24px);transition:opacity .6s var(--ease),transform .6s var(--ease);pointer-events:none}
+.ls.on{opacity:1;transform:none}
+.ls .k{font:500 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--flow)}
+.ls h3{font:500 clamp(34px,4vw,60px)/1 var(--jost);letter-spacing:-.03em;margin:18px 0 18px}
+.ls h3 em{font:italic 400 1.05em var(--ser);color:var(--ox)}
+.ls p{font-size:19px;color:var(--mute);max-width:460px;margin:0}
+.lprog{display:flex;gap:8px;margin-bottom:34px}.lprog i{height:3px;flex:1;background:var(--line);border-radius:3px;overflow:hidden;position:relative}.lprog i b{position:absolute;inset:0;background:var(--flow);transform:scaleX(0);transform-origin:left}
+.ldial{position:relative;aspect-ratio:1;width:min(560px,100%);margin:0 auto}
+.ldial .dial{width:100%;height:100%}.ldial .dial .tk{stroke-width:1.1}
+.ldial .mid{position:absolute;inset:0;display:grid;place-items:center;text-align:center}
+.ldial .num{font:500 clamp(80px,10vw,150px)/1 var(--mono);letter-spacing:-.06em}
+.ldial .cap{font:500 13px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--flow);margin-top:6px}
+.ldial .sym{position:absolute;inset:23%;width:54%;height:54%;opacity:0;transition:opacity .5s}
+.ldial .sym .ring{stroke:var(--ox);stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.2s var(--ease)}
+.ldial .sym .tick{stroke:var(--flow);stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .6s .9s var(--ease)}
+.ldial.done .mid{opacity:0;transition:opacity .4s}.ldial.done .sym{opacity:1}.ldial.done .sym path{stroke-dashoffset:0}
+@media(max-width:900px){.loop{height:auto}.loop .pin{position:relative;height:auto;padding:100px 0}.loop .w{grid-template-columns:1fr}.lstages{min-height:0}.ls{position:relative;opacity:1;transform:none;margin-bottom:44px}.lprog{display:none}.ldial{order:-1;width:80%}}
+/* inside */
+.ins .top{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:64px}
+.flav{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.fc{border-radius:10px;padding:clamp(28px,3.4vw,48px);min-height:560px;display:flex;flex-direction:column;position:relative;overflow:hidden;color:var(--bone)}
+.fc.co{background:var(--cocoa)}.fc.or{background:var(--orange);color:var(--ox)}
+.fc .nm{font:italic 400 clamp(48px,5vw,76px)/.95 var(--ser);margin:14px 0 10px}
+.fc .fm{font:500 15px var(--mono);letter-spacing:.04em;opacity:.9}
+.fc .eq{display:flex;align-items:center;gap:10px;margin-top:28px;flex-wrap:wrap;font:500 13px var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.fc .eq span{padding:9px 14px;border:1px solid currentColor;border-radius:99px}.fc .eq span.hi{background:currentColor}.fc.co .eq span.hi{color:var(--gold)}.fc.co .eq span.hi b{color:var(--cocoa)}.fc.or .eq span.hi b{color:var(--orange)}.fc .eq b{font-weight:500}
+.fc img{position:absolute;right:-6%;bottom:-8%;width:62%;transform:rotate(-8deg);filter:drop-shadow(0 30px 40px rgba(0,0,0,.25));transition:transform .8s var(--ease)}
+.fc:hover img{transform:rotate(-3deg) translateY(-10px)}
+.fc .pr{margin-top:auto;font:500 13px var(--mono);letter-spacing:.1em;text-transform:uppercase;opacity:.85;max-width:45%}
+.ing{display:grid;grid-template-columns:1fr auto 1fr;gap:24px;align-items:stretch;margin-top:20px}
+.ic{background:#fff;border-radius:10px;padding:36px;display:flex;flex-direction:column;gap:10px}
+.ic .k{font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--flow)}
+.ic b{font:500 34px/1 var(--jost);letter-spacing:-.02em}.ic p{margin:0;color:var(--mute)}
+.ing .plus{display:grid;place-items:center;font:italic 400 60px var(--ser);color:var(--gold)}
+.rit{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:20px}
+.rit div{border-top:1.5px solid var(--ink);padding-top:22px}.rit b{font:500 40px/1 var(--jost);letter-spacing:-.02em;display:block}.rit span{color:var(--mute);display:block;margin-top:10px}
+@media(max-width:900px){.ins .top,.flav,.ing{grid-template-columns:1fr}.ing .plus{font-size:40px}.rit{grid-template-columns:1fr}.fc{min-height:480px}}
+/* research */
+.res .hd2{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:60px}
+.rgrid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--linew)}
+.rc{padding:34px 26px 34px 0;border-bottom:1px solid var(--linew)}
+.rc:not(:nth-child(4n+1)){padding-left:26px;border-left:1px solid var(--linew)}
+.rc b{font:500 clamp(32px,3.1vw,50px)/1 var(--mono);letter-spacing:-.05em;display:block;color:var(--bone);white-space:nowrap}
+.rc b small{font-size:.38em;letter-spacing:0;margin-left:4px}
+.rc h3{font:500 20px/1.2 var(--jost);margin:20px 0 8px}.rc p{margin:0;font-size:15px;color:#cdbfb3}.rc span{display:block;margin-top:12px;font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.rc.hl{background:var(--flow);border-color:var(--flow)}.rc.hl span{color:var(--bone)}.rc.hl p{color:#fff}
+.most{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:56px}
+.most div{border-top:1px solid var(--gold);padding-top:18px}.most b{font:500 44px/1 var(--mono);letter-spacing:-.05em;color:var(--gold)}.most span{display:block;margin-top:8px;color:#dccfc4;font-size:15px}
+.bnote{margin-top:44px;font-size:14px;color:#b7a99d;max-width:900px}.bnote a{color:var(--bone)}
+@media(max-width:1000px){.rgrid{grid-template-columns:1fr 1fr}.rc,.rc:not(:nth-child(4n+1)){padding:28px 18px;border-left:0}.rc:nth-child(2n){border-left:1px solid var(--linew)}.most{grid-template-columns:1fr 1fr}.res .hd2{grid-template-columns:1fr}}
+/* report + experts */
+.rep2{display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:center}
+.card{background:#fff;border-radius:12px;padding:clamp(26px,3vw,42px);box-shadow:0 40px 80px rgba(60,20,20,.12)}
+.card .ct{display:flex;justify-content:space-between;align-items:center;font-size:26px}
+.card .ct small{font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--flow)}
+.card h3{font:400 34px/1.1 var(--ser);margin:22px 0 18px}.card h3 em{color:var(--flow)}
+.rr{display:grid;grid-template-columns:1.6fr .7fr .7fr .7fr;align-items:baseline;padding:14px 0;border-top:1px solid #eee;gap:10px}
+.rr span{font-size:15px}.rr i{font:500 14px var(--mono);font-style:normal;color:#8d8178}.rr b{font:500 14px var(--mono)}.rr em{font:500 14px var(--mono);font-style:normal;color:var(--flow);text-align:right}
+.card .fine{font-size:12px;color:#8d8178;margin:16px 0 0}
+.exp{display:grid;gap:18px;margin-top:40px}
+.ex{background:var(--stone);border-radius:10px;padding:28px 30px}
+.ex q{font:400 22px/1.35 var(--ser);display:block;quotes:"\201C" "\201D"}
+.ex .by{display:flex;align-items:center;gap:12px;margin-top:18px;font:500 13px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ox)}
+.ex .by i{width:38px;height:38px;border-radius:50%;background:var(--ox);display:grid;place-items:center}.ex .by .sym{width:22px;height:22px}.ex .by .ring{stroke:var(--bone)}.ex .by .tick{stroke:var(--flow)}
+@media(max-width:900px){.rep2{grid-template-columns:1fr}.rr{grid-template-columns:1.3fr .7fr .7fr .7fr}}
 /* packs */
-.packs .hdr{text-align:center;max-width:820px;margin:0 auto 40px}
-.packs .hdr .lead{margin:20px auto 0}
-.tabs{display:inline-flex;background:#fff;border-radius:99px;padding:6px;gap:4px;box-shadow:0 1px 0 var(--line);margin:30px auto 0}
-.tabs button{height:48px;padding:0 24px;border-radius:99px;font:600 15px var(--sans);color:var(--ink)}
-.tabs button.on{background:var(--ink);color:var(--rice)}
-.tabs button small{font:500 11px var(--mono);opacity:.7;margin-left:6px}
-.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.pgrid.two{grid-template-columns:repeat(2,1fr);max-width:900px;margin:0 auto}
-.pc{background:#fff;border-radius:var(--r);overflow:hidden;position:relative;display:flex;flex-direction:column;box-shadow:0 1px 0 var(--line)}
-.pc-proof{background:var(--ink);color:rgba(251,245,234,.8)}
-.pci{background:var(--blush);padding:34px 26px 20px;aspect-ratio:1.25;display:grid;place-items:center}
-.pc-proof .pci{background:#2A2942}
-.pci img{max-height:100%;width:auto;filter:drop-shadow(0 18px 22px rgba(28,27,46,.18))}
-.pcb{padding:26px;display:flex;flex-direction:column;gap:12px;flex:1}
-.pc-proof .lab{color:var(--zest)}
-.pr{display:flex;align-items:baseline;gap:12px}.pr b{font:600 44px/1 var(--brico);color:var(--ink);letter-spacing:-.03em}.pc-proof .pr b{color:var(--rice)}
-.pr s{font:500 17px var(--mono);color:var(--mute)}
-.pday{font:500 13px var(--mono);color:var(--red)}.pc-proof .pday{color:var(--zest)}
-.inc{list-style:none;display:grid;gap:8px;font-size:15px;margin:4px 0 6px}
-.inc li{display:flex;gap:10px}.inc li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--red);margin-top:8px}
-.pc-proof .inc li::before{background:var(--zest)}
-.flv{display:flex;gap:8px;margin-top:auto}
-.flv button{height:40px;padding:0 14px;border-radius:99px;box-shadow:inset 0 0 0 1.5px var(--line);font-size:14px;display:flex;align-items:center;gap:8px;color:inherit}
-.pc-proof .flv button{box-shadow:inset 0 0 0 1.5px rgba(251,245,234,.2)}
-.flv button.on{box-shadow:inset 0 0 0 2px var(--red)}.pc-proof .flv button.on{box-shadow:inset 0 0 0 2px var(--zest)}
-.flv i{width:14px;height:14px;border-radius:50%}
-.pc .btn{justify-content:center;margin-top:6px}
-.flag{position:absolute;top:18px;right:18px;z-index:2;background:var(--red);color:#fff;font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;padding:7px 12px;border-radius:99px}
-.pc-proof .flag{background:var(--zest);color:var(--ink)}
-.pnote{text-align:center;margin-top:28px;font-size:14px;color:var(--mute)}
-@media (max-width:1000px){.pgrid,.pgrid.two{grid-template-columns:1fr}}
-/* unbox gallery */
-.unbox{background:var(--blush)}
-.unbox .hdr{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:50px}
-.gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-auto-rows:minmax(220px,auto);gap:18px}
-.gi{background:var(--rice);border-radius:var(--r);padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:14px}
-.gi img{width:100%;height:auto;margin:auto}
-.gi p{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mute);display:flex;justify-content:space-between}
-.gi p b{color:var(--ink);font-weight:500}
-.g-big{grid-row:span 2;background:var(--ink)}.g-big p{color:rgba(251,245,234,.6)}.g-big p b{color:var(--zest)}
-.g-or{background:var(--orange)}.g-or p,.g-or p b{color:var(--ink)}
-.g-ch{background:var(--cocoa)}.g-ch p,.g-ch p b{color:var(--rice)}
-@media (max-width:1000px){.gi p{flex-direction:column;gap:4px}.gi{padding:16px}.unbox .hdr{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}.g-big{grid-column:1/-1;grid-row:auto}}
-/* founders */
-.fnd .w{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
-.fnd .card{background:#fff;border-radius:var(--r);padding:clamp(28px,4vw,54px);position:relative}
-.fnd .card p{font-size:18px;margin-top:16px}
-.fnd .card .hand{font-size:32px;margin-top:26px}
-.fnd .card small{display:block;font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-top:6px}
-.words{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
-.words span{padding:10px 16px;border-radius:99px;background:var(--ink);color:var(--rice);font:600 16px var(--brico)}
-.words span:nth-child(2){background:var(--red)}.words span:nth-child(3){background:var(--zest);color:var(--ink)}.words span:nth-child(4){background:var(--blue)}.words span:nth-child(5){background:var(--blush);color:var(--ink)}
-@media (max-width:1000px){.fnd .w{grid-template-columns:1fr}}
+.pk .hd2{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap;margin-bottom:56px}
+.doors{display:grid;grid-template-columns:1.35fr 1fr;gap:20px}
+.door{border-radius:12px;padding:clamp(28px,3.4vw,48px);display:flex;flex-direction:column;gap:18px;position:relative;overflow:hidden}
+.door.lp{background:var(--ox);color:var(--bone)}.door.dl{background:#fff}
+.door .tag{align-self:flex-start;font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;padding:8px 12px;border-radius:99px;background:var(--gold);color:var(--ink)}
+.door.dl .tag{background:var(--stone)}
+.door h3{font:500 clamp(40px,4vw,60px)/1 var(--jost);letter-spacing:-.03em;margin:0}
+.door h3 em{font:italic 400 1.05em var(--ser);color:var(--gold)}.door.dl h3 em{color:var(--ox)}
+.door .pr{display:flex;align-items:baseline;gap:14px}.door .pr b{font:500 54px/1 var(--mono);letter-spacing:-.05em}.door .pr s{font:500 18px var(--mono);opacity:.55}.door .pr small{font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;opacity:.7}
+.door ul{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:12px}.door li{display:flex;gap:12px;align-items:flex-start}
+.door li svg{flex:none;width:20px;height:20px;margin-top:3px}
+.door .btn{margin-top:auto;align-self:flex-start}
+.door img{position:absolute;right:-70px;top:14px;width:46%;opacity:.95;pointer-events:none}
+.door.lp>*:not(img){position:relative;z-index:1;max-width:62%}
+.others{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:20px}
+.orow{background:#fff;border-radius:10px;padding:24px 26px;display:flex;justify-content:space-between;align-items:center;gap:12px;text-decoration:none;transition:transform .3s var(--ease),box-shadow .3s}
+.orow:hover{transform:translateY(-3px);box-shadow:0 20px 40px rgba(60,20,20,.08)}
+.orow b{font:500 22px var(--jost)}.orow span{display:block;font:500 12px var(--mono);color:var(--mute);margin-top:4px;letter-spacing:.06em}
+.orow .p{text-align:right;font:500 22px var(--mono);letter-spacing:-.03em}.orow .p s{display:block;font-size:13px;opacity:.5}
+.pnote{margin-top:26px;font-size:14px;color:var(--mute)}
+.range{margin-top:70px}
+@media(max-width:900px){.doors,.others{grid-template-columns:1fr}.door.lp>*:not(img){max-width:none}.door img{position:relative;right:auto;top:auto;width:80%;margin:10px auto 0;order:9}}
 /* faq */
-.faq .w{display:grid;grid-template-columns:1fr 1.4fr;gap:60px}
+.fq2{display:grid;grid-template-columns:1fr 1.4fr;gap:70px}
 .fq{border-top:1px solid var(--line)}.fq:last-child{border-bottom:1px solid var(--line)}
-.fq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:22px 0;font:600 21px/1.25 var(--brico);color:var(--ink);letter-spacing:-.01em}
+.fq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:24px 0;font:500 21px/1.3 var(--jost)}
 .fq summary::-webkit-details-marker{display:none}
-.fq summary i{flex:none;width:32px;height:32px;border-radius:50%;background:var(--ink);position:relative;transition:transform .3s var(--ease),background .3s}
-.fq summary i::before,.fq summary i::after{content:"";position:absolute;left:10px;right:10px;top:15px;height:2px;background:var(--rice)}.fq summary i::after{transform:rotate(90deg)}
-.fq[open] summary i{transform:rotate(45deg);background:var(--red)}
-.fq p{padding:0 50px 24px 0;font-size:16px}
-@media (max-width:1000px){.faq .w{grid-template-columns:1fr;gap:30px}}
+.fq summary i{flex:none;width:22px;height:22px;position:relative;margin-top:4px}.fq summary i::before,.fq summary i::after{content:"";position:absolute;left:0;right:0;top:10px;height:2px;background:var(--flow);transition:transform .3s}.fq summary i::after{transform:rotate(90deg)}.fq[open] summary i::after{transform:none}
+.fq p{margin:0 0 26px;color:var(--mute);max-width:640px}
+@media(max-width:900px){.fq2{grid-template-columns:1fr;gap:30px}}
 /* close */
-.close{background:var(--red);color:#fff;text-align:center;padding:clamp(90px,11vw,160px) 0;overflow:hidden;position:relative}
-.close .h1{color:#fff;font-size:clamp(50px,8vw,120px)}.close .h1 em{color:var(--zest)}
-.close p{font-size:19px;max-width:40ch;margin:24px auto 36px}
-.close .pulse{position:absolute;left:0;right:0;top:50%;width:100%;height:120px;color:rgba(255,255,255,.12);transform:translateY(-50%)}
-.close .w{position:relative}
-</style></head>
-<body>
-<header class="hd" id="hd"><div class="w">
-<a href="#top" aria-label="Beatwise home"><span class="wm " aria-label="beatwise">beat<svg class="ww" viewBox="0 0 120 70" aria-hidden="true"><path d="M4 8 L30 62 L60 18 L90 62 L116 8" fill="none" stroke="#E2343F" stroke-width="17" stroke-linejoin="round" stroke-linecap="round"/></svg><span class="wi">ı<svg viewBox="0 0 100 92" aria-hidden="true"><path d="M50 90 C30 74 4 58 4 32 C4 16 16 4 30 4 C40 4 46 10 50 17 C54 10 60 4 70 4 C84 4 96 16 96 32 C96 58 70 74 50 90Z" fill="#E2343F"/></svg></span>se</span></a>
-<nav class="nav"><a href="#how">How it works</a><a href="#benefits">Benefits</a><a href="#proof">90-Day Proof</a><a href="science.html">Science</a><a href="#packs">Packs</a></nav>
-<a class="btn b-red hcta" href="#packs">Start the 90-Day Proof</a>
-<button class="burg" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><i></i><i></i></button>
-</div></header>
-<nav class="mnav" id="mnav" aria-label="Menu"><a class="ml" href="#how">How it works <span>01</span></a><a class="ml" href="#proof">Proof Day <span>02</span></a><a class="ml" href="science.html">Science <span>03</span></a><a class="ml" href="#packs">Packs <span>04</span></a><a class="ml" href="#faq">Questions <span>05</span></a><a class="btn b-red" href="#packs">Try Beatwise <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></nav>
-<main>
-<section class="hbg hill" id="top"><div class="w">
-<div class="h2t rv">
-<p class="lab"><span class="dt"><i></i><i></i></span>Heart care, but make it fun</p>
-<p class="hpre">Your heart beats 100,000 times a day.</p>
-<h1 class="h1">Time to be wise <em>with your heart.</em></h1>
-<p class="hsub">One tasty sachet every morning, in Orange or Chocolate. A blood test on Day 0 and Day 90. <b>Your numbers, not our promises.</b></p>
-<div class="fu"><b>10,000 <small>FU</small></b><span>of nattokinase in every sachet.<br>Big number, tiny sachet.</span></div>
-<div class="hbtn"><a class="btn b-red" href="#packs">Start the 90-Day Proof <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn b-line" href="#benefits">See the research</a></div>
-<a class="beatcue" href="#how" aria-label="Scroll to the Morning Ritual"><svg viewBox="0 0 240 40" aria-hidden="true"><path class="ecg" d="M0 22 H70 L82 22 L90 6 L100 36 L110 14 L118 22 H150 L158 22 L164 12 L172 30 L178 22 H240" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="hrt cueh" viewBox="0 0 100 92" aria-hidden="true"><path d="M50 90 C30 74 4 58 4 32 C4 16 16 4 30 4 C40 4 46 10 50 17 C54 10 60 4 70 4 C84 4 96 16 96 32 C96 58 70 74 50 90Z" fill="#E2343F"/></svg><span>Scroll</span></a>
-</div>
-<div class="hillo rv"><svg class="illo" viewBox="0 0 900 430" role="img" aria-label="Illustration: tear a Beatwise sachet, pour the powder into a glass of water, stir and sip">
-<style>
-.illo text.hand{font-family:Caveat,cursive;font-weight:600}
-.illo .strip{animation:sa 5s linear infinite}@keyframes sa{0%,9%{opacity:1}10%,96%{opacity:0}100%{opacity:1}}
-.illo .stripf{opacity:0;animation:sf 5s cubic-bezier(.2,.7,.1,1) infinite}@keyframes sf{0%,9%{opacity:0;transform:translate(-70px,70px) rotate(-40deg)}10%{opacity:1}24%,92%{opacity:1;transform:translate(0,0) rotate(0)}96%,100%{opacity:0}}
-.illo .pw{opacity:0;animation:fall 5s linear infinite}
-@keyframes fall{0%,24%{opacity:0;transform:translate(0,0)}27%{opacity:1}44%{opacity:1;transform:translate(34px,96px)}46%,100%{opacity:0;transform:translate(36px,100px)}}
-.illo .p0{animation-delay:0.00s}.illo .p1{animation-delay:0.09s}.illo .p2{animation-delay:0.18s}.illo .p3{animation-delay:0.27s}.illo .p4{animation-delay:0.36s}.illo .p5{animation-delay:0.45s}.illo .p6{animation-delay:0.54s}.illo .p7{animation-delay:0.63s}.illo .p8{animation-delay:0.72s}.illo .p9{animation-delay:0.81s}.illo .p10{animation-delay:0.90s}.illo .p11{animation-delay:0.99s}
-.illo .water{animation:tint 5s ease infinite}
-@keyframes tint{0%,30%{fill:#D6EBF7}42%{fill:#FFD3AE}60%,90%{fill:#FF8A3D}100%{fill:#D6EBF7}}
-.illo .spoon{animation:stir 5s ease-in-out infinite;transform-box:view-box;transform-origin:600px 150px}
-@keyframes stir{0%,44%{transform:rotate(0)}50%{transform:rotate(10deg)}56%{transform:rotate(-8deg)}62%{transform:rotate(8deg)}68%,100%{transform:rotate(0)}}
-.illo .hrt{opacity:0;animation:rise 5s ease-out infinite;transform-box:fill-box;transform-origin:center}
-@keyframes rise{0%,62%{opacity:0;transform:translate(0,0) scale(.6)}70%{opacity:1}92%{opacity:0;transform:translate(0,-260px) scale(1)}100%{opacity:0}}
-.illo .h2x{animation-delay:.35s}.illo .h3x{animation-delay:.7s}
-.illo .bub{animation:bub 5s ease-in infinite;opacity:0}
-@keyframes bub{0%,46%{opacity:0;transform:translate(0,0)}50%{opacity:.9}70%{opacity:0;transform:translate(0,-60px)}100%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.illo *{animation:none!important}.illo .pw{opacity:1}.illo .strip{opacity:0}.illo .stripf{opacity:1;transform:none}.illo .water{fill:#FF8A3D}.illo .hrt{opacity:1}}
-</style>
-<!-- table -->
-<path d="M30 392 C260 388 640 394 870 390" fill="none" stroke="#1C1B2E" stroke-width="4" stroke-linecap="round"/>
-<!-- chocolate sachet lying on the table -->
-<g transform="translate(70 300) rotate(-6)"><rect x="0" y="0" width="150" height="86" rx="8" fill="#6B3E2E" stroke="#1C1B2E" stroke-width="4"/>
-<path d="M0 14 H150" stroke="#1C1B2E" stroke-width="2" stroke-dasharray="4 5"/><g transform="translate(16 56) scale(0.72)"><text x="0" y="0" font-family="Bricolage Grotesque" font-weight="800" font-size="40" letter-spacing="-1.2" fill="#FBF5EA">beat</text><path d="M80 -26 L90 -6 L101 -22 L112 -6 L122 -26" fill="none" stroke="#FFC23D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><text x="126" y="0" font-family="Bricolage Grotesque" font-weight="800" font-size="40" letter-spacing="-1.2" fill="#FBF5EA">ıse</text><g transform="translate(127 -40) scale(.13)"><path d="M50 90 C30 74 4 58 4 32 C4 16 16 4 30 4 C40 4 46 10 50 17 C54 10 60 4 70 4 C84 4 96 16 96 32 C96 58 70 74 50 90Z" fill="#FFC23D"/></g></g></g>
-<text class="hand" x="88" y="290" font-size="26" fill="#1C1B2E" transform="rotate(-6 88 290)">orange or chocolate</text>
-<!-- glass -->
-<path class="water" d="M534 214 C560 220 620 208 662 214 L652 372 Q650 384 638 384 L560 384 Q548 384 546 372 Z" fill="#D6EBF7"/>
-<circle class="bub" cx="580" cy="340" r="5" fill="#fff"/><circle class="bub" cx="620" cy="356" r="4" fill="#fff" style="animation-delay:.3s"/><circle class="bub" cx="600" cy="320" r="3.5" fill="#fff" style="animation-delay:.6s"/>
-<path d="M524 150 L548 376 Q550 390 566 390 L632 390 Q648 390 650 376 L674 150" fill="none" stroke="#1C1B2E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M546 190 L560 350" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".7"/>
-<g class="spoon"><path d="M600 150 L628 330" stroke="#1C1B2E" stroke-width="6" stroke-linecap="round"/><ellipse cx="631" cy="344" rx="11" ry="17" transform="rotate(-9 631 344)" fill="#FBF5EA" stroke="#1C1B2E" stroke-width="4"/></g>
-<!-- hearts rising -->
-<g transform="translate(566 150) scale(.26)"><g class="hrt"><path d="M50 90 C30 74 4 58 4 32 C4 16 16 4 30 4 C40 4 46 10 50 17 C54 10 60 4 70 4 C84 4 96 16 96 32 C96 58 70 74 50 90Z" fill="#E2343F"/></g></g>
-<g transform="translate(612 132) scale(.2)"><g class="hrt h2x"><path d="M50 90 C30 74 4 58 4 32 C4 16 16 4 30 4 C40 4 46 10 50 17 C54 10 60 4 70 4 C84 4 96 16 96 32 C96 58 70 74 50 90Z" fill="#E2343F"/></g></g>
-<g transform="translate(640 160) scale(.16)"><g class="hrt h3x"><path d="M50 90 C30 74 4 58 4 32 C4 16 16 4 30 4 C40 4 46 10 50 17 C54 10 60 4 70 4 C84 4 96 16 96 32 C96 58 70 74 50 90Z" fill="#FFC23D"/></g></g>
-<!-- powder -->
-<circle class="pw p0" cx="530" cy="118" r="5" fill="#FF8A3D"/><circle class="pw p1" cx="536" cy="122" r="4" fill="#E9833A"/><circle class="pw p2" cx="526" cy="126" r="4.5" fill="#FF8A3D"/><circle class="pw p3" cx="533" cy="118" r="3.5" fill="#FFC23D"/><circle class="pw p4" cx="538" cy="122" r="4" fill="#FF8A3D"/><circle class="pw p5" cx="528" cy="126" r="5" fill="#F2A15E"/><circle class="pw p6" cx="535" cy="118" r="4" fill="#FF8A3D"/><circle class="pw p7" cx="531" cy="122" r="3.5" fill="#E9833A"/><circle class="pw p8" cx="534" cy="126" r="4.5" fill="#FF8A3D"/><circle class="pw p9" cx="527" cy="118" r="3.5" fill="#FFC23D"/><circle class="pw p10" cx="537" cy="122" r="4" fill="#F2A15E"/><circle class="pw p11" cx="532" cy="126" r="5" fill="#FF8A3D"/>
-<!-- orange sachet tilted, pouring -->
-<g transform="translate(448 70) rotate(118)">
-<rect x="-70" y="-52" width="140" height="124" rx="8" fill="#FF8A3D" stroke="#1C1B2E" stroke-width="4"/>
-<path d="M-70 -40 L70 -40" stroke="#1C1B2E" stroke-width="2" stroke-dasharray="4 5" opacity=".6"/>
-<g transform="translate(-60 8) scale(0.66)"><text x="0" y="0" font-family="Bricolage Grotesque" font-weight="800" font-size="40" letter-spacing="-1.2" fill="#1C1B2E">beat</text><path d="M80 -26 L90 -6 L101 -22 L112 -6 L122 -26" fill="none" stroke="#E2343F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><text x="126" y="0" font-family="Bricolage Grotesque" font-weight="800" font-size="40" letter-spacing="-1.2" fill="#1C1B2E">ıse</text><g transform="translate(127 -40) scale(.13)"><path d="M50 90 C30 74 4 58 4 32 C4 16 16 4 30 4 C40 4 46 10 50 17 C54 10 60 4 70 4 C84 4 96 16 96 32 C96 58 70 74 50 90Z" fill="#E2343F"/></g></g>
-<text x="-58" y="44" font-family="IBM Plex Mono" font-weight="500" font-size="17" fill="#1C1B2E">10,000 FU</text>
-<g class="strip"><path d="M-70 -52 L-70 -66 Q-70 -70 -66 -70 L66 -70 Q70 -70 70 -66 L70 -52 L60 -58 L50 -52 L40 -58 L30 -52 L20 -58 L10 -52 L0 -58 L-10 -52 L-20 -58 L-30 -52 L-40 -58 L-50 -52 L-60 -58 Z" fill="#FF8A3D" stroke="#1C1B2E" stroke-width="4" stroke-linejoin="round"/></g>
-</g>
-<g transform="translate(660 58) rotate(14)"><g class="stripf"><path d="M-70 -52 L-70 -66 Q-70 -70 -66 -70 L66 -70 Q70 -70 70 -66 L70 -52 L60 -58 L50 -52 L40 -58 L30 -52 L20 -58 L10 -52 L0 -58 L-10 -52 L-20 -58 L-30 -52 L-40 -58 L-50 -52 L-60 -58 Z" transform="translate(0 61) scale(.9)" fill="#FF8A3D" stroke="#1C1B2E" stroke-width="4" stroke-linejoin="round"/></g></g>
-<!-- labels -->
-<text class="hand" x="250" y="60" font-size="34" fill="#E2343F">1. tear</text>
-<path d="M330 52 C356 44 372 50 386 62" fill="none" stroke="#E2343F" stroke-width="3" stroke-linecap="round"/><path d="M378 52 L387 63 L373 66" fill="none" stroke="#E2343F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text class="hand" x="420" y="250" font-size="34" fill="#E2343F">2. pour</text>
-<path d="M486 236 C504 228 516 214 522 196" fill="none" stroke="#E2343F" stroke-width="3" stroke-linecap="round"/>
-<text class="hand" x="700" y="250" font-size="34" fill="#E2343F">3. stir</text>
-<text class="hand" x="712" y="292" font-size="34" fill="#E2343F">&amp; sip!</text>
-<path d="M698 236 C688 228 682 224 676 222" fill="none" stroke="#E2343F" stroke-width="3" stroke-linecap="round"/>
-</svg></div></div>
-
-</section>
-
-<section class="sec rit" id="how"><div class="ecgdiv" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path id="ecgline" d="M0 60 H420 L450 60 L470 20 L494 104 L520 8 L542 60 H600 L620 60 L634 40 L650 84 L664 60 H900 L930 60 L950 20 L974 104 L1000 8 L1022 60 H1080 L1100 60 L1114 40 L1130 84 L1144 60 H1440" fill="none" stroke="#E0262F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg></div><div class="w">
-<div class="rith rv"><p class="lab">The Morning Ritual</p><h2 class="h2">Tear. Stir. Sip. <em>Done.</em></h2></div>
-
-<ol class="rits"><li class="rv"><span class="n">01</span><svg class="ic" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="10" width="28" height="38" rx="2"/><path d="M14 18 l5 -3 5 3 5 -3 5 3 5 -3 3 2"/></svg><b>Tear</b><span>One sachet a day.</span></li><li class="rv"><span class="n">02</span><svg class="ic" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 16 h26 l-3 32 h-20 z"/><path d="M33 6 l-6 30"/><path d="M19 30 q9 4 18 0"/></svg><b>Stir</b><span>Into a glass of water.</span></li><li class="rv"><span class="n">03</span><svg class="ic" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="28" cy="32" r="9"/><path d="M28 12 v5 M14 18 l4 4 M42 18 l-4 4 M8 32 h5 M43 32 h5 M10 46 h36"/></svg><b>Drink</b><span>Every morning. 30 seconds.</span></li></ol>
-<p class="ritf rv">10,000 FU nattokinase · Orange or Chocolate · Made in India</p>
+.close{padding:clamp(120px,14vw,200px) 0;text-align:center;overflow:hidden}
+.close .sym{width:clamp(120px,14vw,180px);height:auto;margin:0 auto 44px}
+.close .sym .ring{stroke:var(--bone);stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.4s var(--ease)}
+.close .sym .tick{stroke:var(--flow);stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .7s 1.1s var(--ease)}
+.close.in .sym path{stroke-dashoffset:0}
+.close .lead{margin:26px auto 40px;text-align:center}
+/* hero symbol */
+.hsym{width:54px;height:54px;margin-bottom:26px}.hsym .ring{stroke:var(--ox);stroke-dasharray:1;stroke-dashoffset:1;animation:dr 1.4s .2s var(--ease) forwards}.hsym .tick{stroke:var(--flow);stroke-dasharray:1;stroke-dashoffset:1;animation:dr .7s 1.3s var(--ease) forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.hsym path,.close .sym path,.ldial .sym path{animation:none;stroke-dashoffset:0;transition:none}}
+</style></head><body><header class="xh" id="xh"><div class="w"><a class="logo" href="index.html" aria-label="Arter.IQ home"><span style="font-family:Jost;font-weight:500;font-size:1em;letter-spacing:-.015em;line-height:1;color:currentColor;display:inline-flex;align-items:baseline;white-space:nowrap">Arter<span style="display:inline-block;width:.15em;height:.15em;border-radius:50%;background:var(--flow);margin:0 .035em 0 .045em"></span><svg viewBox="0 0 34 70" style="height:.7em;width:.34em;margin:0 .015em 0 .03em;overflow:visible" aria-hidden="true"><rect x="12" y="0" width="10" height="70" fill="currentColor"/><rect x="2" y="0" width="30" height="9" rx="1" fill="currentColor"/><rect x="2" y="61" width="30" height="9" rx="1" fill="currentColor"/></svg><span style="display:inline-block;width:.9em;height:.9em;margin-left:.02em;position:relative;top:.06em"><svg viewBox="0 0 100 100" style="width:100%;height:100%;display:inline-block;overflow:visible;" aria-hidden="true"><path d="M56.60 87.42 A38 38 0 1 1 87.91 47.35" fill="none" stroke="currentColor" stroke-width="9.6" stroke-linecap="round"/><path d="M58 66 L72 80 L97 55" fill="none" stroke="var(--flow)" stroke-width="9.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></a>
+<nav aria-label="Main"><a href="#loop">The Loop</a><a href="#inside">Inside</a><a href="#research">Research</a><a href="science.html">Science</a><a href="#packs">Packs</a></nav>
+<a class="btn b-flow" href="#packs">Start your Loop 90 <svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<button class="mbt" id="mbt" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><i></i><i></i></button></div></header>
+<nav class="mnav" id="mnav" aria-label="Menu"><a class="ml" href="#loop">The Loop</a><a class="ml" href="#inside">Inside every sachet</a><a class="ml" href="#research">Research</a><a class="ml" href="science.html">Science</a><a class="ml" href="#packs">Packs</a><a class="btn b-gold" href="#packs">Start your Loop 90 <svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></nav><main>
+<section class="hero"><div class="w">
+<div><svg class="sym hsym" viewBox="0 0 100 100" aria-hidden="true"><path class="ring" d="M56.60 87.42 A38 38 0 1 1 87.91 47.35" pathLength="1"/><path class="tick" d="M58 66 L72 80 L97 55" pathLength="1"/></svg>
+<p class="lab">The 90-day heart ritual</p>
+<h1 class="h1">Know your <em>flow.</em></h1>
+<p class="lead">One sachet every morning. A blood test on Day 0 and on Day 90. The only heart supplement that proves itself in your own blood.</p>
+<div class="ctas"><a class="btn b-flow" href="#packs">Start your Loop 90 <svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn b-line" href="#loop">How the Loop works</a></div>
+<div class="chips"><div><b>10,000 FU</b>nattokinase</div><div><b>+ oat fibre</b>beta glucan</div><div><b>Day 0 → 90</b>2 blood tests</div></div></div>
+<div class="stage"><svg class="dial hdial" viewBox="-3 -3 106 106" aria-hidden="true"><line class="tk" x1="50.00" y1="6.00" x2="50.00" y2="1.00"/><line class="tk" x1="53.07" y1="6.11" x2="53.42" y2="1.12"/><line class="tk" x1="56.12" y1="6.43" x2="56.82" y2="1.48"/><line class="tk" x1="59.15" y1="6.96" x2="60.19" y2="2.07"/><line class="tk" x1="62.13" y1="7.70" x2="63.51" y2="2.90"/><line class="tk" x1="65.05" y1="8.65" x2="66.76" y2="3.96"/><line class="tk" x1="67.90" y1="9.80" x2="69.93" y2="5.24"/><line class="tk" x1="70.66" y1="11.15" x2="73.00" y2="6.74"/><line class="tk" x1="73.32" y1="12.69" x2="75.97" y2="8.45"/><line class="tk" x1="75.86" y1="14.40" x2="78.80" y2="10.36"/><line class="tk" x1="78.28" y1="16.29" x2="81.50" y2="12.46"/><line class="tk" x1="80.56" y1="18.35" x2="84.04" y2="14.75"/><line class="tk" x1="82.70" y1="20.56" x2="86.41" y2="17.21"/><line class="tk" x1="84.67" y1="22.91" x2="88.61" y2="19.83"/><line class="tk" x1="86.48" y1="25.40" x2="90.62" y2="22.60"/><line class="tk" x1="88.11" y1="28.00" x2="92.44" y2="25.50"/><line class="tk" x1="89.55" y1="30.71" x2="94.04" y2="28.52"/><line class="tk" x1="90.80" y1="33.52" x2="95.43" y2="31.64"/><line class="tk" x1="91.85" y1="36.40" x2="96.60" y2="34.86"/><line class="tk" x1="92.69" y1="39.36" x2="97.54" y2="38.15"/><line class="tk" x1="93.33" y1="42.36" x2="98.26" y2="41.49"/><line class="tk" x1="93.76" y1="45.40" x2="98.73" y2="44.88"/><line class="tk" x1="93.97" y1="48.46" x2="98.97" y2="48.29"/><line class="tk" x1="93.97" y1="51.54" x2="98.97" y2="51.71"/><line class="tk" x1="93.76" y1="54.60" x2="98.73" y2="55.12"/><line class="tk" x1="93.33" y1="57.64" x2="98.26" y2="58.51"/><line class="tk" x1="92.69" y1="60.64" x2="97.54" y2="61.85"/><line class="tk" x1="91.85" y1="63.60" x2="96.60" y2="65.14"/><line class="tk" x1="90.80" y1="66.48" x2="95.43" y2="68.36"/><line class="tk" x1="89.55" y1="69.29" x2="94.04" y2="71.48"/><line class="tk" x1="88.11" y1="72.00" x2="92.44" y2="74.50"/><line class="tk" x1="86.48" y1="74.60" x2="90.62" y2="77.40"/><line class="tk" x1="84.67" y1="77.09" x2="88.61" y2="80.17"/><line class="tk" x1="82.70" y1="79.44" x2="86.41" y2="82.79"/><line class="tk" x1="80.56" y1="81.65" x2="84.04" y2="85.25"/><line class="tk" x1="78.28" y1="83.71" x2="81.50" y2="87.54"/><line class="tk" x1="75.86" y1="85.60" x2="78.80" y2="89.64"/><line class="tk" x1="73.32" y1="87.31" x2="75.97" y2="91.55"/><line class="tk" x1="70.66" y1="88.85" x2="73.00" y2="93.26"/><line class="tk" x1="67.90" y1="90.20" x2="69.93" y2="94.76"/><line class="tk" x1="65.05" y1="91.35" x2="66.76" y2="96.04"/><line class="tk" x1="62.13" y1="92.30" x2="63.51" y2="97.10"/><line class="tk" x1="59.15" y1="93.04" x2="60.19" y2="97.93"/><line class="tk" x1="56.12" y1="93.57" x2="56.82" y2="98.52"/><line class="tk" x1="53.07" y1="93.89" x2="53.42" y2="98.88"/><line class="tk" x1="50.00" y1="94.00" x2="50.00" y2="99.00"/><line class="tk" x1="46.93" y1="93.89" x2="46.58" y2="98.88"/><line class="tk" x1="43.88" y1="93.57" x2="43.18" y2="98.52"/><line class="tk" x1="40.85" y1="93.04" x2="39.81" y2="97.93"/><line class="tk" x1="37.87" y1="92.30" x2="36.49" y2="97.10"/><line class="tk" x1="34.95" y1="91.35" x2="33.24" y2="96.04"/><line class="tk" x1="32.10" y1="90.20" x2="30.07" y2="94.76"/><line class="tk" x1="29.34" y1="88.85" x2="27.00" y2="93.26"/><line class="tk" x1="26.68" y1="87.31" x2="24.03" y2="91.55"/><line class="tk" x1="24.14" y1="85.60" x2="21.20" y2="89.64"/><line class="tk" x1="21.72" y1="83.71" x2="18.50" y2="87.54"/><line class="tk" x1="19.44" y1="81.65" x2="15.96" y2="85.25"/><line class="tk" x1="17.30" y1="79.44" x2="13.59" y2="82.79"/><line class="tk" x1="15.33" y1="77.09" x2="11.39" y2="80.17"/><line class="tk" x1="13.52" y1="74.60" x2="9.38" y2="77.40"/><line class="tk" x1="11.89" y1="72.00" x2="7.56" y2="74.50"/><line class="tk" x1="10.45" y1="69.29" x2="5.96" y2="71.48"/><line class="tk" x1="9.20" y1="66.48" x2="4.57" y2="68.36"/><line class="tk" x1="8.15" y1="63.60" x2="3.40" y2="65.14"/><line class="tk" x1="7.31" y1="60.64" x2="2.46" y2="61.85"/><line class="tk" x1="6.67" y1="57.64" x2="1.74" y2="58.51"/><line class="tk" x1="6.24" y1="54.60" x2="1.27" y2="55.12"/><line class="tk" x1="6.03" y1="51.54" x2="1.03" y2="51.71"/><line class="tk" x1="6.03" y1="48.46" x2="1.03" y2="48.29"/><line class="tk" x1="6.24" y1="45.40" x2="1.27" y2="44.88"/><line class="tk" x1="6.67" y1="42.36" x2="1.74" y2="41.49"/><line class="tk" x1="7.31" y1="39.36" x2="2.46" y2="38.15"/><line class="tk" x1="8.15" y1="36.40" x2="3.40" y2="34.86"/><line class="tk" x1="9.20" y1="33.52" x2="4.57" y2="31.64"/><line class="tk" x1="10.45" y1="30.71" x2="5.96" y2="28.52"/><line class="tk" x1="11.89" y1="28.00" x2="7.56" y2="25.50"/><line class="tk" x1="13.52" y1="25.40" x2="9.38" y2="22.60"/><line class="tk" x1="15.33" y1="22.91" x2="11.39" y2="19.83"/><line class="tk" x1="17.30" y1="20.56" x2="13.59" y2="17.21"/><line class="tk" x1="19.44" y1="18.35" x2="15.96" y2="14.75"/><line class="tk" x1="21.72" y1="16.29" x2="18.50" y2="12.46"/><line class="tk" x1="24.14" y1="14.40" x2="21.20" y2="10.36"/><line class="tk" x1="26.68" y1="12.69" x2="24.03" y2="8.45"/><line class="tk" x1="29.34" y1="11.15" x2="27.00" y2="6.74"/><line class="tk" x1="32.10" y1="9.80" x2="30.07" y2="5.24"/><line class="tk" x1="34.95" y1="8.65" x2="33.24" y2="3.96"/><line class="tk" x1="37.87" y1="7.70" x2="36.49" y2="2.90"/><line class="tk" x1="40.85" y1="6.96" x2="39.81" y2="2.07"/><line class="tk" x1="43.88" y1="6.43" x2="43.18" y2="1.48"/><line class="tk" x1="46.93" y1="6.11" x2="46.58" y2="1.12"/><circle class="d0" cx="50" cy="-1.5" r="1.6"/></svg><img src="images/hero-pack.webp" alt="Arter.IQ Loop 90 box, Daily 30 box and sachets in Real Cocoa and Natural Orange" width="2200" height="1447" fetchpriority="high"></div>
 </div></section>
 
-<section class="sec ben" id="benefits"><div class="w">
-<div class="benh rv"><p class="lab">What the research measured</p><h2 class="h2" style="margin-top:18px">Eight reasons your heart <em>will thank you.</em></h2></div>
-<div class="bgrid">
-<div class="bc rv"><b>10,000 FU</b><h3>Supports healthy circulation</h3><p>The enzyme that helps your body break down fibrin, the protein behind clotting.</p></div>
-<div class="bc rv"><b>−5.55 <small>mmHg</small></b><h3>Healthier blood pressure</h3><p>Lower systolic than placebo in 8 weeks.</p><span>Li et al., 2023</span></div>
-<div class="bc rv"><b>−18.1%</b><h3>Healthier LDL</h3><p>Lower after 12 months, in a study of 1,062 people.</p><span>Chen et al., 2022</span></div>
-<div class="bc rv"><b>+15.8%</b><h3>More good HDL</h3><p>Higher HDL, in the same study.</p><span>Chen et al., 2022</span></div>
-<div class="bc rv"><b>−36%</b><h3>Less artery plaque</h3><p>Carotid plaque size, measured by ultrasound at 12 months.</p><span>Chen et al., 2022</span></div>
-<div class="bc rv"><b>−21.7%</b><h3>Thinner artery walls</h3><p>Carotid wall thickness, measured by ultrasound.</p><span>Chen et al., 2022</span></div>
-<div class="bc rv"><b>−15.9%</b><h3>A better overall profile</h3><p>Total cholesterol lower, with triglycerides down 15.7%.</p><span>Chen et al., 2022</span></div>
-<div class="bc bc-red rv"><b>2 tests</b><h3>Proof in your own blood</h3><p>Day 0 and Day 90, so you see your own change.</p><span>The 90-Day Proof</span></div>
-</div>
-<div class="most rv"><p class="lab">Not a lucky few. Most of them.</p><div class="mgrid"><div><b>95.4%</b><span>improved total cholesterol</span></div><div><b>89.1%</b><span>raised their good HDL</span></div><div><b>84.3%</b><span>lowered their LDL</span></div><div><b>77.7%</b><span>reduced artery wall thickness</span></div></div></div>
-<p class="bnote rv">Figures are from published research on nattokinase, not from Beatwise, and individual results vary. Blood pressure: Li et al., Rev Cardiovasc Med 2023, a meta-analysis of randomised placebo-controlled trials. Cholesterol and artery figures: Chen et al., Front Cardiovasc Med 2022, 1,062 adults over 12 months; a retrospective study, not placebo-controlled, and controlled trials have not confirmed these changes. That is why we measure yours. <a href="science.html">Read the full research</a>.</p>
+<section class="mani dk" id="why"><div class="w"><span class="lab" style="display:block;margin-bottom:40px">Why Arter.IQ</span><p id="mani"><span>Every</span> <span>heart</span> <span>supplement</span> <span>asks</span> <span>you</span> <span>for</span> <span>faith.</span> <span>We</span> <span>ask</span> <span>for</span> <span>ninety</span> <span>mornings.</span> <span>Then</span> <span>we</span> <span>test</span> <span>your</span> <span>blood</span> <span>and</span> <span>show</span> <span>you</span> <span>what</span> <span>changed.</span> <em><span>Proof,</span> <span>not</span> <span>promises.</span></em> </p>
+<div class="sig"><svg class="sym " viewBox="0 0 100 100" aria-hidden="true"><path class="ring" d="M56.60 87.42 A38 38 0 1 1 87.91 47.35" pathLength="1"/><path class="tick" d="M58 66 L72 80 L97 55" pathLength="1"/></svg><span class="lab" style="color:var(--bone);opacity:.7">The Loop: the ring opens, the tick closes it.</span></div></div></section>
+
+<section class="loop" id="loop"><div class="pin"><div class="w">
+<div><div class="lprog"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div><p class="lab" style="margin-bottom:22px">Loop 90 · how it works</p><div class="lstages"><div class="ls" data-at="0"><span class="k">Day 0</span><h3>We test <em>first.</em></h3><p>A phlebotomist visits your home for a blood test before your first sachet. Cholesterol, LDL, HDL, triglycerides, blood pressure. Your starting line.</p></div><div class="ls" data-at="1"><span class="k">Days 1 to 89</span><h3>Tear. Stir. <em>Sip.</em></h3><p>One sachet in 250 ml of water, every morning. Thirty seconds next to the kettle. Tick a day off the Loop dial on your box.</p></div><div class="ls" data-at="30"><span class="k">Day 30 and Day 60</span><h3>We check <em>in.</em></h3><p>Your concierge on WhatsApp: how the taste is, how the routine is, anything you want to ask. A real person, not a bot.</p></div><div class="ls" data-at="90"><span class="k">Day 90</span><h3>Your Loop <em>closes.</em></h3><p>The same test, the same lab. Then your report, side by side with Day 0, explained in plain words. Proof, not promises.</p></div></div></div>
+<div class="ldial" id="ldial"><svg class="dial" viewBox="-3 -3 106 106" aria-hidden="true"><line class="tk" x1="50.00" y1="6.00" x2="50.00" y2="1.00"/><line class="tk" x1="53.07" y1="6.11" x2="53.42" y2="1.12"/><line class="tk" x1="56.12" y1="6.43" x2="56.82" y2="1.48"/><line class="tk" x1="59.15" y1="6.96" x2="60.19" y2="2.07"/><line class="tk" x1="62.13" y1="7.70" x2="63.51" y2="2.90"/><line class="tk" x1="65.05" y1="8.65" x2="66.76" y2="3.96"/><line class="tk" x1="67.90" y1="9.80" x2="69.93" y2="5.24"/><line class="tk" x1="70.66" y1="11.15" x2="73.00" y2="6.74"/><line class="tk" x1="73.32" y1="12.69" x2="75.97" y2="8.45"/><line class="tk" x1="75.86" y1="14.40" x2="78.80" y2="10.36"/><line class="tk" x1="78.28" y1="16.29" x2="81.50" y2="12.46"/><line class="tk" x1="80.56" y1="18.35" x2="84.04" y2="14.75"/><line class="tk" x1="82.70" y1="20.56" x2="86.41" y2="17.21"/><line class="tk" x1="84.67" y1="22.91" x2="88.61" y2="19.83"/><line class="tk" x1="86.48" y1="25.40" x2="90.62" y2="22.60"/><line class="tk" x1="88.11" y1="28.00" x2="92.44" y2="25.50"/><line class="tk" x1="89.55" y1="30.71" x2="94.04" y2="28.52"/><line class="tk" x1="90.80" y1="33.52" x2="95.43" y2="31.64"/><line class="tk" x1="91.85" y1="36.40" x2="96.60" y2="34.86"/><line class="tk" x1="92.69" y1="39.36" x2="97.54" y2="38.15"/><line class="tk" x1="93.33" y1="42.36" x2="98.26" y2="41.49"/><line class="tk" x1="93.76" y1="45.40" x2="98.73" y2="44.88"/><line class="tk" x1="93.97" y1="48.46" x2="98.97" y2="48.29"/><line class="tk" x1="93.97" y1="51.54" x2="98.97" y2="51.71"/><line class="tk" x1="93.76" y1="54.60" x2="98.73" y2="55.12"/><line class="tk" x1="93.33" y1="57.64" x2="98.26" y2="58.51"/><line class="tk" x1="92.69" y1="60.64" x2="97.54" y2="61.85"/><line class="tk" x1="91.85" y1="63.60" x2="96.60" y2="65.14"/><line class="tk" x1="90.80" y1="66.48" x2="95.43" y2="68.36"/><line class="tk" x1="89.55" y1="69.29" x2="94.04" y2="71.48"/><line class="tk" x1="88.11" y1="72.00" x2="92.44" y2="74.50"/><line class="tk" x1="86.48" y1="74.60" x2="90.62" y2="77.40"/><line class="tk" x1="84.67" y1="77.09" x2="88.61" y2="80.17"/><line class="tk" x1="82.70" y1="79.44" x2="86.41" y2="82.79"/><line class="tk" x1="80.56" y1="81.65" x2="84.04" y2="85.25"/><line class="tk" x1="78.28" y1="83.71" x2="81.50" y2="87.54"/><line class="tk" x1="75.86" y1="85.60" x2="78.80" y2="89.64"/><line class="tk" x1="73.32" y1="87.31" x2="75.97" y2="91.55"/><line class="tk" x1="70.66" y1="88.85" x2="73.00" y2="93.26"/><line class="tk" x1="67.90" y1="90.20" x2="69.93" y2="94.76"/><line class="tk" x1="65.05" y1="91.35" x2="66.76" y2="96.04"/><line class="tk" x1="62.13" y1="92.30" x2="63.51" y2="97.10"/><line class="tk" x1="59.15" y1="93.04" x2="60.19" y2="97.93"/><line class="tk" x1="56.12" y1="93.57" x2="56.82" y2="98.52"/><line class="tk" x1="53.07" y1="93.89" x2="53.42" y2="98.88"/><line class="tk" x1="50.00" y1="94.00" x2="50.00" y2="99.00"/><line class="tk" x1="46.93" y1="93.89" x2="46.58" y2="98.88"/><line class="tk" x1="43.88" y1="93.57" x2="43.18" y2="98.52"/><line class="tk" x1="40.85" y1="93.04" x2="39.81" y2="97.93"/><line class="tk" x1="37.87" y1="92.30" x2="36.49" y2="97.10"/><line class="tk" x1="34.95" y1="91.35" x2="33.24" y2="96.04"/><line class="tk" x1="32.10" y1="90.20" x2="30.07" y2="94.76"/><line class="tk" x1="29.34" y1="88.85" x2="27.00" y2="93.26"/><line class="tk" x1="26.68" y1="87.31" x2="24.03" y2="91.55"/><line class="tk" x1="24.14" y1="85.60" x2="21.20" y2="89.64"/><line class="tk" x1="21.72" y1="83.71" x2="18.50" y2="87.54"/><line class="tk" x1="19.44" y1="81.65" x2="15.96" y2="85.25"/><line class="tk" x1="17.30" y1="79.44" x2="13.59" y2="82.79"/><line class="tk" x1="15.33" y1="77.09" x2="11.39" y2="80.17"/><line class="tk" x1="13.52" y1="74.60" x2="9.38" y2="77.40"/><line class="tk" x1="11.89" y1="72.00" x2="7.56" y2="74.50"/><line class="tk" x1="10.45" y1="69.29" x2="5.96" y2="71.48"/><line class="tk" x1="9.20" y1="66.48" x2="4.57" y2="68.36"/><line class="tk" x1="8.15" y1="63.60" x2="3.40" y2="65.14"/><line class="tk" x1="7.31" y1="60.64" x2="2.46" y2="61.85"/><line class="tk" x1="6.67" y1="57.64" x2="1.74" y2="58.51"/><line class="tk" x1="6.24" y1="54.60" x2="1.27" y2="55.12"/><line class="tk" x1="6.03" y1="51.54" x2="1.03" y2="51.71"/><line class="tk" x1="6.03" y1="48.46" x2="1.03" y2="48.29"/><line class="tk" x1="6.24" y1="45.40" x2="1.27" y2="44.88"/><line class="tk" x1="6.67" y1="42.36" x2="1.74" y2="41.49"/><line class="tk" x1="7.31" y1="39.36" x2="2.46" y2="38.15"/><line class="tk" x1="8.15" y1="36.40" x2="3.40" y2="34.86"/><line class="tk" x1="9.20" y1="33.52" x2="4.57" y2="31.64"/><line class="tk" x1="10.45" y1="30.71" x2="5.96" y2="28.52"/><line class="tk" x1="11.89" y1="28.00" x2="7.56" y2="25.50"/><line class="tk" x1="13.52" y1="25.40" x2="9.38" y2="22.60"/><line class="tk" x1="15.33" y1="22.91" x2="11.39" y2="19.83"/><line class="tk" x1="17.30" y1="20.56" x2="13.59" y2="17.21"/><line class="tk" x1="19.44" y1="18.35" x2="15.96" y2="14.75"/><line class="tk" x1="21.72" y1="16.29" x2="18.50" y2="12.46"/><line class="tk" x1="24.14" y1="14.40" x2="21.20" y2="10.36"/><line class="tk" x1="26.68" y1="12.69" x2="24.03" y2="8.45"/><line class="tk" x1="29.34" y1="11.15" x2="27.00" y2="6.74"/><line class="tk" x1="32.10" y1="9.80" x2="30.07" y2="5.24"/><line class="tk" x1="34.95" y1="8.65" x2="33.24" y2="3.96"/><line class="tk" x1="37.87" y1="7.70" x2="36.49" y2="2.90"/><line class="tk" x1="40.85" y1="6.96" x2="39.81" y2="2.07"/><line class="tk" x1="43.88" y1="6.43" x2="43.18" y2="1.48"/><line class="tk" x1="46.93" y1="6.11" x2="46.58" y2="1.12"/><circle class="d0" cx="50" cy="-1.5" r="1.6"/></svg><div class="mid"><div><div class="num" id="lnum">0</div><div class="cap">Day of 90</div></div></div><svg class="sym " viewBox="0 0 100 100" aria-hidden="true"><path class="ring" d="M56.60 87.42 A38 38 0 1 1 87.91 47.35" pathLength="1"/><path class="tick" d="M58 66 L72 80 L97 55" pathLength="1"/></svg></div>
+</div></div></section>
+
+<section class="sec ins" id="inside"><div class="w">
+<div class="top rv"><div><p class="lab">Inside every sachet</p><h2 class="h2" style="margin-top:22px">Same formula. <em>Two flavours.</em></h2></div>
+<p class="lead">Nattokinase for circulation, oat fibre for everything else, and a flavour you will look forward to. Stirred into 250 ml of water.</p></div>
+<div class="flav">
+<div class="fc co rv"><span class="lab" style="color:var(--gold)">Flavour 01</span><div class="nm">Real Cocoa</div><div class="fm">natto + fibre + real cocoa</div>
+<div class="eq"><span>Natto</span>+<span>Oat fibre</span>+<span class="hi"><b>Real cocoa</b></span></div><p class="pr">Rich and rounded. Best in lukewarm water, never hot.</p>
+<img src="images/sachet-cocoa-front.webp" alt="Real Cocoa sachet" loading="lazy"></div>
+<div class="fc or rv"><span class="lab" style="color:var(--ox)">Flavour 02</span><div class="nm">Natural Orange</div><div class="fm">natto + fibre + natural orange flavour</div>
+<div class="eq"><span>Natto</span>+<span>Oat fibre</span>+<span class="hi"><b>Natural orange</b></span></div><p class="pr">Bright and fresh. Best in cool water.</p>
+<img src="images/sachet-orange-front.webp" alt="Natural Orange sachet" loading="lazy"></div></div>
+<div class="ing">
+<div class="ic rv"><span class="k">10,000 FU</span><b>Nattokinase</b><p>Supports healthy blood flow and promotes vibrant circulation.</p></div>
+<div class="plus" aria-hidden="true">+</div>
+<div class="ic rv"><span class="k">Oat fibre</span><b>Beta glucan</b><p>Supports a healthy immune system, balanced blood sugar and digestive health.</p></div></div>
+<div class="rit"><div class="rv"><b>Tear.</b><span>One sachet. One morning.</span></div><div class="rv"><b>Stir.</b><span>Into 250 ml of water, about one glass.</span></div><div class="rv"><b>Sip.</b><span>Thirty seconds. Tick the day off your dial.</span></div></div>
 </div></section>
 
-<section class="sec proof dark" id="proof"><div class="w pgrid2">
-<div class="rv"><p class="lab">Proof Day</p><h2 class="h2" style="margin:18px 0 26px">Don’t trust us. <em>Check.</em></h2>
-<ol class="pst"><li><b>Day 0</b><span>A home blood test before your first sachet.</span></li><li><b>Day 90</b><span>The same test, same lab.</span></li><li><b>Proof Day</b><span>A specialist explains both reports, in plain words.</span></li></ol>
-<a class="tlnk" style="color:var(--rice);margin-top:30px" href="science.html">What the research really says <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-<div class="rep rv"><div class="reph"><h3>Day 0 vs Day 90</h3><small>Illustrative example</small></div>
-<div class="rr"><div><b>Fibrinogen</b><span>The protein that helps blood clot</span></div><div class="rv0"><small>Day 0</small>420</div><div class="rv6"><small>Day 90</small>372 <em>mg/dL</em></div><div class="rch up"><b>−11%</b><span>Back in the healthy range</span></div></div><div class="rr"><div><b>Blood pressure</b><span>Top / bottom number</span></div><div class="rv0"><small>Day 0</small>138/88</div><div class="rv6"><small>Day 90</small>133/85 <em>mmHg</em></div><div class="rch up"><b>−5 / −3</b><span>Closer to target</span></div></div><div class="rr rx"><div><b>Clotting time (PT)</b><span>How long blood takes to clot</span></div><div class="rv0"><small>Day 0</small>12.1</div><div class="rv6"><small>Day 90</small>12.4 <em>sec</em></div><div class="rch ok"><b>Normal</b><span>Safe to continue</span></div></div><div class="rr rx"><div><b>LDL cholesterol</b><span>The “bad” cholesterol</span></div><div class="rv0"><small>Day 0</small>138</div><div class="rv6"><small>Day 90</small>136 <em>mg/dL</em></div><div class="rch flat"><b>Same</b><span>Keep your prescribed medicine</span></div></div><button class="more" type="button">Show all four results</button>
-<div class="repf"><p>Illustrative only, not patient data. Results vary; some people see no change, and the report will show that. Never stop prescribed medicine without a doctor.</p>
-<div class="doc"><i>V</i><div><b>Dr Varsha</b><span>Pharmacologist</span></div></div></div></div>
+<section class="sec res dk" id="research"><div class="w">
+<div class="hd2 rv"><div><p class="lab">What the research measured</p><h2 class="h2" style="margin-top:22px">Eight numbers. <em>Then yours.</em></h2></div>
+<p class="lead">Published studies on nattokinase found these changes. Loop 90 exists because research is a promise, and your own blood is proof.</p></div>
+<div class="rgrid"><div class="rc rv"><b>10,000 <small>FU</small></b><h3>In every sachet</h3><p>Nattokinase, measured by activity, not weight. The dose the research studies.</p><span>Arter.IQ</span></div><div class="rc rv"><b>−5.55 <small>mmHg</small></b><h3>Healthier blood pressure</h3><p>Lower systolic than placebo in 8 weeks.</p><span>Li et al., 2023</span></div><div class="rc rv"><b>−18.1%</b><h3>Healthier LDL</h3><p>Lower after 12 months, in a study of 1,062 people.</p><span>Chen et al., 2022</span></div><div class="rc rv"><b>+15.8%</b><h3>More good HDL</h3><p>Higher HDL, in the same study.</p><span>Chen et al., 2022</span></div><div class="rc rv"><b>−36%</b><h3>Less artery plaque</h3><p>Carotid plaque size, by ultrasound at 12 months.</p><span>Chen et al., 2022</span></div><div class="rc rv"><b>−21.7%</b><h3>Thinner artery walls</h3><p>Carotid wall thickness, by ultrasound.</p><span>Chen et al., 2022</span></div><div class="rc rv"><b>−15.9%</b><h3>Better overall profile</h3><p>Total cholesterol lower; triglycerides down 15.7%.</p><span>Chen et al., 2022</span></div><div class="rc rv hl"><b>2 <small>tests</small></b><h3>Proof in your own blood</h3><p>Day 0 and Day 90, so you see your own change.</p><span>Loop 90</span></div></div>
+<div class="most rv"><div><b>95.4%</b><span>improved total cholesterol</span></div><div><b>89.1%</b><span>raised their good HDL</span></div><div><b>84.3%</b><span>lowered their LDL</span></div><div><b>77.7%</b><span>reduced artery wall thickness</span></div></div>
+<p class="bnote rv">Figures are from published research on nattokinase, not from Arter.IQ customers, and individual results vary. Blood pressure: Li et al., Rev Cardiovasc Med 2023, a meta-analysis of randomised placebo-controlled trials. Cholesterol and artery figures: Chen et al., Front Cardiovasc Med 2022, 1,062 adults over 12 months; a retrospective study, not placebo-controlled. That is why we measure yours. <a href="science.html">Read the full research</a>.</p>
 </div></section>
 
-<section class="sec packs" id="packs"><div class="w">
-<div class="hdr rv"><p class="lab">Launch prices</p><h2 class="h2" style="margin-top:18px">Prove it <em>in 90 days.</em></h2></div>
+<section class="sec" id="report"><div class="w rep2">
+<div class="card rv"><div class="ct"><span style="font-family:Jost;font-weight:500;font-size:1em;letter-spacing:-.015em;line-height:1;color:currentColor;display:inline-flex;align-items:baseline;white-space:nowrap">Arter<span style="display:inline-block;width:.15em;height:.15em;border-radius:50%;background:var(--flow);margin:0 .035em 0 .045em"></span><svg viewBox="0 0 34 70" style="height:.7em;width:.34em;margin:0 .015em 0 .03em;overflow:visible" aria-hidden="true"><rect x="12" y="0" width="10" height="70" fill="currentColor"/><rect x="2" y="0" width="30" height="9" rx="1" fill="currentColor"/><rect x="2" y="61" width="30" height="9" rx="1" fill="currentColor"/></svg><span style="display:inline-block;width:.9em;height:.9em;margin-left:.02em;position:relative;top:.06em"><svg viewBox="0 0 100 100" style="width:100%;height:100%;display:inline-block;overflow:visible;" aria-hidden="true"><path d="M56.60 87.42 A38 38 0 1 1 87.91 47.35" fill="none" stroke="currentColor" stroke-width="9.6" stroke-linecap="round"/><path d="M58 66 L72 80 L97 55" fill="none" stroke="var(--flow)" stroke-width="9.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span><small>Loop report · Day 90</small></div><h3>Priya, your Loop <em>is closed.</em></h3>
+<div class="rr" style="border:0;font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#8d8178"><span style="font-size:11px">Marker</span><i>Day 0</i><i>Day 90</i><i style="text-align:right">Change</i></div><div class="rr"><span>LDL cholesterol</span><i>142</i><b>121</b><em>−15%</em></div><div class="rr"><span>Total cholesterol</span><i>221</i><b>196</b><em>−11%</em></div><div class="rr"><span>HDL</span><i>41</i><b>45</b><em>+10%</em></div><div class="rr"><span>Triglycerides</span><i>168</i><b>151</b><em>−10%</em></div><div class="rr"><span>Blood pressure</span><i>138/88</i><b>131/84</b><em>−7/−4</em></div>
+<p class="fine">Sample report for illustration only, not patient data. Some people see little change, and the report will show that too.</p></div>
+<div><p class="lab rv">Your report</p><h2 class="h2 rv" style="margin-top:22px">Two experts. <em>One honest view.</em></h2>
+<div class="exp">
+<div class="ex rv"><q>Most of the blocked arteries I open in the cath lab took years to build, quietly, with no warning. Here nothing is taken on faith: you check your numbers before you start, and check again after.</q><div class="by"><i><svg class="sym " viewBox="0 0 100 100" aria-hidden="true"><path class="ring" d="M56.60 87.42 A38 38 0 1 1 87.91 47.35" pathLength="1"/><path class="tick" d="M58 66 L72 80 L97 55" pathLength="1"/></svg></i>A renowned interventional cardiologist</div></div>
+<div class="ex rv"><q>I judge any supplement on three things: the right ingredient, the right dose, and an honest label. Every sachet carries a full 10,000 FU. This one passes all three.</q><div class="by"><i><svg class="sym " viewBox="0 0 100 100" aria-hidden="true"><path class="ring" d="M56.60 87.42 A38 38 0 1 1 87.91 47.35" pathLength="1"/><path class="tick" d="M58 66 L72 80 L97 55" pathLength="1"/></svg></i>A renowned nutritionist</div></div></div></div>
+</div></section>
+
+<section class="sec pk" id="packs" style="background:var(--stone)"><div class="w">
+<div class="hd2 rv"><div><p class="lab">Launch prices · 30% off</p><h2 class="h2" style="margin-top:22px">Start with <em>proof.</em></h2></div><p class="lead" style="margin:0">Free delivery across India. A 2-minute safety check on WhatsApp before we ship.</p></div>
 <div class="doors">
-<article class="door rv door-proof"><span class="flag">Recommended</span>
-<div class="dimg"><img loading="lazy" src="images/box-proof-90.webp" alt="Beatwise Proof 90 box"></div>
-<div class="db"><p class="lab">The 90-Day Proof</p><h3 class="h3">Ninety mornings and your answer.</h3>
-<div class="pr"><b>₹15,400</b><s>₹22,000</s></div><p class="pday">Proof 90 · about ₹171 a morning</p>
-<ul class="inc"><li>90 sachets, 10,000 FU each</li><li>Two home Beat Checks: Day 0 and Day 90</li><li>Proof Day call with a specialist</li><li>WhatsApp concierge, every day</li></ul>
-<div class="flv" role="group" aria-label="Flavour"><button type="button" class="on" data-f="Orange"><i style="background:var(--orange)"></i>Orange</button><button type="button" data-f="Chocolate"><i style="background:var(--cocoa)"></i>Chocolate</button></div>
-<a class="btn b-zest obuy" data-pack="Proof 90" href="https://wa.me/919597934581?text=Hi%20Beatwise%2C%20I%20would%20like%20to%20order%20Proof%2090%20%28Orange%29." target="_blank" rel="noopener"><svg class="wai" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm4.52 11.98c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg> Start the 90-Day Proof</a></div></article>
-<article class="door rv door-pulse"><span class="flag">Start small</span>
-<div class="dimg"><img loading="lazy" src="images/box-30.webp" alt="Beatwise Pulse 30 box"></div>
-<div class="db"><p class="lab">Try it first</p><h3 class="h3">Thirty mornings to make it a habit.</h3>
-<div class="pr"><b>₹5,300</b><s>₹7,600</s></div><p class="pday">Pulse 30 · about ₹177 a morning</p>
-<ul class="inc"><li>30 sachets, 10,000 FU each</li><li>Orange or Chocolate</li><li>WhatsApp reminders and streaks</li></ul>
-<div class="flv" role="group" aria-label="Flavour"><button type="button" class="on" data-f="Orange"><i style="background:var(--orange)"></i>Orange</button><button type="button" data-f="Chocolate"><i style="background:var(--cocoa)"></i>Chocolate</button></div>
-<a class="btn b-red obuy" data-pack="Pulse 30" href="https://wa.me/919597934581?text=Hi%20Beatwise%2C%20I%20would%20like%20to%20order%20Pulse%2030%20%28Orange%29." target="_blank" rel="noopener"><svg class="wai" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm4.52 11.98c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg> Order Pulse 30</a></div></article>
+<div class="door lp rv"><span class="tag">Recommended · the flagship</span><h3>Loop <em>90</em></h3>
+<div class="pr"><b>₹15,400</b><s>₹22,000</s></div>
+<ul><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>90 sachets, 10,000 FU + oat fibre each</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Home blood test on Day 0 and Day 90</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Your Day 90 report, explained by a specialist</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>WhatsApp concierge for all 90 days</span></li></ul>
+<a class="btn b-gold" href="https://wa.me/919597934581?text=Hi%20Arter.IQ%2C%20I%20would%20like%20to%20order%20Loop." target="_blank" rel="noopener">Start your Loop 90 <svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><img src="images/box-loop-90.webp" alt="" loading="lazy"></div>
+<div class="door dl rv"><span class="tag">Try the ritual</span><h3>Daily <em>30</em></h3>
+<div class="pr"><b>₹5,300</b><s>₹7,600</s></div>
+<ul><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>30 sachets, 10,000 FU + oat fibre each</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Real Cocoa or Natural Orange</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>WhatsApp reminders</span></li></ul>
+<a class="btn b-flow" href="https://wa.me/919597934581?text=Hi%20Arter.IQ%2C%20I%20would%20like%20to%20order%20Daily." target="_blank" rel="noopener">Order Daily 30 <svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
 </div>
-<div class="others"><div class="orow rv"><img loading="lazy" src="images/box-proof-60.webp" alt="Beatwise Proof 60 box"><div class="ont"><b>Proof 60</b><span>60 sachets + 2 Beat Checks + specialist review</span></div>
-<div class="opr"><b>₹11,700</b><s>₹16,700</s><small>₹195/day</small></div>
-<a class="btn b-line osm" data-pack="Proof 60" href="https://wa.me/919597934581?text=Hi%20Beatwise%2C%20I%20would%20like%20to%20order%20Proof%2060%20%28Orange%29." target="_blank" rel="noopener">Order</a></div><div class="orow rv"><img loading="lazy" src="images/box-60.webp" alt="Beatwise Pulse 60 box"><div class="ont"><b>Pulse 60</b><span>60 sachets only</span></div>
-<div class="opr"><b>₹9,300</b><s>₹13,300</s><small>₹155/day</small></div>
-<a class="btn b-line osm" data-pack="Pulse 60" href="https://wa.me/919597934581?text=Hi%20Beatwise%2C%20I%20would%20like%20to%20order%20Pulse%2060%20%28Orange%29." target="_blank" rel="noopener">Order</a></div><div class="orow rv"><img loading="lazy" src="images/box-90.webp" alt="Beatwise Pulse 90 box"><div class="ont"><b>Pulse 90</b><span>90 sachets only</span></div>
-<div class="opr"><b>₹13,000</b><s>₹18,600</s><small>₹144/day</small></div>
-<a class="btn b-line osm" data-pack="Pulse 90" href="https://wa.me/919597934581?text=Hi%20Beatwise%2C%20I%20would%20like%20to%20order%20Pulse%2090%20%28Orange%29." target="_blank" rel="noopener">Order</a></div></div>
-<p class="pnote">Launch prices for a limited period · MRP incl. of all taxes · Free delivery across India · Safety check on WhatsApp before we ship.</p>
+<div class="others"><a class="orow rv" href="https://wa.me/919597934581?text=Hi%20Arter.IQ%2C%20I%20would%20like%20to%20order%20Daily%2060." target="_blank" rel="noopener"><div><b>Daily 60</b><span>60 sachets · ₹155 a day</span></div><div class="p">₹9,300<s>₹13,300</s></div></a><a class="orow rv" href="https://wa.me/919597934581?text=Hi%20Arter.IQ%2C%20I%20would%20like%20to%20order%20Daily%2090." target="_blank" rel="noopener"><div><b>Daily 90</b><span>90 sachets · ₹144 a day</span></div><div class="p">₹13,000<s>₹18,600</s></div></a><a class="orow rv" href="https://wa.me/919597934581?text=Hi%20Arter.IQ%2C%20I%20have%20a%20question." target="_blank" rel="noopener"><div><b>Not sure?</b><span>Ask us on WhatsApp</span></div><div class="p"><svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div></a></div>
+<p class="pnote">Launch prices for a limited period · MRP incl. of all taxes.</p>
+<img class="range rv" src="images/range.webp" alt="The Arter.IQ range: Daily 30, Daily 60, Daily 90 and Loop 90" loading="lazy">
 </div></section>
 
-<section class="sec faq" id="faq"><div class="w">
-<div class="rv"><p class="lab">Questions</p><h2 class="h2" style="margin-top:18px">Straight <em>answers.</em></h2>
-<a class="btn b-ink" style="margin-top:28px" href="https://wa.me/919597934581?text=Hi%20Beatwise%2C%20I%E2%80%99d%20like%20to%20know%20if%20Beatwise%20is%20right%20for%20me." target="_blank" rel="noopener"><svg class="wai" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm4.52 11.98c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg> Ask us on WhatsApp</a></div>
-<div class="rv"><details class="fq"><summary><span>Why Beatwise?</span><i></i></summary><p>Your heart beats about 100,000 times a day, every day of your life. Being beatwise means looking after it before anything goes wrong. The w in our logo is a heartbeat.</p></details><details class="fq"><summary><span>What is Beatwise?</span><i></i></summary><p>A morning drink for your heart: a daily heart supplement you drink. Each sachet holds 10,000 FU of nattokinase, a natural enzyme from natto, a fermented soybean food from Japan. Tear one open, stir it into water and drink it each morning. It comes in Orange and Chocolate.</p></details><details class="fq"><summary><span>Pulse or Proof: which pack should I pick?</span><i></i></summary><p>Pulse packs are just the sachets. Proof packs add two home blood tests (Day 0 and Day 60) and a specialist who explains both reports. We recommend the 90-Day Proof: a blood test on Day 0 and Day 90, enough time to see a real change. Want to try the habit first? Pulse 30.</p></details><details class="fq"><summary><span>Is it safe with blood thinners?</span><i></i></summary><p>Not automatically. Nattokinase can affect clotting, so it is only for people on blood thinners with their doctor’s agreement and monitoring. We run a 2-minute safety check on WhatsApp before we ship.</p></details><details class="fq"><summary><span>When will I notice anything?</span><i></i></summary><p>You may not feel anything at first. In trials, blood pressure changes took about eight weeks, which is why the 90-Day Proof tests you again on Day 90. The numbers matter more than the feeling.</p></details><details class="fq"><summary><span>Who should not take it?</span><i></i></summary><p>Anyone on blood thinners or antiplatelet medicines without specialist supervision; anyone with a bleeding disorder, a past brain bleed, an active ulcer, a soy allergy or very low blood pressure; during pregnancy or breastfeeding; or under 18. Stop at least 14 days before surgery or dental work.</p></details></div>
-</div></section>
+<section class="sec" id="faq"><div class="w fq2">
+<div class="rv"><p class="lab">Questions</p><h2 class="h2" style="margin-top:22px">Straight <em>answers.</em></h2><a class="btn b-line" style="margin-top:30px" href="https://wa.me/919597934581?text=Hi%20Arter.IQ%2C%20I%20have%20a%20question." target="_blank" rel="noopener">Ask us on WhatsApp <svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div class="rv"><details class="fq"><summary><span>What is Arter.IQ?</span><i></i></summary><p>A daily heart ritual in a sachet: 10,000 FU of nattokinase, an enzyme from natto (fermented soybean), plus oat fibre (beta glucan). Stir one sachet into 250 ml of water every morning. Real Cocoa or Natural Orange.</p></details><details class="fq"><summary><span>What is Loop 90?</span><i></i></summary><p>Our signature: a home blood test on Day 0, one sachet every morning for 90 days, WhatsApp check-ins on Day 30 and Day 60, then the same test on Day 90 and a report that shows what changed, explained in plain words.</p></details><details class="fq"><summary><span>Loop or Daily: which should I pick?</span><i></i></summary><p>Start with Loop 90: it is the only way to see your own proof. Daily packs (30, 60, 90) are just the sachets, for trying the habit or for refills after your Loop.</p></details><details class="fq"><summary><span>Who is it for?</span><i></i></summary><p>Adults 18 and over who want to look after their heart early. It is a health supplement, not a medicine, and it does not replace anything your doctor prescribed.</p></details><details class="fq"><summary><span>Is it safe with blood thinners?</span><i></i></summary><p>Not automatically. Nattokinase can affect clotting, so it is only for people on blood thinners or antiplatelet medicines with their doctor's agreement. We run a 2-minute safety check on WhatsApp before we ship.</p></details><details class="fq"><summary><span>Who should not take it?</span><i></i></summary><p>Anyone with a bleeding disorder, a past brain bleed, an active ulcer, a soy allergy or very low blood pressure; during pregnancy or breastfeeding; or under 18. Stop at least 14 days before surgery or dental work.</p></details><details class="fq"><summary><span>Will I see a change?</span><i></i></summary><p>Many people in the research did, and some people see little change. That is exactly why Loop 90 measures yours. Your report will show the truth either way.</p></details><details class="fq"><summary><span>Can I buy it for my parents?</span><i></i></summary><p>Yes. We ship to their address, the tests happen at their home, and with their consent both reports are shared with you too.</p></details></div></div></section>
 
-<section class="close"><svg class="pulse" viewBox="0 0 420 60" preserveAspectRatio="none" aria-hidden="true"><path d="M2 34 C40 33 70 36 110 33 L130 32 L146 8 L160 54 L176 20 L188 36 C220 33 260 35 300 32 L318 31 L330 14 L342 46 L354 30 C380 33 400 31 418 33" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg><div class="w rv"><h2 class="h1">Your heart says hi. <em>Say good morning back.</em></h2><p>90 mornings, two blood tests and one very happy heart. Proof you can feel.</p><a class="btn b-ink" href="#packs">Start the 90-Day Proof <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></section>
-</main>
-<footer class="ft"><div class="w">
-<div class="ftg"><div><p class="ftl">Preventive heart care. <em>Every morning.</em> Made in India, for every heart.</p><a class="btn b-zest" href="#packs" style="margin-top:28px">Start the 90-Day Proof <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-<div><h4>Shop</h4><ul><li><a href="#packs">The 90-Day Proof</a></li><li><a href="#packs">Pulse 30</a></li><li><a href="clinicians.html">For clinicians</a></li></ul></div>
-<div><h4>Learn</h4><ul><li><a href="science.html">The science</a></li><li><a href="journey.html">Your Proof Day</a></li><li><a href="#faq">Questions</a></li></ul></div>
-<div><h4>Say hi</h4><ul><li><a href="https://wa.me/919597934581?text=Hi%20Beatwise%2C%20I%E2%80%99d%20like%20to%20know%20if%20Beatwise%20is%20right%20for%20me." target="_blank" rel="noopener">WhatsApp</a></li><li><a href="#">Instagram</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://wa.me/919597934581?text=Hi%20Beatwise%2C%20please%20add%20me%20to%20the%20waitlist%20for%20my%20country." target="_blank" rel="noopener">Outside India? Join the waitlist</a></li></ul></div></div>
-<span class="ftw" aria-hidden="true"><span class="wm " aria-label="beatwise">beat<svg class="ww" viewBox="0 0 120 70" aria-hidden="true"><path d="M4 8 L30 62 L60 18 L90 62 L116 8" fill="none" stroke="#E2343F" stroke-width="17" stroke-linejoin="round" stroke-linecap="round"/></svg><span class="wi">ı<svg viewBox="0 0 100 92" aria-hidden="true"><path d="M50 90 C30 74 4 58 4 32 C4 16 16 4 30 4 C40 4 46 10 50 17 C54 10 60 4 70 4 C84 4 96 16 96 32 C96 58 70 74 50 90Z" fill="#E2343F"/></svg></span>se</span></span>
-<nav class="ftlegal" aria-label="Policies"><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms &amp; conditions</a><a href="refund.html">Refunds &amp; cancellations</a><a href="shipping.html">Shipping &amp; delivery</a><a href="contact.html">Contact us</a></nav>
-<div class="ftb"><p>Beatwise is a health supplement, not a medicine. It is not intended to diagnose, treat, cure or prevent any disease and does not replace prescribed treatment. Talk to your doctor if you are pregnant, breastfeeding, managing a medical condition, or taking blood thinners or blood pressure medicine. Marketing information, not medical advice.</p><p class="ftc">© 2026 Beatwise, by Arter.IQ<br>Made in India · FSSAI Lic. No. [—]</p></div>
-</div></footer>
-<a class="wfab" id="wfab" href="https://wa.me/919597934581?text=Hi%20Beatwise%2C%20I%E2%80%99d%20like%20to%20know%20if%20Beatwise%20is%20right%20for%20me." target="_blank" rel="noopener"><svg class="wai" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm4.52 11.98c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg><span>Is Beatwise right for me?</span></a>
-<div class="sbar" id="sbar"><a class="sbwa" href="https://wa.me/919597934581?text=Hi%20Beatwise%2C%20I%E2%80%99d%20like%20to%20know%20if%20Beatwise%20is%20right%20for%20me." target="_blank" rel="noopener" aria-label="WhatsApp us"><svg class="wai" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm4.52 11.98c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg></a><div class="sbtx"><b>90-Day Proof · ₹15,400</b><small>Two blood tests included</small></div><a href="#packs">Start <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-<script>
-(function(){
-var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}});},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
-document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
-var hd=document.getElementById('hd');
-var sb=document.getElementById('sbar'),wf=document.getElementById('wfab'),pk=document.getElementById('packs'),pv=false;
-function f(){hd.classList.toggle('sc',scrollY>30);var on=scrollY>innerHeight*.8;if(sb)sb.classList.toggle('on',on&&!pv);if(wf)wf.classList.toggle('on',on);}
-if(pk&&'IntersectionObserver' in window){new IntersectionObserver(function(es){pv=es[0].isIntersecting;f();}).observe(pk);}
-addEventListener('scroll',f,{passive:true});f();
-var bg=document.querySelector('.burg');if(bg){bg.addEventListener('click',function(){var o=document.body.classList.toggle('mo');bg.setAttribute('aria-expanded',o);});document.querySelectorAll('.mnav a').forEach(function(a){a.addEventListener('click',function(){document.body.classList.remove('mo');bg.setAttribute('aria-expanded',false);});});}
-var bt=document.getElementById('beats'),t0=performance.now(),hb=document.querySelectorAll('.beat');
-if(bt){setInterval(function(){bt.textContent=Math.max(1,Math.round((performance.now()-t0)/1000*1.2)).toLocaleString('en-IN');if(!rm)hb.forEach(function(h){h.classList.remove('go');void h.offsetWidth;h.classList.add('go');});},833);}
-document.querySelectorAll('[data-tab]').forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.tab;document.querySelectorAll('[data-tab]').forEach(function(x){x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b);});document.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=p.dataset.panel!==k;});});});
-document.querySelectorAll('.flv button').forEach(function(b){b.addEventListener('click',function(){var g=b.closest('.flv');g.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b);});var f=b.dataset.f;document.querySelectorAll('[data-pack]').forEach(function(a){a.href='https://wa.me/919597934581?text='+encodeURIComponent('Hi Beatwise, I would like to order '+a.dataset.pack+' ('+f+').');});});});
-var ecg=document.getElementById('ecgline');if(ecg&&ecg.getTotalLength){var EL=ecg.getTotalLength();ecg.style.strokeDasharray=EL;ecg.style.strokeDashoffset=EL;var ed=function(){var r=ecg.ownerSVGElement.getBoundingClientRect();var p=Math.min(1,Math.max(0,(innerHeight-r.top)/(innerHeight*.75)));ecg.style.strokeDashoffset=EL*(1-p);};addEventListener('scroll',ed,{passive:true});ed();}
-document.querySelectorAll('.rep .more').forEach(function(b){b.addEventListener('click',function(){b.closest('.rep').classList.add('all');});});
+<section class="close dk" id="close"><div class="w"><svg class="sym " viewBox="0 0 100 100" aria-hidden="true"><path class="ring" d="M56.60 87.42 A38 38 0 1 1 87.91 47.35" pathLength="1"/><path class="tick" d="M58 66 L72 80 L97 55" pathLength="1"/></svg><h2 class="h1">See you tomorrow <em>morning.</em></h2>
+<p class="lead">Ninety mornings, two blood tests, one report you will want to share.</p><a class="btn b-gold" href="#packs">Start your Loop 90 <svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></section>
+</main><footer class="xf"><div class="w"><div class="top">
+<div><a class="logo" href="index.html" style="text-decoration:none;color:var(--bone)"><span style="font-family:Jost;font-weight:500;font-size:1em;letter-spacing:-.015em;line-height:1;color:currentColor;display:inline-flex;align-items:baseline;white-space:nowrap">Arter<span style="display:inline-block;width:.15em;height:.15em;border-radius:50%;background:var(--gold);margin:0 .035em 0 .045em"></span><svg viewBox="0 0 34 70" style="height:.7em;width:.34em;margin:0 .015em 0 .03em;overflow:visible" aria-hidden="true"><rect x="12" y="0" width="10" height="70" fill="currentColor"/><rect x="2" y="0" width="30" height="9" rx="1" fill="currentColor"/><rect x="2" y="61" width="30" height="9" rx="1" fill="currentColor"/></svg><span style="display:inline-block;width:.9em;height:.9em;margin-left:.02em;position:relative;top:.06em"><svg viewBox="0 0 100 100" style="width:100%;height:100%;display:inline-block;overflow:visible;" aria-hidden="true"><path d="M56.60 87.42 A38 38 0 1 1 87.91 47.35" fill="none" stroke="currentColor" stroke-width="9.6" stroke-linecap="round"/><path d="M58 66 L72 80 L97 55" fill="none" stroke="var(--gold)" stroke-width="9.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></a><p style="margin-top:20px">The 90-day heart ritual that proves itself in your blood. Nattokinase 10,000 FU + oat fibre, every morning.</p>
+<a class="btn b-line" style="margin-top:14px;color:var(--bone)" href="https://wa.me/919597934581?text=Hi%20Arter.IQ%2C%20I%20have%20a%20question." target="_blank" rel="noopener">WhatsApp +91 95979 34581 <svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div><h4>Arter.IQ</h4><ul><li><a href="index.html#loop">Loop 90</a></li><li><a href="index.html#inside">Inside every sachet</a></li><li><a href="index.html#packs">Packs and prices</a></li><li><a href="index.html#faq">Questions</a></li></ul></div>
+<div><h4>Learn</h4><ul><li><a href="science.html">The science</a></li><li><a href="journey.html">Your Loop, day by day</a></li><li><a href="clinicians.html">For clinicians</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><h4>Policies</h4><ul><li><a href="shipping.html">Shipping</a></li><li><a href="refund.html">Refunds</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li></ul></div></div>
+<div class="bot"><span>© 2026 Arter.IQ · Health supplement · Not for medicinal use · Not a substitute for prescribed medicines.</span><span>Proof, not promises.</span></div></div></footer>
+<a class="wfab" href="https://wa.me/919597934581?text=Hi%20Arter.IQ%2C%20I%20have%20a%20question." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.6 6.6 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm6.4 18.2c-.3.8-1.6 1.5-2.2 1.6-.6.1-1.3.1-2.1-.1-.5-.2-1.1-.4-1.9-.7-3.3-1.4-5.5-4.7-5.6-4.9-.2-.2-1.4-1.8-1.4-3.4s.8-2.4 1.2-2.8c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .7.5.3.6.9 2.1 1 2.3.1.2.1.3 0 .5l-.4.6-.5.5c-.2.2-.3.3-.1.6.2.3.8 1.3 1.7 2.2 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l1-1.2c.2-.3.4-.3.7-.2l2.2 1c.3.2.5.2.6.4.1.1.1.8-.2 1.7z"/></svg></a><script>
+(()=>{const h=document.getElementById('xh'),b=document.body,mb=document.getElementById('mbt');
+const onS=()=>h.classList.toggle('fix',scrollY>30||h.dataset.solid==='1');onS();addEventListener('scroll',onS,{passive:true});
+mb&&mb.addEventListener('click',()=>{const o=b.classList.toggle('mo');mb.setAttribute('aria-expanded',o)});
+document.querySelectorAll('.mnav a').forEach(a=>a.addEventListener('click',()=>b.classList.remove('mo')));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+})();
+</script><script>
+(()=>{const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// hero dial fills on load
+const ht=[...document.querySelectorAll('.hdial .tk')];ht.forEach((t,i)=>setTimeout(()=>t.classList.add('on'),rm?0:400+i*16));
+// manifesto words light with scroll
+const m=document.getElementById('mani'),ws=[...m.querySelectorAll('span')];
+// loop
+const L=document.getElementById('loop'),ld=document.getElementById('ldial'),lt=[...ld.querySelectorAll('.tk')],ln=document.getElementById('lnum'),
+ls=[...document.querySelectorAll('.ls')],bars=[...document.querySelectorAll('.lprog b')],thr=[0,.06,.4,.86];
+let raf=0;const upd=()=>{raf=0;const vh=innerHeight;
+ const r=m.getBoundingClientRect(),p=Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height+vh*.25)));const k=Math.round(p*ws.length);ws.forEach((w,i)=>w.classList.toggle('on',i<k));
+ if(innerWidth>900){const lr=L.getBoundingClientRect(),q=Math.min(1,Math.max(0,-lr.top/(lr.height-vh)));
+  const day=Math.min(90,Math.floor(q/.92*90));ln.textContent=day;lt.forEach((t,i)=>t.classList.toggle('on',i<day));ld.classList.toggle('done',q>.95);
+  let a=0;thr.forEach((t,i)=>{if(q>=t)a=i});ls.forEach((s,i)=>s.classList.toggle('on',i===a));
+  bars.forEach((b,i)=>{const s=thr[i],e=thr[i+1]||1;b.style.transform=`scaleX(${Math.min(1,Math.max(0,(q-s)/(e-s)))})`});}
+};
+const go=()=>{if(!raf)raf=requestAnimationFrame(upd)};addEventListener('scroll',go,{passive:true});addEventListener('resize',go);upd();
+if(innerWidth<=900){ls.forEach(s=>s.classList.add('on'));lt.forEach(t=>t.classList.add('on'));ld.classList.add('done')}
+const c=document.getElementById('close');new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){c.classList.add('in');o.disconnect()}}),{threshold:.3}).observe(c);
 })();
 </script></body></html>
