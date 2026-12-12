@@ -282,6 +282,8 @@ section{position:relative}
 .ex .by i{width:38px;height:38px;border-radius:50%;background:var(--ox);display:grid;place-items:center}.ex .by .sym{width:22px;height:22px}.ex .by .ring{stroke:var(--bone)}.ex .by .tick{stroke:var(--flow)}
 @media(max-width:900px){.rep2{grid-template-columns:1fr}.rr{grid-template-columns:1.3fr .7fr .7fr .7fr}}
 /* packs */
+.ex .by .who{display:flex;flex-direction:column;gap:3px}.ex .by .who b{font:400 20px/1 var(--ser);letter-spacing:0;text-transform:none;color:var(--ink)}
+
 .pk .hd2{display:flex;justify-content:space-between;align-items:end;gap:40px;flex-wrap:wrap;margin-bottom:56px}
 .doors{display:grid;grid-template-columns:1.35fr 1fr;gap:20px}
 .door{border-radius:12px;padding:clamp(28px,3.4vw,48px);display:flex;flex-direction:column;gap:18px;position:relative;overflow:hidden}
@@ -414,8 +416,8 @@ section{position:relative}
 <p class="fine">Sample report for illustration only, not patient data. Some people see little change, and the report will show that too.</p></div>
 <div><p class="lab rv">Your report</p><h2 class="h2 rv" style="margin-top:22px">Two experts. <em>One honest view.</em></h2>
 <div class="exp">
-<div class="ex rv"><q>Most of the blocked arteries I open in the cath lab took years to build, quietly, with no warning. Here nothing is taken on faith: you check your numbers before you start, and check again after.</q><div class="by"><i><svg class="sym " viewBox="0 0 100 100" aria-hidden="true"><path class="ring" d="M56.60 87.42 A38 38 0 1 1 87.91 47.35" pathLength="1"/><path class="tick" d="M58 66 L72 80 L97 55" pathLength="1"/></svg></i>A renowned interventional cardiologist</div></div>
-<div class="ex rv"><q>I judge any supplement on three things: the right ingredient, the right dose, and an honest label. Every sachet carries a full 10,000 FU. This one passes all three.</q><div class="by"><i><svg class="sym " viewBox="0 0 100 100" aria-hidden="true"><path class="ring" d="M56.60 87.42 A38 38 0 1 1 87.91 47.35" pathLength="1"/><path class="tick" d="M58 66 L72 80 L97 55" pathLength="1"/></svg></i>A renowned nutritionist</div></div></div></div>
+<div class="ex rv"><q>Most of the blocked arteries I open in the cath lab took years to build, quietly, with no warning. Here nothing is taken on faith: you check your numbers before you start, and check again after.</q><div class="by"><i><svg class="sym " viewBox="0 0 100 100" aria-hidden="true"><path class="ring" d="M56.60 87.42 A38 38 0 1 1 87.91 47.35" pathLength="1"/><path class="tick" d="M58 66 L72 80 L97 55" pathLength="1"/></svg></i><span class="who"><b>Dr. Arun</b>Interventional Cardiologist</span></div></div>
+<div class="ex rv"><q>I judge any supplement on three things: the right ingredient, the right dose, and an honest label. Every sachet carries a full 10,000 FU. This one passes all three.</q><div class="by"><i><svg class="sym " viewBox="0 0 100 100" aria-hidden="true"><path class="ring" d="M56.60 87.42 A38 38 0 1 1 87.91 47.35" pathLength="1"/><path class="tick" d="M58 66 L72 80 L97 55" pathLength="1"/></svg></i><span class="who"><b>Dr. Varsha</b>Nutritionist</span></div></div></div></div>
 </div></section>
 
 <section class="sec pk" id="packs" style="background:var(--stone)"><div class="w">
