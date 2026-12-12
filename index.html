@@ -185,13 +185,13 @@ section{position:relative}
 .story .src{display:block;margin-top:16px;font:500 10.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#8d8076}
 /* artery illustration */
 .plq{transform-origin:50% 50%;transition:transform 1.8s .4s var(--ease)}
-.rv.in .plq.after{transform:scale(.64)}
+.in .plq.after{transform:scale(.64)}
 .wall2{transition:stroke-width 1.8s .4s var(--ease)}
-.rv.in .wall2{stroke-width:7.8}
+.in .wall2{stroke-width:7.8}
 .bar{transform-box:fill-box;transform-origin:bottom;transition:transform 1.6s .3s var(--ease)}
-.rv.in .bar.dn{transform:scaleY(.82)}.rv.in .bar.up{transform:scaleY(1.158)}
+.in .bar.dn{transform:scaleY(.82)}.in .bar.up{transform:scaleY(1.158)}
 .needle{transform-origin:150px 170px;transform:rotate(18deg);transition:transform 1.8s .4s var(--ease)}
-.rv.in .needle{transform:rotate(4deg)}
+.in .needle{transform:rotate(4deg)}
 /* people grid */
 .ppl{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(40px,6vw,100px);align-items:center;padding:clamp(60px,7vw,100px) 0;border-top:1px solid rgba(23,18,15,.12)}
 .ppl h3{font:500 clamp(32px,3.4vw,52px)/1.02 var(--jost);letter-spacing:-.035em;margin:20px 0 26px}.ppl h3 em{font:italic 400 1.05em var(--ser);color:var(--ox)}
@@ -209,6 +209,35 @@ section{position:relative}
 .yours h3{font:500 clamp(30px,3.2vw,48px)/1.04 var(--jost);letter-spacing:-.03em;margin:0}.yours h3 em{font:italic 400 1.05em var(--ser);color:var(--gold)}
 .bnote{margin-top:34px;font-size:13.5px;color:#7d7068;max-width:900px;line-height:1.6}.bnote a{color:var(--ox)}
 @media(max-width:900px){.res2 .hd2,.story,.ppl{grid-template-columns:1fr}.story.flip .art{order:0}}
+
+/* research slider */
+.res2.sec{padding:clamp(80px,9vw,130px) 0}
+.rhead{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:34px}
+.rctl{display:flex;align-items:center;gap:12px}
+.rcount{font:500 13px var(--mono);letter-spacing:.12em;color:#8d8076;margin-right:10px}.rcount b{color:var(--ox);font-weight:500}
+.rbtn{all:unset;cursor:pointer;width:52px;height:52px;border-radius:50%;border:1px solid rgba(23,18,15,.2);display:grid;place-items:center;font:500 18px var(--sans);transition:background .3s,color .3s,border-color .3s,opacity .3s}
+.rbtn:hover{background:var(--ox);color:var(--bone);border-color:var(--ox)}.rbtn:focus-visible{outline:2px solid var(--flow)}.rbtn[disabled]{opacity:.3;pointer-events:none}
+.rtrack{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;border-radius:16px;background:var(--bone)}
+.rtrack::-webkit-scrollbar{display:none}.rtrack:focus-visible{outline:2px solid var(--flow);outline-offset:4px}
+.slide{flex:0 0 100%;scroll-snap-align:start;padding:clamp(28px,4vw,60px);box-sizing:border-box;min-height:min(620px,72svh);display:flex;align-items:center}
+.slide>*{width:100%}
+.slide .story,.slide .ppl{border-top:0;padding:0}
+.slide .story .art{background:var(--stone)}
+.slide .grid100{background:var(--stone)}
+.open1 .big{font:500 clamp(30px,3.6vw,56px)/1.12 var(--jost);letter-spacing:-.03em;margin:0;max-width:1000px}
+.open1 .big em{font:italic 400 1.05em var(--ser);color:var(--ox)}
+.ostats{display:flex;gap:clamp(30px,6vw,90px);margin-top:50px;flex-wrap:wrap}
+.ostats b{display:block;font:500 clamp(40px,4.4vw,64px)/1 var(--mono);letter-spacing:-.05em;color:var(--ox)}
+.ostats span{display:block;margin-top:10px;font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#7d7068}
+.swipe{margin:50px 0 0;font:500 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ox)}.swipe span{display:inline-block;animation:nud 1.6s ease-in-out infinite}
+@keyframes nud{50%{transform:translateX(8px)}}
+.yours2{background:var(--ox);color:var(--bone);border-radius:14px;padding:clamp(40px,5vw,80px);display:flex;flex-direction:column;gap:22px;align-items:flex-start}
+.yours2 h3{font:500 clamp(38px,4.6vw,72px)/1 var(--jost);letter-spacing:-.04em;margin:0}.yours2 h3 em{font:italic 400 1.05em var(--ser);color:var(--gold)}
+.yours2 p{font-size:18px;line-height:1.6;color:#dccfc4;max-width:560px;margin:0}
+.rdots{display:flex;justify-content:center;gap:10px;margin-top:22px}
+.rdots button{all:unset;cursor:pointer;width:8px;height:8px;border-radius:99px;background:rgba(23,18,15,.2);transition:width .4s var(--ease),background .4s}
+.rdots button.on{width:34px;background:var(--ox)}
+@media(max-width:900px){.rhead{align-items:flex-start;flex-direction:column}.rctl{display:none}.slide{min-height:0;align-items:flex-start}}
 /* report + experts */
 .rep2{display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:center}
 .card{background:#fff;border-radius:12px;padding:clamp(26px,3vw,42px);box-shadow:0 40px 80px rgba(60,20,20,.12)}
@@ -247,6 +276,20 @@ section{position:relative}
 .pnote{margin-top:26px;font-size:14px;color:var(--mute)}
 .range{margin-top:70px}
 @media(max-width:900px){.doors,.others{grid-template-columns:1fr}.door.lp>*:not(img){max-width:none}.door img{position:relative;right:auto;top:auto;width:80%;margin:10px auto 0;order:9}}
+
+.doors{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.door{min-height:560px}
+.door.dl{background:var(--bone)}
+.door .pd{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;opacity:.7;margin-top:-8px}
+.door img{position:absolute;right:-50px;bottom:-40px;top:auto;width:50%;opacity:1;transform:rotate(-4deg)}
+.door>*:not(img){position:relative;z-index:1;max-width:62%}
+.door.lp>*:not(img){max-width:66%}
+.refill{margin-top:20px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:20px 26px;border:1px solid rgba(23,18,15,.14);border-radius:12px}
+.refill>span{font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#7d7068}
+.refill>div{display:flex;gap:10px;flex-wrap:wrap}
+.rchip{display:flex;align-items:baseline;gap:10px;padding:10px 16px;border-radius:99px;background:#fff;text-decoration:none;transition:transform .3s var(--ease)}.rchip:hover{transform:translateY(-2px)}
+.rchip b{font:500 15px var(--jost)}.rchip span{font:500 14px var(--mono)}.rchip s{font:500 12px var(--mono);opacity:.45}
+@media(max-width:900px){.doors{grid-template-columns:1fr}.door>*:not(img){max-width:none}.door img{position:relative;right:auto;bottom:auto;width:80%;margin:10px auto -10px;order:9}}
 /* faq */
 .fq2{display:grid;grid-template-columns:1fr 1.4fr;gap:70px}
 .fq{border-top:1px solid var(--line)}.fq:last-child{border-bottom:1px solid var(--line)}
@@ -305,29 +348,35 @@ section{position:relative}
 </div></section>
 
 <section class="sec res2" id="research"><div class="w">
-<div class="hd2 rv"><div><p class="lab">What the research found</p><h2 class="h2" style="margin-top:22px">Real people. <em>Real change.</em></h2></div>
-<p class="lead" style="margin:0">In one study, 1,062 adults took nattokinase every day for a year. Doctors measured their arteries and their blood, before and after. This is what happened to them.</p></div>
-<div class="story rv"><div class="art"><svg viewBox="0 0 300 220" aria-hidden="true">
+<div class="rhead"><div><p class="lab">What the research found</p><h2 class="h2" style="margin-top:18px">Real people. <em>Real change.</em></h2></div>
+<div class="rctl"><span class="rcount"><b id="rnow">01</b> / 06</span><button class="rbtn" id="rprev" aria-label="Previous">←</button><button class="rbtn" id="rnext" aria-label="Next">→</button></div></div>
+<div class="rtrack" id="rtrack" tabindex="0" aria-roledescription="carousel" aria-label="What the research found">
+<div class="slide"><div class="open1"><p class="big">In one study, <em>1,062 adults</em> took nattokinase every day for a year. Doctors measured their arteries and their blood, before and after.</p>
+<div class="ostats"><div><b>1,062</b><span>adults</span></div><div><b>12</b><span>months</span></div><div><b>2</b><span>scans: before and after</span></div></div>
+<p class="swipe">Here is what happened to them <span>→</span></p></div></div>
+<div class="slide"><div class="story"><div class="art"><svg viewBox="0 0 300 220" aria-hidden="true">
 <g transform="translate(78 110)"><circle r="62" fill="#F3D3CB"/><circle r="62" fill="none" stroke="#5C0A16" stroke-width="12"/><path class="plq" d="M-56 0 A56 56 0 0 1 -8 -55.4 Q-20 -24 -56 0Z" fill="#C6A06A" transform="scale(1)"/><path d="M-30 16 L28 16" stroke="#E8392C" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 8"/></g>
 <g transform="translate(222 110)"><circle r="62" fill="#F3D3CB"/><circle class="wall2" r="62" fill="none" stroke="#5C0A16" stroke-width="12"/><path class="plq after" d="M-56 0 A56 56 0 0 1 -8 -55.4 Q-20 -24 -56 0Z" fill="#C6A06A" style="transform-origin:-40px -20px"/><path d="M-36 16 L36 16" stroke="#E8392C" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 8"/></g>
-<text x="78" y="205" text-anchor="middle" font-family="Plex Mono" font-size="11" letter-spacing="2" fill="#8d8076">MONTH 0</text><text x="222" y="205" text-anchor="middle" font-family="Plex Mono" font-size="11" letter-spacing="2" fill="#5C0A16">MONTH 12</text></svg></div><div><span class="k">Your arteries</span><h3>The build-up <em>shrank.</em></h3><p class="m">Plaque is the slow build-up inside artery walls that narrows the road your blood travels. After 12 months, ultrasound scans showed it had shrunk by about a third, and the artery walls themselves had thinned.</p><div class="nums"><div><b>−36%</b><span>plaque size</span></div><div><b>−21.7%</b><span>artery wall thickness</span></div></div><span class="src">Chen et al., Front Cardiovasc Med 2022 · ultrasound at 12 months</span></div></div>
-<div class="story rv flip"><div class="art"><svg viewBox="0 0 300 220" aria-hidden="true"><line x1="20" y1="180" x2="280" y2="180" stroke="rgba(23,18,15,.18)"/>
+<text x="78" y="205" text-anchor="middle" font-family="Plex Mono" font-size="11" letter-spacing="2" fill="#8d8076">MONTH 0</text><text x="222" y="205" text-anchor="middle" font-family="Plex Mono" font-size="11" letter-spacing="2" fill="#5C0A16">MONTH 12</text></svg></div><div><span class="k">Your arteries</span><h3>The build-up <em>shrank.</em></h3><p class="m">Plaque is the slow build-up inside artery walls that narrows the road your blood travels. After 12 months, ultrasound scans showed it had shrunk by about a third, and the artery walls themselves had thinned.</p><div class="nums"><div><b>−36%</b><span>plaque size</span></div><div><b>−21.7%</b><span>artery wall thickness</span></div></div><span class="src">Chen et al., Front Cardiovasc Med 2022 · ultrasound at 12 months</span></div></div></div>
+<div class="slide"><div class="story flip"><div class="art"><svg viewBox="0 0 300 220" aria-hidden="true"><line x1="20" y1="180" x2="280" y2="180" stroke="rgba(23,18,15,.18)"/>
 <rect class="bar" x="40" y="60" width="44" height="120" rx="4" fill="rgba(23,18,15,.14)"/><rect class="bar dn" x="96" y="60" width="44" height="120" rx="4" fill="#5C0A16"/>
 <rect class="bar" x="168" y="96" width="44" height="84" rx="4" fill="rgba(23,18,15,.14)"/><rect class="bar up" x="224" y="96" width="44" height="84" rx="4" fill="#C6A06A"/>
 <text x="90" y="204" text-anchor="middle" font-family="Plex Mono" font-size="11" letter-spacing="2" fill="#5C0A16">LDL ↓</text><text x="218" y="204" text-anchor="middle" font-family="Plex Mono" font-size="11" letter-spacing="2" fill="#8a6a3a">HDL ↑</text>
-<text x="62" y="46" text-anchor="middle" font-family="Plex Mono" font-size="9.5" fill="#8d8076">BEFORE</text><text x="118" y="46" text-anchor="middle" font-family="Plex Mono" font-size="9.5" fill="#5C0A16">AFTER</text><text x="190" y="46" text-anchor="middle" font-family="Plex Mono" font-size="9.5" fill="#8d8076">BEFORE</text><text x="246" y="46" text-anchor="middle" font-family="Plex Mono" font-size="9.5" fill="#8a6a3a">AFTER</text></svg></div><div><span class="k">Your cholesterol</span><h3>The bad went down. <em>The good went up.</em></h3><p class="m">LDL is the cholesterol that sticks to artery walls; HDL is the kind that helps clear it away. Over the year, the balance moved the right way on both.</p><div class="nums"><div><b>−18.1%</b><span>LDL, the “bad” cholesterol</span></div><div><b>+15.8%</b><span>HDL, the “good” cholesterol</span></div><div><b>−15.9%</b><span>total cholesterol</span></div><div><b>−15.7%</b><span>triglycerides</span></div></div><span class="src">Chen et al., Front Cardiovasc Med 2022 · 1,062 adults · 12 months</span></div></div>
-<div class="story rv"><div class="art"><svg viewBox="0 0 300 220" aria-hidden="true"><path d="M50 170 A100 100 0 0 1 250 170" fill="none" stroke="rgba(23,18,15,.12)" stroke-width="18" stroke-linecap="round"/>
+<text x="62" y="46" text-anchor="middle" font-family="Plex Mono" font-size="9.5" fill="#8d8076">BEFORE</text><text x="118" y="46" text-anchor="middle" font-family="Plex Mono" font-size="9.5" fill="#5C0A16">AFTER</text><text x="190" y="46" text-anchor="middle" font-family="Plex Mono" font-size="9.5" fill="#8d8076">BEFORE</text><text x="246" y="46" text-anchor="middle" font-family="Plex Mono" font-size="9.5" fill="#8a6a3a">AFTER</text></svg></div><div><span class="k">Your cholesterol</span><h3>The bad went down. <em>The good went up.</em></h3><p class="m">LDL is the cholesterol that sticks to artery walls; HDL is the kind that helps clear it away. Over the year, the balance moved the right way on both.</p><div class="nums"><div><b>−18.1%</b><span>LDL, the “bad” cholesterol</span></div><div><b>+15.8%</b><span>HDL, the “good” cholesterol</span></div><div><b>−15.9%</b><span>total cholesterol</span></div><div><b>−15.7%</b><span>triglycerides</span></div></div><span class="src">Chen et al., Front Cardiovasc Med 2022 · 1,062 adults · 12 months</span></div></div></div>
+<div class="slide"><div class="story"><div class="art"><svg viewBox="0 0 300 220" aria-hidden="true"><path d="M50 170 A100 100 0 0 1 250 170" fill="none" stroke="rgba(23,18,15,.12)" stroke-width="18" stroke-linecap="round"/>
 <path d="M50 170 A100 100 0 0 1 150 70" fill="none" stroke="#F3D3CB" stroke-width="18" stroke-linecap="round"/>
 <g class="needle"><line x1="150" y1="170" x2="150" y2="88" stroke="#5C0A16" stroke-width="5" stroke-linecap="round"/></g><circle cx="150" cy="170" r="10" fill="#5C0A16"/>
-<text x="150" y="208" text-anchor="middle" font-family="Plex Mono" font-size="11" letter-spacing="2" fill="#5C0A16">SYSTOLIC · 8 WEEKS</text></svg></div><div><span class="k">Your blood pressure</span><h3>A little less <em>pressure.</em></h3><p class="m">Across controlled trials, people taking nattokinase had a lower top blood-pressure number than people on a placebo, in about eight weeks.</p><div class="nums"><div><b>−5.55 <small>mmHg</small></b><span>systolic, vs placebo</span></div><div><b>8 <small>weeks</small></b><span>to see the difference</span></div></div><span class="src">Li et al., Rev Cardiovasc Med 2023 · meta-analysis of randomised trials</span></div></div>
-<div class="ppl rv"><div><span class="lab">Not a lucky few</span><h3>Out of every 100 people, <em>most of them.</em></h3>
+<text x="150" y="208" text-anchor="middle" font-family="Plex Mono" font-size="11" letter-spacing="2" fill="#5C0A16">SYSTOLIC · 8 WEEKS</text></svg></div><div><span class="k">Your blood pressure</span><h3>A little less <em>pressure.</em></h3><p class="m">Across controlled trials, people taking nattokinase had a lower top blood-pressure number than people on a placebo, in about eight weeks.</p><div class="nums"><div><b>−5.55 <small>mmHg</small></b><span>systolic, vs placebo</span></div><div><b>8 <small>weeks</small></b><span>to see the difference</span></div></div><span class="src">Li et al., Rev Cardiovasc Med 2023 · meta-analysis of randomised trials</span></div></div></div>
+<div class="slide"><div class="ppl"><div><span class="lab">Not a lucky few</span><h3>Out of every 100 people, <em>most of them.</em></h3>
 <div class="tabs" role="tablist">
 <button class="tab on" role="tab" aria-selected="true" data-n="95"><b>95.4%</b><span>improved their total cholesterol</span></button>
 <button class="tab" role="tab" aria-selected="false" data-n="89"><b>89.1%</b><span>raised their good HDL</span></button>
 <button class="tab" role="tab" aria-selected="false" data-n="84"><b>84.3%</b><span>lowered their LDL</span></button>
 <button class="tab" role="tab" aria-selected="false" data-n="78"><b>77.7%</b><span>reduced artery wall thickness</span></button></div></div>
-<div><div class="grid100" id="g100" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="gcap">Each dot is 1 in every 100 people studied · Chen et al., 2022</p></div></div>
-<div class="yours rv"><h3>That was them. <em>Loop 90 is you.</em></h3><a class="btn b-gold" href="#packs">Begin your Loop 90 <svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<div><div class="grid100" id="g100" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="gcap">Each dot is 1 in every 100 people studied · Chen et al., 2022</p></div></div></div>
+<div class="slide"><div class="yours2"><span class="lab" style="color:var(--gold)">Now, you</span><h3>That was them. <em>Loop 90 is you.</em></h3><p>Research tells you what happened to other people. Loop 90 tests your own blood on Day 0 and Day 90, and shows you exactly what changed.</p><a class="btn b-gold" href="#packs">Begin your Loop 90 <svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div>
+</div>
+<div class="rdots" id="rdots"><button aria-label="Slide 1"></button><button aria-label="Slide 2"></button><button aria-label="Slide 3"></button><button aria-label="Slide 4"></button><button aria-label="Slide 5"></button><button aria-label="Slide 6"></button></div>
 <p class="bnote">These figures come from published research on nattokinase, not from Arter.IQ customers, and individual results vary. The cholesterol and artery figures are from a retrospective study, not a placebo-controlled trial, and some people see little change. That is exactly why every Loop 90 tests your own blood on Day 0 and Day 90. <a href="science.html">Read the full research</a>.</p>
 </div></section>
 
@@ -342,20 +391,19 @@ section{position:relative}
 </div></section>
 
 <section class="sec pk" id="packs" style="background:var(--stone)"><div class="w">
-<div class="hd2 rv"><div><p class="lab">Launch prices · 30% off</p><h2 class="h2" style="margin-top:22px">Start with <em>proof.</em></h2></div><p class="lead" style="margin:0">Free delivery across India. A 2-minute safety check on WhatsApp before we ship.</p></div>
+<div class="hd2 rv"><div><p class="lab">Launch prices · 30% off</p><h2 class="h2" style="margin-top:22px">Start with <em>proof.</em></h2></div><p class="lead" style="margin:0">Every Loop tests your blood at the start and the end, so you see what changed. Free delivery across India.</p></div>
 <div class="doors">
-<div class="door lp rv"><span class="tag">Recommended · the flagship</span><h3>Loop <em>90</em></h3>
-<div class="pr"><b>₹15,400</b><s>₹22,000</s></div>
+<div class="door lp rv"><span class="tag">Recommended · best value</span><h3>Loop <em>90</em></h3>
+<div class="pr"><b>₹15,400</b><s>₹22,000</s></div><span class="pd">₹171 a day · blood tests included</span>
 <ul><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>90 sachets, 10,000 FU + oat fibre each</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Home blood test on Day 0 and Day 90</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Your Day 90 report, explained by a specialist</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>WhatsApp concierge for all 90 days</span></li></ul>
-<a class="btn b-gold" href="https://wa.me/919597934581?text=Hi%20Arter.IQ%2C%20I%20would%20like%20to%20order%20Loop." target="_blank" rel="noopener">Start your Loop 90 <svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><img src="images/box-loop-90.webp" alt="" loading="lazy"></div>
-<div class="door dl rv"><span class="tag">Try the ritual</span><h3>Daily <em>30</em></h3>
-<div class="pr"><b>₹5,300</b><s>₹7,600</s></div>
-<ul><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>30 sachets, 10,000 FU + oat fibre each</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Real Cocoa or Natural Orange</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>WhatsApp reminders</span></li></ul>
-<a class="btn b-flow" href="https://wa.me/919597934581?text=Hi%20Arter.IQ%2C%20I%20would%20like%20to%20order%20Daily." target="_blank" rel="noopener">Order Daily 30 <svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<a class="btn b-gold" href="https://wa.me/919597934581?text=Hi%20Arter.IQ%2C%20I%20would%20like%20to%20order%20Loop." target="_blank" rel="noopener">Begin your Loop 90 <svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><img src="images/box-loop-90.webp" alt="Arter.IQ Loop 90 box" loading="lazy"></div>
+<div class="door dl rv"><span class="tag">The shorter loop</span><h3>Loop <em>60</em></h3>
+<div class="pr"><b>₹11,700</b><s>₹16,700</s></div><span class="pd">₹195 a day · blood tests included</span>
+<ul><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>60 sachets, 10,000 FU + oat fibre each</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Home blood test on Day 0 and Day 60</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Your Day 60 report, explained by a specialist</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>WhatsApp concierge for all 60 days</span></li></ul>
+<a class="btn b-ink" href="https://wa.me/919597934581?text=Hi%20Arter.IQ%2C%20I%20would%20like%20to%20order%20Loop." target="_blank" rel="noopener">Begin your Loop 60 <svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><img src="images/box-loop-60.webp" alt="Arter.IQ Loop 60 box" loading="lazy"></div>
 </div>
-<div class="others"><a class="orow rv" href="https://wa.me/919597934581?text=Hi%20Arter.IQ%2C%20I%20would%20like%20to%20order%20Daily%2060." target="_blank" rel="noopener"><div><b>Daily 60</b><span>60 sachets · ₹155 a day</span></div><div class="p">₹9,300<s>₹13,300</s></div></a><a class="orow rv" href="https://wa.me/919597934581?text=Hi%20Arter.IQ%2C%20I%20would%20like%20to%20order%20Daily%2090." target="_blank" rel="noopener"><div><b>Daily 90</b><span>90 sachets · ₹144 a day</span></div><div class="p">₹13,000<s>₹18,600</s></div></a><a class="orow rv" href="https://wa.me/919597934581?text=Hi%20Arter.IQ%2C%20I%20have%20a%20question." target="_blank" rel="noopener"><div><b>Not sure?</b><span>Ask us on WhatsApp</span></div><div class="p"><svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div></a></div>
-<p class="pnote">Launch prices for a limited period · MRP incl. of all taxes.</p>
-<img class="range rv" src="images/range.webp" alt="The Arter.IQ range: Daily 30, Daily 60, Daily 90 and Loop 90" loading="lazy">
+<div class="refill rv"><span>Just the sachets, for refills after your Loop</span><div><a class="rchip" href="https://wa.me/919597934581?text=Hi%20Arter.IQ%2C%20I%20would%20like%20to%20order%20Daily%2030." target="_blank" rel="noopener"><b>Daily 30</b><span>₹5,300</span><s>₹7,600</s></a><a class="rchip" href="https://wa.me/919597934581?text=Hi%20Arter.IQ%2C%20I%20would%20like%20to%20order%20Daily%2060." target="_blank" rel="noopener"><b>Daily 60</b><span>₹9,300</span><s>₹13,300</s></a><a class="rchip" href="https://wa.me/919597934581?text=Hi%20Arter.IQ%2C%20I%20would%20like%20to%20order%20Daily%2090." target="_blank" rel="noopener"><b>Daily 90</b><span>₹13,000</span><s>₹18,600</s></a></div></div>
+<p class="pnote">Launch prices for a limited period · MRP incl. of all taxes · A 2-minute safety check on WhatsApp before we ship.</p>
 </div></section>
 
 <section class="sec" id="faq"><div class="w fq2">
@@ -402,4 +450,8 @@ const c=document.getElementById('close');new IntersectionObserver((es,o)=>es.for
 </script><script>(()=>{const g=document.getElementById('g100');if(!g)return;const d=[...g.children],t=[...document.querySelectorAll('.tab')];let shown=false;
 const set=n=>d.forEach((x,i)=>setTimeout(()=>x.classList.toggle('on',i<n),shown?0:i*12));
 t.forEach(b=>b.addEventListener('click',()=>{t.forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b)});set(+b.dataset.n)}));
-new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){set(95);shown=true;o.disconnect()}}),{threshold:.3}).observe(g);})();</script></body></html>
+addEventListener('g100',()=>{if(!shown){set(95);shown=true}});})();</script><script>(()=>{const t=document.getElementById('rtrack');if(!t)return;const sl=[...t.children],d=[...document.querySelectorAll('#rdots button')],now=document.getElementById('rnow'),p=document.getElementById('rprev'),n=document.getElementById('rnext');
+let cur=-1;const go=i=>{i=Math.max(0,Math.min(sl.length-1,i));t.scrollTo({left:i*t.clientWidth,behavior:'smooth'})};
+const upd=()=>{const i=Math.round(t.scrollLeft/t.clientWidth);if(i===cur)return;cur=i;now.textContent=String(i+1).padStart(2,'0');d.forEach((b,j)=>b.classList.toggle('on',j===i));p.disabled=i===0;n.disabled=i===sl.length-1;sl[i].querySelectorAll('.story,.ppl').forEach(e=>e.classList.add('in'));if(sl[i].querySelector('.ppl'))window.dispatchEvent(new Event('g100'))};
+t.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});p.onclick=()=>go(cur-1);n.onclick=()=>go(cur+1);d.forEach((b,j)=>b.onclick=()=>go(j));
+t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}});upd();})();</script></body></html>
