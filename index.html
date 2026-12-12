@@ -164,19 +164,51 @@ section{position:relative}
 .rit{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:20px}
 .rit div{border-top:1.5px solid var(--ink);padding-top:22px}.rit b{font:500 40px/1 var(--jost);letter-spacing:-.02em;display:block}.rit span{color:var(--mute);display:block;margin-top:10px}
 @media(max-width:900px){.ins .top,.flav,.ing{grid-template-columns:1fr}.ing .plus{font-size:40px}.rit{grid-template-columns:1fr}.fc{min-height:480px}}
-/* research */
-.res .hd2{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:60px}
-.rgrid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--linew)}
-.rc{padding:34px 26px 34px 0;border-bottom:1px solid var(--linew)}
-.rc:not(:nth-child(4n+1)){padding-left:26px;border-left:1px solid var(--linew)}
-.rc b{font:500 clamp(32px,3.1vw,50px)/1 var(--mono);letter-spacing:-.05em;display:block;color:var(--bone);white-space:nowrap}
-.rc b small{font-size:.38em;letter-spacing:0;margin-left:4px}
-.rc h3{font:500 20px/1.2 var(--jost);margin:20px 0 8px}.rc p{margin:0;font-size:15px;color:#cdbfb3}.rc span{display:block;margin-top:12px;font:500 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
-.rc.hl{background:var(--flow);border-color:var(--flow)}.rc.hl span{color:var(--bone)}.rc.hl p{color:#fff}
-.most{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:56px}
-.most div{border-top:1px solid var(--gold);padding-top:18px}.most b{font:500 44px/1 var(--mono);letter-spacing:-.05em;color:var(--gold)}.most span{display:block;margin-top:8px;color:#dccfc4;font-size:15px}
-.bnote{margin-top:44px;font-size:14px;color:#b7a99d;max-width:900px}.bnote a{color:var(--bone)}
-@media(max-width:1000px){.rgrid{grid-template-columns:1fr 1fr}.rc,.rc:not(:nth-child(4n+1)){padding:28px 18px;border-left:0}.rc:nth-child(2n){border-left:1px solid var(--linew)}.most{grid-template-columns:1fr 1fr}.res .hd2{grid-template-columns:1fr}}
+/* research: stories */
+.res2{background:var(--stone)}
+.res2 .hd2{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:end;margin-bottom:clamp(60px,8vw,110px)}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,100px);align-items:center;padding:clamp(50px,6vw,80px) 0;border-top:1px solid rgba(23,18,15,.12)}
+.story.flip .art{order:2}
+.story .art{background:var(--bone);border-radius:14px;aspect-ratio:5/4;display:grid;place-items:center;position:relative;overflow:hidden}
+.story .art svg{width:82%;height:auto;overflow:visible}
+.story .k{font:500 11px var(--mono);letter-spacing:.24em;text-transform:uppercase;color:var(--ox);display:flex;align-items:center;gap:12px}
+.story .k:before{content:"";width:28px;height:1px;background:var(--gold)}
+.story h3{font:500 clamp(32px,3.4vw,52px)/1.02 var(--jost);letter-spacing:-.035em;margin:20px 0 18px}
+.story h3 em{font:italic 400 1.05em var(--ser);color:var(--ox)}
+.story p.m{font-size:18px;line-height:1.65;color:#5f544d;margin:0 0 30px;max-width:470px}
+.nums{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:1px solid rgba(23,18,15,.14)}
+.nums div{padding:18px 18px 18px 0;border-bottom:1px solid rgba(23,18,15,.14)}
+.nums div:nth-child(2n){padding-left:18px;border-left:1px solid rgba(23,18,15,.14)}
+.nums b{display:block;font:500 clamp(28px,2.6vw,40px)/1 var(--mono);letter-spacing:-.05em;color:var(--ink);white-space:nowrap}
+.nums b small{font-size:.45em;letter-spacing:0;margin-left:3px}
+.nums span{display:block;font-size:14px;color:#6b5f57;margin-top:8px}
+.story .src{display:block;margin-top:16px;font:500 10.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#8d8076}
+/* artery illustration */
+.plq{transform-origin:50% 50%;transition:transform 1.8s .4s var(--ease)}
+.rv.in .plq.after{transform:scale(.64)}
+.wall2{transition:stroke-width 1.8s .4s var(--ease)}
+.rv.in .wall2{stroke-width:7.8}
+.bar{transform-box:fill-box;transform-origin:bottom;transition:transform 1.6s .3s var(--ease)}
+.rv.in .bar.dn{transform:scaleY(.82)}.rv.in .bar.up{transform:scaleY(1.158)}
+.needle{transform-origin:150px 170px;transform:rotate(18deg);transition:transform 1.8s .4s var(--ease)}
+.rv.in .needle{transform:rotate(4deg)}
+/* people grid */
+.ppl{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(40px,6vw,100px);align-items:center;padding:clamp(60px,7vw,100px) 0;border-top:1px solid rgba(23,18,15,.12)}
+.ppl h3{font:500 clamp(32px,3.4vw,52px)/1.02 var(--jost);letter-spacing:-.035em;margin:20px 0 26px}.ppl h3 em{font:italic 400 1.05em var(--ser);color:var(--ox)}
+.tabs{display:grid;gap:10px}
+.tab{all:unset;cursor:pointer;display:grid;grid-template-columns:110px 1fr;align-items:baseline;gap:16px;padding:16px 20px;border-radius:10px;border:1px solid rgba(23,18,15,.12);transition:background .3s,border-color .3s}
+.tab b{font:500 30px/1 var(--mono);letter-spacing:-.05em;color:#9b8f86;transition:color .3s}
+.tab span{font-size:16px;color:#5f544d}
+.tab.on{background:#fff;border-color:transparent;box-shadow:0 16px 40px rgba(60,20,20,.08)}.tab.on b{color:var(--ox)}
+.tab:focus-visible{outline:2px solid var(--flow)}
+.grid100{display:grid;grid-template-columns:repeat(10,1fr);gap:clamp(6px,.9vw,12px);padding:clamp(24px,3vw,40px);background:var(--bone);border-radius:14px}
+.grid100 i{aspect-ratio:1;border-radius:50%;background:rgba(23,18,15,.12);transition:background .5s,transform .5s}
+.grid100 i.on{background:var(--ox)}
+.gcap{margin-top:16px;font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#8d8076}
+.yours{margin-top:clamp(40px,5vw,70px);background:var(--ox);color:var(--bone);border-radius:14px;padding:clamp(34px,4vw,56px);display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.yours h3{font:500 clamp(30px,3.2vw,48px)/1.04 var(--jost);letter-spacing:-.03em;margin:0}.yours h3 em{font:italic 400 1.05em var(--ser);color:var(--gold)}
+.bnote{margin-top:34px;font-size:13.5px;color:#7d7068;max-width:900px;line-height:1.6}.bnote a{color:var(--ox)}
+@media(max-width:900px){.res2 .hd2,.story,.ppl{grid-template-columns:1fr}.story.flip .art{order:0}}
 /* report + experts */
 .rep2{display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:center}
 .card{background:#fff;border-radius:12px;padding:clamp(26px,3vw,42px);box-shadow:0 40px 80px rgba(60,20,20,.12)}
@@ -272,12 +304,31 @@ section{position:relative}
 <div class="rit"><div class="rv"><b>Tear.</b><span>One sachet. One morning.</span></div><div class="rv"><b>Stir.</b><span>Into 250 ml of water, about one glass.</span></div><div class="rv"><b>Sip.</b><span>Thirty seconds. Tick the day off your dial.</span></div></div>
 </div></section>
 
-<section class="sec res dk" id="research"><div class="w">
-<div class="hd2 rv"><div><p class="lab">What the research measured</p><h2 class="h2" style="margin-top:22px">Eight numbers. <em>Then yours.</em></h2></div>
-<p class="lead">Published studies on nattokinase found these changes. Loop 90 exists because research is a promise, and your own blood is proof.</p></div>
-<div class="rgrid"><div class="rc rv"><b>10,000 <small>FU</small></b><h3>In every sachet</h3><p>Nattokinase, measured by activity, not weight. The dose the research studies.</p><span>Arter.IQ</span></div><div class="rc rv"><b>−5.55 <small>mmHg</small></b><h3>Healthier blood pressure</h3><p>Lower systolic than placebo in 8 weeks.</p><span>Li et al., 2023</span></div><div class="rc rv"><b>−18.1%</b><h3>Healthier LDL</h3><p>Lower after 12 months, in a study of 1,062 people.</p><span>Chen et al., 2022</span></div><div class="rc rv"><b>+15.8%</b><h3>More good HDL</h3><p>Higher HDL, in the same study.</p><span>Chen et al., 2022</span></div><div class="rc rv"><b>−36%</b><h3>Less artery plaque</h3><p>Carotid plaque size, by ultrasound at 12 months.</p><span>Chen et al., 2022</span></div><div class="rc rv"><b>−21.7%</b><h3>Thinner artery walls</h3><p>Carotid wall thickness, by ultrasound.</p><span>Chen et al., 2022</span></div><div class="rc rv"><b>−15.9%</b><h3>Better overall profile</h3><p>Total cholesterol lower; triglycerides down 15.7%.</p><span>Chen et al., 2022</span></div><div class="rc rv hl"><b>2 <small>tests</small></b><h3>Proof in your own blood</h3><p>Day 0 and Day 90, so you see your own change.</p><span>Loop 90</span></div></div>
-<div class="most rv"><div><b>95.4%</b><span>improved total cholesterol</span></div><div><b>89.1%</b><span>raised their good HDL</span></div><div><b>84.3%</b><span>lowered their LDL</span></div><div><b>77.7%</b><span>reduced artery wall thickness</span></div></div>
-<p class="bnote rv">Figures are from published research on nattokinase, not from Arter.IQ customers, and individual results vary. Blood pressure: Li et al., Rev Cardiovasc Med 2023, a meta-analysis of randomised placebo-controlled trials. Cholesterol and artery figures: Chen et al., Front Cardiovasc Med 2022, 1,062 adults over 12 months; a retrospective study, not placebo-controlled. That is why we measure yours. <a href="science.html">Read the full research</a>.</p>
+<section class="sec res2" id="research"><div class="w">
+<div class="hd2 rv"><div><p class="lab">What the research found</p><h2 class="h2" style="margin-top:22px">Real people. <em>Real change.</em></h2></div>
+<p class="lead" style="margin:0">In one study, 1,062 adults took nattokinase every day for a year. Doctors measured their arteries and their blood, before and after. This is what happened to them.</p></div>
+<div class="story rv"><div class="art"><svg viewBox="0 0 300 220" aria-hidden="true">
+<g transform="translate(78 110)"><circle r="62" fill="#F3D3CB"/><circle r="62" fill="none" stroke="#5C0A16" stroke-width="12"/><path class="plq" d="M-56 0 A56 56 0 0 1 -8 -55.4 Q-20 -24 -56 0Z" fill="#C6A06A" transform="scale(1)"/><path d="M-30 16 L28 16" stroke="#E8392C" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 8"/></g>
+<g transform="translate(222 110)"><circle r="62" fill="#F3D3CB"/><circle class="wall2" r="62" fill="none" stroke="#5C0A16" stroke-width="12"/><path class="plq after" d="M-56 0 A56 56 0 0 1 -8 -55.4 Q-20 -24 -56 0Z" fill="#C6A06A" style="transform-origin:-40px -20px"/><path d="M-36 16 L36 16" stroke="#E8392C" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 8"/></g>
+<text x="78" y="205" text-anchor="middle" font-family="Plex Mono" font-size="11" letter-spacing="2" fill="#8d8076">MONTH 0</text><text x="222" y="205" text-anchor="middle" font-family="Plex Mono" font-size="11" letter-spacing="2" fill="#5C0A16">MONTH 12</text></svg></div><div><span class="k">Your arteries</span><h3>The build-up <em>shrank.</em></h3><p class="m">Plaque is the slow build-up inside artery walls that narrows the road your blood travels. After 12 months, ultrasound scans showed it had shrunk by about a third, and the artery walls themselves had thinned.</p><div class="nums"><div><b>−36%</b><span>plaque size</span></div><div><b>−21.7%</b><span>artery wall thickness</span></div></div><span class="src">Chen et al., Front Cardiovasc Med 2022 · ultrasound at 12 months</span></div></div>
+<div class="story rv flip"><div class="art"><svg viewBox="0 0 300 220" aria-hidden="true"><line x1="20" y1="180" x2="280" y2="180" stroke="rgba(23,18,15,.18)"/>
+<rect class="bar" x="40" y="60" width="44" height="120" rx="4" fill="rgba(23,18,15,.14)"/><rect class="bar dn" x="96" y="60" width="44" height="120" rx="4" fill="#5C0A16"/>
+<rect class="bar" x="168" y="96" width="44" height="84" rx="4" fill="rgba(23,18,15,.14)"/><rect class="bar up" x="224" y="96" width="44" height="84" rx="4" fill="#C6A06A"/>
+<text x="90" y="204" text-anchor="middle" font-family="Plex Mono" font-size="11" letter-spacing="2" fill="#5C0A16">LDL ↓</text><text x="218" y="204" text-anchor="middle" font-family="Plex Mono" font-size="11" letter-spacing="2" fill="#8a6a3a">HDL ↑</text>
+<text x="62" y="46" text-anchor="middle" font-family="Plex Mono" font-size="9.5" fill="#8d8076">BEFORE</text><text x="118" y="46" text-anchor="middle" font-family="Plex Mono" font-size="9.5" fill="#5C0A16">AFTER</text><text x="190" y="46" text-anchor="middle" font-family="Plex Mono" font-size="9.5" fill="#8d8076">BEFORE</text><text x="246" y="46" text-anchor="middle" font-family="Plex Mono" font-size="9.5" fill="#8a6a3a">AFTER</text></svg></div><div><span class="k">Your cholesterol</span><h3>The bad went down. <em>The good went up.</em></h3><p class="m">LDL is the cholesterol that sticks to artery walls; HDL is the kind that helps clear it away. Over the year, the balance moved the right way on both.</p><div class="nums"><div><b>−18.1%</b><span>LDL, the “bad” cholesterol</span></div><div><b>+15.8%</b><span>HDL, the “good” cholesterol</span></div><div><b>−15.9%</b><span>total cholesterol</span></div><div><b>−15.7%</b><span>triglycerides</span></div></div><span class="src">Chen et al., Front Cardiovasc Med 2022 · 1,062 adults · 12 months</span></div></div>
+<div class="story rv"><div class="art"><svg viewBox="0 0 300 220" aria-hidden="true"><path d="M50 170 A100 100 0 0 1 250 170" fill="none" stroke="rgba(23,18,15,.12)" stroke-width="18" stroke-linecap="round"/>
+<path d="M50 170 A100 100 0 0 1 150 70" fill="none" stroke="#F3D3CB" stroke-width="18" stroke-linecap="round"/>
+<g class="needle"><line x1="150" y1="170" x2="150" y2="88" stroke="#5C0A16" stroke-width="5" stroke-linecap="round"/></g><circle cx="150" cy="170" r="10" fill="#5C0A16"/>
+<text x="150" y="208" text-anchor="middle" font-family="Plex Mono" font-size="11" letter-spacing="2" fill="#5C0A16">SYSTOLIC · 8 WEEKS</text></svg></div><div><span class="k">Your blood pressure</span><h3>A little less <em>pressure.</em></h3><p class="m">Across controlled trials, people taking nattokinase had a lower top blood-pressure number than people on a placebo, in about eight weeks.</p><div class="nums"><div><b>−5.55 <small>mmHg</small></b><span>systolic, vs placebo</span></div><div><b>8 <small>weeks</small></b><span>to see the difference</span></div></div><span class="src">Li et al., Rev Cardiovasc Med 2023 · meta-analysis of randomised trials</span></div></div>
+<div class="ppl rv"><div><span class="lab">Not a lucky few</span><h3>Out of every 100 people, <em>most of them.</em></h3>
+<div class="tabs" role="tablist">
+<button class="tab on" role="tab" aria-selected="true" data-n="95"><b>95.4%</b><span>improved their total cholesterol</span></button>
+<button class="tab" role="tab" aria-selected="false" data-n="89"><b>89.1%</b><span>raised their good HDL</span></button>
+<button class="tab" role="tab" aria-selected="false" data-n="84"><b>84.3%</b><span>lowered their LDL</span></button>
+<button class="tab" role="tab" aria-selected="false" data-n="78"><b>77.7%</b><span>reduced artery wall thickness</span></button></div></div>
+<div><div class="grid100" id="g100" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="gcap">Each dot is 1 in every 100 people studied · Chen et al., 2022</p></div></div>
+<div class="yours rv"><h3>That was them. <em>Loop 90 is you.</em></h3><a class="btn b-gold" href="#packs">Begin your Loop 90 <svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+<p class="bnote">These figures come from published research on nattokinase, not from Arter.IQ customers, and individual results vary. The cholesterol and artery figures are from a retrospective study, not a placebo-controlled trial, and some people see little change. That is exactly why every Loop 90 tests your own blood on Day 0 and Day 90. <a href="science.html">Read the full research</a>.</p>
 </div></section>
 
 <section class="sec" id="report"><div class="w rep2">
@@ -348,4 +399,7 @@ const go=()=>{if(!raf)raf=requestAnimationFrame(upd)};addEventListener('scroll',
 if(innerWidth<=900){ls.forEach(s=>s.classList.add('on'));lt.forEach(t=>t.classList.add('on'));ld.classList.add('done')}
 const c=document.getElementById('close');new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){c.classList.add('in');o.disconnect()}}),{threshold:.3}).observe(c);
 })();
-</script></body></html>
+</script><script>(()=>{const g=document.getElementById('g100');if(!g)return;const d=[...g.children],t=[...document.querySelectorAll('.tab')];let shown=false;
+const set=n=>d.forEach((x,i)=>setTimeout(()=>x.classList.toggle('on',i<n),shown?0:i*12));
+t.forEach(b=>b.addEventListener('click',()=>{t.forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b)});set(+b.dataset.n)}));
+new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){set(95);shown=true;o.disconnect()}}),{threshold:.3}).observe(g);})();</script></body></html>
