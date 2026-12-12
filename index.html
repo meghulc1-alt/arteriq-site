@@ -219,7 +219,7 @@ section{position:relative}
 .rbtn:hover{background:var(--ox);color:var(--bone);border-color:var(--ox)}.rbtn:focus-visible{outline:2px solid var(--flow)}.rbtn[disabled]{opacity:.3;pointer-events:none}
 .rtrack{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;border-radius:16px;background:var(--bone)}
 .rtrack::-webkit-scrollbar{display:none}.rtrack:focus-visible{outline:2px solid var(--flow);outline-offset:4px}
-.slide{flex:0 0 100%;scroll-snap-align:start;padding:clamp(28px,4vw,60px);box-sizing:border-box;min-height:min(620px,72svh);display:flex;align-items:center}
+.slide{flex:0 0 100%;width:100%;scroll-snap-align:start;padding:clamp(28px,4vw,60px);box-sizing:border-box;min-height:min(620px,72svh);display:flex;align-items:center}
 .slide>*{width:100%}
 .slide .story,.slide .ppl{border-top:0;padding:0}
 .slide .story .art{background:var(--stone)}
@@ -238,6 +238,34 @@ section{position:relative}
 .rdots button{all:unset;cursor:pointer;width:8px;height:8px;border-radius:99px;background:rgba(23,18,15,.2);transition:width .4s var(--ease),background .4s}
 .rdots button.on{width:34px;background:var(--ox)}
 @media(max-width:900px){.rhead{align-items:flex-start;flex-direction:column}.rctl{display:none}.slide{min-height:0;align-items:flex-start}}
+
+/* scroll-driven research */
+.res2{position:relative;padding:0}
+.rpin{padding:clamp(40px,5vw,70px) 0 30px}
+@media(min-width:901px){
+.res2{height:560vh}
+.rpin{position:sticky;top:0;height:100svh;box-sizing:border-box;padding:96px 0 26px;display:flex;align-items:center;overflow:hidden}
+.rpin>.w{width:100%}
+.rtrack{overflow:visible;scroll-snap-type:none;border-radius:0;background:none}
+.rtrack .slide{transition:opacity .5s var(--ease)}
+.rview{overflow:hidden;border-radius:16px;background:var(--bone)}
+.rmove{display:flex;transition:transform .7s var(--ease);will-change:transform}
+.slide{min-height:calc(100svh - 330px);max-height:calc(100svh - 300px);padding:clamp(24px,3vw,48px)}
+.rhead{margin-bottom:22px}
+.res2 .bnote{margin-top:14px;font-size:12px}
+}
+.rbar{height:2px;background:rgba(23,18,15,.12);margin-top:18px;border-radius:2px;overflow:hidden}.rbar i{display:block;height:100%;width:0;background:var(--ox);transition:width .2s linear}
+.rhint{font:500 11px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:#8d8076;display:flex;align-items:center;gap:8px}
+.rhint span{display:inline-block;animation:nudy 1.6s ease-in-out infinite}@keyframes nudy{50%{transform:translateY(5px)}}
+@media(max-width:900px){.rtrack{display:block;overflow:visible;background:none}.slide{background:var(--bone);border-radius:14px;margin-bottom:14px;min-height:0}.rdots,.rbar,.rhint{display:none}}
+
+.rnote .bnote{margin:0;padding:24px 0 60px;font-size:13px}
+@media(min-width:901px) and (max-height:820px){
+.rpin{padding:84px 0 14px}.rhead{margin-bottom:12px}.rhead .h2{font-size:44px}.res2 .lab{display:none}
+.slide{min-height:calc(100svh - 230px);max-height:calc(100svh - 210px);padding:22px 34px}
+.story h3,.ppl h3{font-size:32px;margin:12px 0 10px}.story p.m{font-size:15.5px;margin-bottom:16px}.nums b{font-size:26px}.nums div{padding-top:12px;padding-bottom:12px}.story .src{margin-top:10px}
+.story .art{aspect-ratio:4/3}.open1 .big{font-size:36px}.ostats{margin-top:30px}.swipe{margin-top:30px}.tab{padding:10px 16px}.tab b{font-size:24px}.grid100{padding:18px;gap:7px}.yours2{padding:40px}
+.rdots{margin-top:12px}.rbar{margin-top:10px}}
 /* report + experts */
 .rep2{display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:center}
 .card{background:#fff;border-radius:12px;padding:clamp(26px,3vw,42px);box-shadow:0 40px 80px rgba(60,20,20,.12)}
@@ -347,10 +375,10 @@ section{position:relative}
 <div class="rit"><div class="rv"><b>Tear.</b><span>One sachet. One morning.</span></div><div class="rv"><b>Stir.</b><span>Into 250 ml of water, about one glass.</span></div><div class="rv"><b>Sip.</b><span>Thirty seconds. Tick the day off your dial.</span></div></div>
 </div></section>
 
-<section class="sec res2" id="research"><div class="w">
+<section class="res2" id="research"><div class="rpin"><div class="w">
 <div class="rhead"><div><p class="lab">What the research found</p><h2 class="h2" style="margin-top:18px">Real people. <em>Real change.</em></h2></div>
-<div class="rctl"><span class="rcount"><b id="rnow">01</b> / 06</span><button class="rbtn" id="rprev" aria-label="Previous">←</button><button class="rbtn" id="rnext" aria-label="Next">→</button></div></div>
-<div class="rtrack" id="rtrack" tabindex="0" aria-roledescription="carousel" aria-label="What the research found">
+<div class="rctl"><span class="rhint">Keep scrolling <span>↓</span></span><span class="rcount"><b id="rnow">01</b> / 06</span><button class="rbtn" id="rprev" aria-label="Previous">←</button><button class="rbtn" id="rnext" aria-label="Next">→</button></div></div>
+<div class="rview"><div class="rtrack rmove" id="rtrack" aria-label="What the research found">
 <div class="slide"><div class="open1"><p class="big">In one study, <em>1,062 adults</em> took nattokinase every day for a year. Doctors measured their arteries and their blood, before and after.</p>
 <div class="ostats"><div><b>1,062</b><span>adults</span></div><div><b>12</b><span>months</span></div><div><b>2</b><span>scans: before and after</span></div></div>
 <p class="swipe">Here is what happened to them <span>→</span></p></div></div>
@@ -375,10 +403,10 @@ section{position:relative}
 <button class="tab" role="tab" aria-selected="false" data-n="78"><b>77.7%</b><span>reduced artery wall thickness</span></button></div></div>
 <div><div class="grid100" id="g100" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="gcap">Each dot is 1 in every 100 people studied · Chen et al., 2022</p></div></div></div>
 <div class="slide"><div class="yours2"><span class="lab" style="color:var(--gold)">Now, you</span><h3>That was them. <em>Loop 90 is you.</em></h3><p>Research tells you what happened to other people. Loop 90 tests your own blood on Day 0 and Day 90, and shows you exactly what changed.</p><a class="btn b-gold" href="#packs">Begin your Loop 90 <svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div>
-</div>
+</div></div>
 <div class="rdots" id="rdots"><button aria-label="Slide 1"></button><button aria-label="Slide 2"></button><button aria-label="Slide 3"></button><button aria-label="Slide 4"></button><button aria-label="Slide 5"></button><button aria-label="Slide 6"></button></div>
-<p class="bnote">These figures come from published research on nattokinase, not from Arter.IQ customers, and individual results vary. The cholesterol and artery figures are from a retrospective study, not a placebo-controlled trial, and some people see little change. That is exactly why every Loop 90 tests your own blood on Day 0 and Day 90. <a href="science.html">Read the full research</a>.</p>
-</div></section>
+<div class="rbar"><i id="rfill"></i></div>
+</div></div><div class="w rnote"><p class="bnote">These figures come from published research on nattokinase, not from Arter.IQ customers, and individual results vary. The cholesterol and artery figures are from a retrospective study, not a placebo-controlled trial, and some people see little change. That is exactly why every Loop 90 tests your own blood on Day 0 and Day 90. <a href="science.html">Read the full research</a>.</p></div></section>
 
 <section class="sec" id="report"><div class="w rep2">
 <div class="card rv"><div class="ct"><span style="font-family:Jost;font-weight:500;font-size:1em;letter-spacing:-.015em;line-height:1;color:currentColor;display:inline-flex;align-items:baseline;white-space:nowrap">Arter<span style="display:inline-block;width:.15em;height:.15em;border-radius:50%;background:var(--flow);margin:0 .035em 0 .045em"></span><svg viewBox="0 0 34 70" style="height:.7em;width:.34em;margin:0 .015em 0 .03em;overflow:visible" aria-hidden="true"><rect x="12" y="0" width="10" height="70" fill="currentColor"/><rect x="2" y="0" width="30" height="9" rx="1" fill="currentColor"/><rect x="2" y="61" width="30" height="9" rx="1" fill="currentColor"/></svg><span style="display:inline-block;width:.9em;height:.9em;margin-left:.02em;position:relative;top:.06em"><svg viewBox="0 0 100 100" style="width:100%;height:100%;display:inline-block;overflow:visible;" aria-hidden="true"><path d="M56.60 87.42 A38 38 0 1 1 87.91 47.35" fill="none" stroke="currentColor" stroke-width="9.6" stroke-linecap="round"/><path d="M58 66 L72 80 L97 55" fill="none" stroke="var(--flow)" stroke-width="9.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span><small>Loop report · Day 90</small></div><h3>Priya, your Loop <em>is closed.</em></h3>
@@ -450,8 +478,13 @@ const c=document.getElementById('close');new IntersectionObserver((es,o)=>es.for
 </script><script>(()=>{const g=document.getElementById('g100');if(!g)return;const d=[...g.children],t=[...document.querySelectorAll('.tab')];let shown=false;
 const set=n=>d.forEach((x,i)=>setTimeout(()=>x.classList.toggle('on',i<n),shown?0:i*12));
 t.forEach(b=>b.addEventListener('click',()=>{t.forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b)});set(+b.dataset.n)}));
-addEventListener('g100',()=>{if(!shown){set(95);shown=true}});})();</script><script>(()=>{const t=document.getElementById('rtrack');if(!t)return;const sl=[...t.children],d=[...document.querySelectorAll('#rdots button')],now=document.getElementById('rnow'),p=document.getElementById('rprev'),n=document.getElementById('rnext');
-let cur=-1;const go=i=>{i=Math.max(0,Math.min(sl.length-1,i));t.scrollTo({left:i*t.clientWidth,behavior:'smooth'})};
-const upd=()=>{const i=Math.round(t.scrollLeft/t.clientWidth);if(i===cur)return;cur=i;now.textContent=String(i+1).padStart(2,'0');d.forEach((b,j)=>b.classList.toggle('on',j===i));p.disabled=i===0;n.disabled=i===sl.length-1;sl[i].querySelectorAll('.story,.ppl').forEach(e=>e.classList.add('in'));if(sl[i].querySelector('.ppl'))window.dispatchEvent(new Event('g100'))};
-t.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});p.onclick=()=>go(cur-1);n.onclick=()=>go(cur+1);d.forEach((b,j)=>b.onclick=()=>go(j));
-t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();go(cur-1)}});upd();})();</script></body></html>
+addEventListener('g100',()=>{if(!shown){set(95);shown=true}});})();</script><script>(()=>{const R=document.getElementById('research'),t=document.getElementById('rtrack');if(!t)return;const sl=[...t.children],N=sl.length,d=[...document.querySelectorAll('#rdots button')],now=document.getElementById('rnow'),p=document.getElementById('rprev'),n=document.getElementById('rnext'),fill=document.getElementById('rfill');
+let cur=-1;const desk=()=>innerWidth>900;
+const show=i=>{if(i===cur)return;cur=i;t.style.transform=desk()?`translateX(${-i*100}%)`:'';now.textContent=String(i+1).padStart(2,'0');d.forEach((b,j)=>b.classList.toggle('on',j===i));p.disabled=i===0;n.disabled=i===N-1;
+ sl[i].querySelectorAll('.story,.ppl').forEach(e=>e.classList.add('in'));if(sl[i].querySelector('.ppl'))dispatchEvent(new Event('g100'))};
+const prog=()=>{const r=R.getBoundingClientRect(),span=R.offsetHeight-innerHeight;return Math.min(1,Math.max(0,-r.top/span))};
+const upd=()=>{if(!desk()){sl.forEach(x=>x.querySelectorAll('.story,.ppl').forEach(e=>e.classList.add('in')));dispatchEvent(new Event('g100'));t.style.transform='';return}
+ const q=prog();fill.style.width=(q*100)+'%';show(Math.min(N-1,Math.floor(q*N*0.999)))};
+const jump=i=>{const span=R.offsetHeight-innerHeight;scrollTo({top:R.offsetTop+span*(i+.5)/N,behavior:'smooth'})};
+p.onclick=()=>jump(cur-1);n.onclick=()=>jump(cur+1);d.forEach((b,j)=>b.onclick=()=>jump(j));
+let raf=0;addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;upd()})},{passive:true});addEventListener('resize',()=>{cur=-1;upd()});upd();})();</script></body></html>
