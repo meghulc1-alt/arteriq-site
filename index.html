@@ -174,6 +174,33 @@ section{position:relative}
 .tagx{position:absolute;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:99px;background:rgba(244,238,228,.92);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ox);white-space:nowrap;box-shadow:0 8px 20px rgba(60,20,20,.12)}
 .tagx:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--flow)}
 @media(max-width:900px){.ingph{margin:0 calc(-1*var(--pad)) 16px;border-radius:0}.tagx{font-size:8.5px;padding:5px 8px;gap:5px;letter-spacing:.04em}.tagx:before{width:5px;height:5px}.tagx.tx2{display:none}}
+
+/* natto */
+.natto{background:var(--bone)}
+.nt-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,6vw,100px);align-items:center}
+.nt-img{margin:0;position:relative}.nt-img img{width:100%;height:auto;max-height:720px;object-fit:cover;border-radius:18px;display:block}
+.nt-img figcaption{position:absolute;left:18px;bottom:18px;padding:9px 14px;border-radius:99px;background:rgba(244,238,228,.92);font:500 11px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ox)}
+.nt-tx .lead{margin:24px 0 0}
+.nt-steps{list-style:none;padding:0;margin:40px 0 0;border-top:1px solid rgba(23,18,15,.14)}
+.nt-steps li{display:grid;grid-template-columns:130px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid rgba(23,18,15,.14)}
+.nt-steps span{font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--flow);padding-top:5px}
+.nt-steps b{font:500 21px var(--jost);letter-spacing:-.01em}.nt-steps p{margin:6px 0 0;font-size:15.5px;line-height:1.6;color:#5f544d}
+.nt-fu{margin:26px 0 0;font-size:14px;color:#6b5f57;line-height:1.6}.nt-fu b{color:var(--ink);font-weight:600}
+.nt-close{margin:30px 0 0;font:500 clamp(24px,2.2vw,32px)/1.2 var(--jost);letter-spacing:-.02em}.nt-close em{font:italic 400 1.05em var(--ser);color:var(--ox)}
+@media(max-width:900px){.nt-grid{grid-template-columns:1fr;gap:34px}.nt-img img{aspect-ratio:4/3;object-fit:cover}.nt-steps li{grid-template-columns:1fr;gap:6px}.nt-steps span{padding:0}}
+
+.dose{margin-top:clamp(60px,7vw,100px);background:#fff;border-radius:18px;padding:clamp(28px,4vw,56px);display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,5vw,70px)}
+.dose-hd h3{font:500 clamp(30px,3vw,46px)/1.04 var(--jost);letter-spacing:-.03em;margin:16px 0 14px}.dose-hd h3 em{font:italic 400 1.05em var(--ser);color:var(--ox)}
+.dose-hd>p:last-child{font-size:16px;line-height:1.65;color:#5f544d;margin:0}
+.dose-rows{display:grid;gap:26px;align-content:center}
+.dr{display:grid;grid-template-columns:190px 1fr;gap:10px 24px;align-items:center}
+.dl b{display:block;font:500 20px/1 var(--mono);letter-spacing:-.03em;color:#8d8076;white-space:nowrap}.dl span{display:block;margin-top:6px;font:500 10.5px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:#9b8f86}
+.dbar{height:12px;border-radius:99px;background:rgba(23,18,15,.08);overflow:hidden}.dbar i{display:block;height:100%;border-radius:99px;background:rgba(23,18,15,.25);transform-origin:left;transform:scaleX(0);transition:transform 1.4s .2s var(--ease)}
+.dose.in .dbar i{transform:none}
+.dr p{grid-column:2;margin:0;font-size:14px;line-height:1.55;color:#6b5f57}
+.dr.hi .dl b{color:var(--ox);font-size:28px}.dr.hi .dl span{color:var(--flow)}.dr.hi .dbar{height:16px}.dr.hi .dbar i{background:linear-gradient(90deg,var(--ox),var(--flow))}.dr.hi p{color:var(--ink)}
+.dose-src{grid-column:1/-1;margin:0;font-size:12px;line-height:1.6;color:#8d8076;border-top:1px solid rgba(23,18,15,.1);padding-top:18px}
+@media(max-width:900px){.dose{grid-template-columns:1fr;padding:26px 22px}.dr{grid-template-columns:1fr}.dr p{grid-column:1}}
 /* research: stories */
 .res2{background:var(--stone)}
 .res2 .hd2{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:end;margin-bottom:clamp(60px,8vw,110px)}
@@ -443,10 +470,10 @@ section{position:relative}
 @keyframes dr{to{stroke-dashoffset:0}}
 @media(prefers-reduced-motion:reduce){.hsym path,.close .sym path,.ldial .sym path{animation:none;stroke-dashoffset:0;transition:none}}
 </style></head><body><header class="xh" id="xh"><div class="w"><a class="logo" href="index.html" aria-label="Arter.IQ home"><span style="font-family:Jost;font-weight:500;font-size:1em;letter-spacing:-.015em;line-height:1;color:currentColor;display:inline-flex;align-items:baseline;white-space:nowrap">Arter<span style="display:inline-block;width:.15em;height:.15em;border-radius:50%;background:var(--flow);margin:0 .035em 0 .045em"></span><svg viewBox="0 0 34 70" style="height:.7em;width:.34em;margin:0 .015em 0 .03em;overflow:visible" aria-hidden="true"><rect x="12" y="0" width="10" height="70" fill="currentColor"/><rect x="2" y="0" width="30" height="9" rx="1" fill="currentColor"/><rect x="2" y="61" width="30" height="9" rx="1" fill="currentColor"/></svg><span style="display:inline-block;width:.9em;height:.9em;margin-left:.02em;position:relative;top:.06em"><svg viewBox="0 0 100 100" style="width:100%;height:100%;display:inline-block;overflow:visible;" aria-hidden="true"><path d="M56.60 87.42 A38 38 0 1 1 87.91 47.35" fill="none" stroke="currentColor" stroke-width="9.6" stroke-linecap="round"/><path d="M58 66 L72 80 L97 55" fill="none" stroke="var(--flow)" stroke-width="9.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span></a>
-<nav aria-label="Main"><a href="#loop">The Loop</a><a href="#inside">Inside</a><a href="#research">Research</a><a href="science.html">Science</a><a href="#packs">Packs</a></nav>
+<nav aria-label="Main"><a href="#loop">The Loop</a><a href="#inside">Inside</a><a href="#natto">Natto</a><a href="#research">Research</a><a href="science.html">Science</a><a href="#packs">Packs</a></nav>
 <a class="btn b-ink" href="#packs">Begin your Loop 90 <svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 <button class="mbt" id="mbt" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><i></i><i></i></button></div></header>
-<nav class="mnav" id="mnav" aria-label="Menu"><a class="ml" href="#loop">The Loop</a><a class="ml" href="#inside">Inside every sachet</a><a class="ml" href="#research">Research</a><a class="ml" href="science.html">Science</a><a class="ml" href="#packs">Packs</a><a class="btn b-gold" href="#packs">Start your Loop 90 <svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></nav><main>
+<nav class="mnav" id="mnav" aria-label="Menu"><a class="ml" href="#loop">The Loop</a><a class="ml" href="#inside">Inside every sachet</a><a class="ml" href="#natto">What is natto?</a><a class="ml" href="#research">Research</a><a class="ml" href="science.html">Science</a><a class="ml" href="#packs">Packs</a><a class="btn b-gold" href="#packs">Start your Loop 90 <svg class="ar" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a></nav><main>
 <section class="hero3"><div class="hbg" aria-hidden="true"></div><picture class="hp"><source media="(max-width:700px)" srcset="images/hero-photo-m.webp"><img src="images/hero-photo.webp" alt="Arter.IQ Real Cocoa and Natural Orange sachets in front of a glass of each drink" width="1669" height="942" fetchpriority="high"></picture><div class="veil" aria-hidden="true"></div><div class="tx">
 <p class="eyebrow"><span></span>The 90-day heart ritual</p>
 <h1 class="h1">Know your <em>flow.</em></h1>
@@ -480,6 +507,31 @@ section{position:relative}
 <div class="rit"><div class="rv"><b>Tear.</b><span>One sachet. One morning.</span></div><div class="rv"><b>Stir.</b><span>Into 250 ml of water, about one glass.</span></div><div class="rv"><b>Sip.</b><span>Thirty seconds. Tick the day off your dial.</span></div></div><p class="ritcap">One sachet · 250 ml of water · thirty seconds</p>
 </div></section>
 
+
+<section class="sec natto" id="natto"><div class="w">
+<div class="nt-grid">
+<figure class="nt-img rv"><img src="images/natto.webp" alt="A bowl of natto on rice with seaweed, a traditional Japanese breakfast" width="500" height="750" loading="lazy"><figcaption>Natto on rice · a Japanese breakfast</figcaption></figure>
+<div class="nt-tx">
+<p class="lab rv">What is natto?</p>
+<h2 class="h2 rv" style="margin-top:20px">A 1,000-year-old breakfast. <em>Now in your glass.</em></h2>
+<p class="lead rv">Natto is soybeans fermented with a friendly bacterium, <i>Bacillus subtilis natto</i>. It has been part of the Japanese breakfast table for over a thousand years. Its secret is an enzyme called nattokinase.</p>
+<ol class="nt-steps">
+<li class="rv"><span>For centuries</span><div><b>The food</b><p>Sticky, savoury, eaten with rice every morning across Japan.</p></div></li>
+<li class="rv"><span>1980</span><div><b>The discovery</b><p>Dr. Hiroyuki Sumi placed natto on an artificial blood clot and watched it dissolve. In 1987 he named the enzyme behind it: nattokinase.</p></div></li>
+<li class="rv"><span>Today</span><div><b>Measured, not guessed</b><p>Natto's taste is strong and its enzyme level varies. Every Arter.IQ sachet carries a measured 10,000 FU, in real cocoa or natural orange.</p></div></li>
+</ol>
+<p class="nt-fu rv"><b>What is FU?</b> Fibrinolytic units: a measure of what the enzyme does, not how much it weighs. 10,000 FU is in the range used in published research.</p>
+<p class="nt-close rv">You don't need to love natto. <em>You just need ninety mornings.</em></p>
+</div></div>
+<div class="dose rv"><div class="dose-hd"><p class="lab">Why 10,000 FU?</p><h3>The dose <em>is the difference.</em></h3>
+<p>Most nattokinase capsules carry 2,000 to 4,000 FU. The research suggests that may not be enough.</p></div>
+<div class="dose-rows">
+<div class="dr"><div class="dl"><b>2,000 FU</b><span>A typical capsule</span></div><div class="dbar"><i style="width:20%"></i></div><p>The common shelf dose. The large study did not find benefits at low doses like this.</p></div>
+<div class="dr"><div class="dl"><b>3,600–4,000 FU</b><span>A double capsule</span></div><div class="dbar"><i style="width:38%"></i></div><p>In the 1,062-person study, 3,600 FU a day did not improve cholesterol or plaque. A small 4,000 FU pilot saw changes that were not statistically significant.</p></div>
+<div class="dr hi"><div class="dl"><b>10,000 FU</b><span>One Arter.IQ sachet</span></div><div class="dbar"><i style="width:100%"></i></div><p>About the daily dose at which the same study saw plaque shrink and cholesterol improve over 12 months.</p></div>
+</div>
+<p class="dose-src">Chen et al., Front Cardiovasc Med 2022, a retrospective study of 1,062 adults; the effective dose studied was about 10,000 FU a day. 4,000 FU pilot cited in the same paper. A stronger dose also means a stronger effect on clotting, which is why every order starts with a safety check.</p></div>
+</div></section>
 <section class="res2" id="research"><div class="rpin"><div class="w">
 <div class="rhead"><div><p class="lab">What the research found</p><h2 class="h2" style="margin-top:18px">Real people. <em>Real change.</em></h2></div>
 <div class="rctl"><span class="rhint">Keep scrolling <span>↓</span></span><span class="rcount"><b id="rnow">01</b> / 06</span><button class="rbtn" id="rprev" aria-label="Previous">←</button><button class="rbtn" id="rnext" aria-label="Next">→</button></div></div>
